@@ -76,6 +76,9 @@ input,select,textarea,button{font-family:inherit;font-size:inherit}
 .nav-btn{display:flex;align-items:center;gap:10px;width:100%;text-align:left;padding:8px 12px;margin:1px 0;border:none;background:transparent;color:var(--text-muted);font-size:var(--fs-md);border-radius:var(--r-md);cursor:pointer;transition:all .15s}
 .nav-btn:hover{background:var(--surface2)}
 .nav-btn .ic{width:17px;height:17px}
+.ct-unit-suffix{display:none}
+/* Ziffern gleich breit, damit Zahlen in Spalten bündig stehen */
+.cal-matrix input,input[type=number],.summary-card .value,.ct-price,.num{font-variant-numeric:tabular-nums}
 .nav-group{font-size:var(--fs-xs);font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--text-muted);padding:14px 12px 4px;opacity:.8}
 .ic{width:15px;height:15px;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.2em}
 .btn-icon .ic{width:15px;height:15px}
@@ -331,6 +334,18 @@ button.prog-row:hover{background:var(--surface2)}
   .card-table .table-row>.ct-title::before{content:none!important}
   .card-table .table-row>.ct-actions{position:absolute!important;top:8px;right:8px;margin-left:0!important;display:flex;gap:4px}
   .card-table .table-row>.ct-actions::before{content:none!important}
+  /* Zutaten-Karte: Name, Preis/Einheit, Kategorie und gesetzte Werte als Kapseln; leere Felder ausblenden */
+  .card-table .table-row:has(.ct-price){flex-direction:row;flex-wrap:wrap;align-items:center;column-gap:8px;row-gap:6px}
+  .card-table .table-row>.ct-title{flex-basis:100%}
+  .card-table .table-row>.is-empty,.card-table .table-row>.ct-unit{display:none}
+  .card-table .table-row>.ct-price,.card-table .table-row>.ct-cat{padding-right:0!important;text-align:left!important}
+  .card-table .table-row>.ct-price{color:var(--text)!important;font-weight:600}
+  .card-table .table-row>.ct-price::before,.card-table .table-row>.ct-cat::before{content:none!important}
+  .card-table .ct-unit-suffix{display:inline;color:var(--text-muted);font-weight:400}
+  .card-table .table-row>.ct-chip{background:var(--surface3);border-radius:99px;padding:2px 9px;font-size:var(--fs-xs)}
+  .card-table .table-row>.ct-chip::before{text-transform:none;letter-spacing:0;font-weight:500}
+  .card-table .table-row>.ct-warn{background:var(--warn-dim)}
+  .card-table .table-row>.ct-hint{flex-basis:100%;font-size:var(--fs-xs)}
   .summary-row{grid-template-columns:1fr}
   .summary-card .value{font-size:var(--fs-lg)}
   .diff-bar{flex-direction:column;gap:8px;text-align:center;padding:10px}
@@ -4062,7 +4077,7 @@ async function renderIngredientsPage(container){
     if(ingTagFilterId) ings=ings.filter(i=>(i.tags||[]).some(tg=>tg.id===ingTagFilterId));
 
     const hdr=h('div',{class:'table-header'});
-    [[t('col_name'),150],[t('col_unit'),55],[t('col_price'),60],[t('col_category'),100],[t('col_trim'),55],[t('col_cook_factor'),70],[t('col_swell_factor'),70],[t('col_processing_hint'),130],[t('col_storage_hint'),120],[t('col_tags'),150]].forEach(([lbl,w])=>hdr.appendChild(h('span',{style:{width:w+'px',flexShrink:0}},lbl)));
+    [[t('col_name'),150],[t('col_unit'),55],[t('col_price'),80,'right'],[t('col_category'),100],[t('col_trim'),55],[t('col_cook_factor'),70],[t('col_swell_factor'),70],[t('col_processing_hint'),130],[t('col_storage_hint'),120],[t('col_tags'),150]].forEach(([lbl,w,al])=>hdr.appendChild(h('span',{style:{width:w+'px',flexShrink:0,textAlign:al||'left',paddingRight:al?'14px':'0'}},lbl)));
     hdr.appendChild(h('span',{style:{flex:1}}));
     tableContainer.appendChild(hdr);
 
@@ -4071,18 +4086,18 @@ async function renderIngredientsPage(container){
     ings.forEach(ing=>{
       const row=h('div',{class:'table-row'});
       row.appendChild(h('span',{class:'ct-title',style:{width:'150px',flexShrink:0,fontSize:'13px'}},ingDisplayName(ing)));
-      row.appendChild(h('span',{'data-label':t('col_unit'),style:{width:'55px',flexShrink:0,color:'var(--text-muted)'}},ing.unit));
-      row.appendChild(h('span',{'data-label':t('col_price'),style:{width:'60px',flexShrink:0,color:'var(--text-muted)'}},ing.price?`${fmtMoneyNum(ing.price)} €`:'—'));
+      row.appendChild(h('span',{class:'ct-unit','data-label':t('col_unit'),style:{width:'55px',flexShrink:0,color:'var(--text-muted)'}},ing.unit));
+      row.appendChild(h('span',{class:'ct-price'+(ing.price?'':' is-empty'),'data-label':t('col_price'),style:{width:'80px',flexShrink:0,textAlign:'right',paddingRight:'14px',color:'var(--text-muted)'}},ing.price?`${fmtMoneyNum(ing.price)} €`:'—',ing.price&&ing.unit?h('span',{class:'ct-unit-suffix'},` / ${ing.unit}`):null));
       const subcatLabel=ing.subcategory?(LANG==='en'?(subcatEnMap[ing.subcategory]||ing.subcategory):ing.subcategory):'—';
-      row.appendChild(h('span',{'data-label':t('col_category'),style:{width:'100px',flexShrink:0,color:ing.subcategory?'var(--text)':'var(--text-muted)'}},subcatLabel));
-      row.appendChild(h('span',{'data-label':t('col_trim'),style:{width:'55px',flexShrink:0,color:ing.abschnitt?'var(--warn)':'var(--text-muted)'}},ing.abschnitt?`${ing.abschnitt}%`:'—'));
+      row.appendChild(h('span',{class:'ct-cat'+(ing.subcategory?'':' is-empty'),'data-label':t('col_category'),style:{width:'100px',flexShrink:0,color:ing.subcategory?'var(--text)':'var(--text-muted)'}},subcatLabel));
+      row.appendChild(h('span',{class:'ct-chip ct-warn'+(ing.abschnitt?'':' is-empty'),'data-label':t('col_trim'),style:{width:'55px',flexShrink:0,color:ing.abschnitt?'var(--warn)':'var(--text-muted)'}},ing.abschnitt?`${ing.abschnitt}%`:'—'));
       const kf=ing.kochfaktor||1;
-      row.appendChild(h('span',{'data-label':t('col_cook_factor'),style:{width:'70px',flexShrink:0,color:(kf!==1)?'var(--text)':'var(--text-muted)'}},(kf!==1)?`×${kf}`:'—'));
+      row.appendChild(h('span',{class:'ct-chip'+(kf!==1?'':' is-empty'),'data-label':t('col_cook_factor'),style:{width:'70px',flexShrink:0,color:(kf!==1)?'var(--text)':'var(--text-muted)'}},(kf!==1)?`×${kf}`:'—'));
       const qf=ing.quellfaktor||1;
-      row.appendChild(h('span',{'data-label':t('col_swell_factor'),style:{width:'70px',flexShrink:0,color:(qf!==1)?'var(--text)':'var(--text-muted)'}},(qf!==1)?`×${qf}`:'—'));
-      row.appendChild(h('span',{'data-label':t('col_processing_hint'),style:{width:'130px',flexShrink:0,color:'var(--text-muted)',fontSize:'12px'}},(LANG==='en'&&ing.verarbeitungshinweis_en)?ing.verarbeitungshinweis_en:ing.verarbeitungshinweis||'—'));
-      row.appendChild(h('span',{'data-label':t('col_storage_hint'),style:{width:'120px',flexShrink:0,color:'var(--text-muted)',fontSize:'12px'}},(LANG==='en'&&ing.lagerhinweis_en)?ing.lagerhinweis_en:ing.lagerhinweis||'—'));
-      const tagCell=h('span',{'data-label':t('col_tags'),style:{width:'150px',flexShrink:0}});
+      row.appendChild(h('span',{class:'ct-chip'+(qf!==1?'':' is-empty'),'data-label':t('col_swell_factor'),style:{width:'70px',flexShrink:0,color:(qf!==1)?'var(--text)':'var(--text-muted)'}},(qf!==1)?`×${qf}`:'—'));
+      row.appendChild(h('span',{class:'ct-hint'+(ing.verarbeitungshinweis?'':' is-empty'),'data-label':t('col_processing_hint'),style:{width:'130px',flexShrink:0,color:'var(--text-muted)',fontSize:'12px'}},(LANG==='en'&&ing.verarbeitungshinweis_en)?ing.verarbeitungshinweis_en:ing.verarbeitungshinweis||'—'));
+      row.appendChild(h('span',{class:'ct-hint'+(ing.lagerhinweis?'':' is-empty'),'data-label':t('col_storage_hint'),style:{width:'120px',flexShrink:0,color:'var(--text-muted)',fontSize:'12px'}},(LANG==='en'&&ing.lagerhinweis_en)?ing.lagerhinweis_en:ing.lagerhinweis||'—'));
+      const tagCell=h('span',{class:'ct-hint'+((ing.tags||[]).length?'':' is-empty'),'data-label':t('col_tags'),style:{width:'150px',flexShrink:0}});
       (ing.tags||[]).forEach(tg=>tagCell.appendChild(h('span',{class:'tag-chip',style:{border:'none',margin:'1px 2px'}},(LANG==='en'&&tg.name_en)?tg.name_en:tg.name)));
       if(!(ing.tags||[]).length) tagCell.appendChild(h('span',{style:{color:'var(--text-muted)'}},'—'));
       row.appendChild(tagCell);
