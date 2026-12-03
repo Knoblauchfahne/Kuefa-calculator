@@ -162,6 +162,49 @@ label.checkbox input{accent-color:var(--text);width:16px;height:16px}
 .modal h2{font-size:var(--fs-lg);font-weight:700;margin-bottom:12px}
 .modal-buttons{display:flex;gap:8px;margin-top:16px}
 .modal-buttons .btn{flex:1}
+/* ── Kochansicht (Rezept anzeigen) ───────────────────────── */
+.cook-view{position:fixed;inset:0;z-index:1150;background:var(--bg);color:var(--text);overflow-y:auto;-webkit-overflow-scrolling:touch;font-size:18px;line-height:1.45}
+.cook-view[data-size=m]{font-size:16px}.cook-view[data-size=xl]{font-size:21px}
+.cook-head{position:sticky;top:0;z-index:1;background:var(--surface);border-bottom:1px solid var(--border);padding:10px 16px;padding-top:calc(10px + env(safe-area-inset-top,0px))}
+.cook-head-row{display:flex;align-items:center;gap:8px;max-width:720px;margin:0 auto}
+.cook-title{flex:1;min-width:0;font-size:1.15em;font-weight:700;line-height:1.25;overflow-wrap:anywhere}
+.cook-icon-btn{flex-shrink:0;width:44px;height:44px;border-radius:var(--r-md);border:1px solid var(--border);background:var(--surface2);color:var(--text);font-size:16px;font-weight:700;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.cook-icon-btn .ic{width:20px;height:20px}
+.cook-port{margin-top:8px}
+.cook-step-btn{width:44px;height:44px;border-radius:50%;border:1px solid var(--border);background:var(--surface2);color:var(--text);font-size:22px;line-height:1;cursor:pointer;flex-shrink:0}
+.cook-step-btn:active,.cook-icon-btn:active{background:var(--surface3)}
+.cook-port-input{width:84px;height:44px;text-align:center;font-size:20px;font-weight:700;border-radius:var(--r-md);border:1px solid var(--border);background:var(--surface2);color:var(--text)}
+.cook-port-unit{font-size:.9em;color:var(--text-muted)}
+.cook-body{max-width:720px;margin:0 auto;padding:8px 16px calc(40px + env(safe-area-inset-bottom,0px))}
+.cook-desc{color:var(--text-muted);margin:8px 0}
+.cook-chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.cook-chip{font-size:.8em;padding:4px 10px;border-radius:999px;background:var(--surface2);border:1px solid var(--border);color:var(--text-muted)}
+.cook-chip-warn{background:var(--warn-dim);color:var(--warn);border-color:transparent}
+.cook-h{font-size:1em;font-weight:700;margin:22px 0 8px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.cook-h small{font-size:.7em;font-weight:400;color:var(--text-muted)}
+.cook-sub-h{font-size:.85em;font-style:italic;color:var(--text-muted);margin:12px 0 4px}
+.cook-list{list-style:none;margin:0;padding:0;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);overflow:hidden}
+.cook-ing{display:flex;align-items:flex-start;gap:12px;padding:12px 14px;border-top:1px solid var(--border);cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none}
+.cook-ing:first-child{border-top:none}
+.cook-ing.opt{opacity:.8}
+.cook-check{flex-shrink:0;width:22px;height:22px;margin-top:.15em;border:2px solid var(--border);border-radius:6px;position:relative}
+.cook-qty{flex-shrink:0;min-width:5.2em;text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.cook-ing-name{flex:1;min-width:0;overflow-wrap:anywhere}
+.cook-ing-name small{display:block;font-size:.75em;color:var(--text-muted)}
+.cook-ing.done .cook-qty,.cook-ing.done .cook-ing-name{text-decoration:line-through;color:var(--text-muted)}
+.cook-ing.done .cook-check,.cook-stepline.done::before{background:var(--ok);border-color:var(--ok)}
+.cook-ing.done .cook-check::after{content:'';position:absolute;left:6px;top:1px;width:5px;height:11px;border:solid var(--bg);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.cook-steps{list-style:none;margin:0;padding:0;counter-reset:cookstep}
+.cook-stepline{counter-increment:cookstep;position:relative;padding:12px 14px 12px 52px;margin-bottom:8px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);cursor:pointer;-webkit-tap-highlight-color:transparent;white-space:pre-wrap;overflow-wrap:anywhere}
+.cook-stepline::before{content:counter(cookstep);position:absolute;left:12px;top:12px;width:28px;height:28px;border-radius:50%;background:var(--surface3);border:1px solid var(--border);font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.cook-steps.own-num .cook-stepline{padding-left:14px}
+.cook-steps.own-num .cook-stepline::before{display:none}
+.cook-stepline.done{color:var(--text-muted);opacity:.6}
+.cook-stepline.done::before{content:'✓';color:var(--bg)}
+.cook-steps.own-num .cook-stepline.done{text-decoration:line-through}
+.cook-muted{font-size:.85em;color:var(--text-muted);font-style:italic}
+.cook-note{background:var(--surface2);border-radius:var(--r-md);padding:12px 14px;white-space:pre-wrap;font-size:.9em}
+.cook-lock-note{margin-top:24px;text-align:center;font-size:.75em;color:var(--text-muted)}
 
 /* ── Calendar ─────────────────────────────────────────────── */
 .cal-layout{display:flex;gap:16px}
@@ -1055,6 +1098,12 @@ de: {
   btn_output_recipe: '🖨 Ausgeben',
   dlg_output_recipe: 'Rezept ausgeben — {0}',
   lbl_output_subs: 'Substitutionen',
+  btn_cook_view: '📖 Anzeigen',
+  cook_ings: 'Zutaten',
+  cook_tap_hint: 'Antippen zum Abhaken',
+  cook_textsize: 'Schriftgröße',
+  cook_netto: 'netto {0}',
+  cook_screen_on: 'Der Bildschirm bleibt an, solange das Rezept offen ist.',
   lbl_volume_optional: 'Volumen (optional)',
   lbl_volume_yield: 'Portionen ergeben',
   lbl_volume_hint: 'z.B. 100 Portionen ergeben 35 L — Grundlage für die Topf-Auswahl.',
@@ -1957,6 +2006,12 @@ en: {
   btn_output_recipe: '🖨 Print',
   dlg_output_recipe: 'Print recipe — {0}',
   lbl_output_subs: 'Substitutions',
+  btn_cook_view: '📖 Show',
+  cook_ings: 'Ingredients',
+  cook_tap_hint: 'Tap to tick off',
+  cook_textsize: 'Text size',
+  cook_netto: 'net {0}',
+  cook_screen_on: 'The screen stays on while the recipe is open.',
   lbl_volume_optional: 'Volume (optional)',
   lbl_volume_yield: 'servings yield',
   lbl_volume_hint: 'e.g. 100 servings yield 35 L — basis for pot selection.',
@@ -6673,25 +6728,34 @@ async function renderRecipeBookPage(container){
       subSelects.length?h('div',{class:'form-group'},h('label',{class:'form-label'},t('lbl_output_subs')),subsDiv):null,
       h('div',{class:'modal-buttons'},
         h('button',{class:'btn btn-surface',onClick:()=>closeModal(m)},t('btn_cancel')),
+        h('button',{class:'btn btn-surface',onClick:async()=>{
+          const o=await collectOpts();if(!o) return;
+          closeModal(m);
+          openCookView(recipe,o);
+        }},t('btn_cook_view')),
         h('button',{class:'btn btn-accent',onClick:async()=>{
-          const portions=parseInt(portInput.value);
-          if(!portions||portions<1) return;
-          const substitutions={};
-          subSelects.forEach(({ri,sel})=>{
-            if(sel.value==='') return;
-            const s=ri.substitutes[parseInt(sel.value)];
-            substitutions[String(ri.id)]={ingredient_id:s.ingredient_id,ingredient_name:s.ingredient_name,ingredient_name_en:s.ingredient_name_en||'',quantity_per_person:s.quantity_per_person,unit:s.unit||ri.unit,preparation:s.preparation||''};
-          });
-          const prepEnMap={};
-          if(LANG==='en'){(await getPreparationMethods()).forEach(x=>{if(x.name_en) prepEnMap[x.name]=x.name_en;});}
+          const o=await collectOpts();if(!o) return;
           const dateStr=new Date().toLocaleDateString(LOCALE());
-          const recipeMaterials=await getRecipeMaterialsResolved(recipe.id);
-          const page=buildRecipePrintPage(recipe,{portions,substitutions,metaSpans:[`<span>${dateStr}</span>`],prepEnMap,recipeMaterials});
+          const page=buildRecipePrintPage(recipe,{...o,metaSpans:[`<span>${dateStr}</span>`]});
           openRecipePrintWindow(page,(LANG==='en'&&recipe.name_en)?recipe.name_en:recipe.name);
           closeModal(m);
         }},t('btn_export_pdf'))
       )
     ));
+    async function collectOpts(){
+      const portions=parseInt(portInput.value);
+      if(!portions||portions<1) return null;
+      const substitutions={};
+      subSelects.forEach(({ri,sel})=>{
+        if(sel.value==='') return;
+        const s=ri.substitutes[parseInt(sel.value)];
+        substitutions[String(ri.id)]={ingredient_id:s.ingredient_id,ingredient_name:s.ingredient_name,ingredient_name_en:s.ingredient_name_en||'',quantity_per_person:s.quantity_per_person,unit:s.unit||ri.unit,preparation:s.preparation||''};
+      });
+      const prepEnMap={};
+      if(LANG==='en'){(await getPreparationMethods()).forEach(x=>{if(x.name_en) prepEnMap[x.name]=x.name_en;});}
+      const recipeMaterials=await getRecipeMaterialsResolved(recipe.id);
+      return {portions,substitutions,prepEnMap,recipeMaterials};
+    }
   }
 
   async function recipeDialog(recipe){
@@ -7395,6 +7459,170 @@ function buildRecipePrintPage(recipe,{portions,substitutions={},metaSpans=[],pre
       <div class="notes-lines"><div class="note-line"></div><div class="note-line"></div><div class="note-line"></div><div class="note-line"></div><div class="note-line"></div></div>
     </div>
   </div>`;
+}
+
+// ── Kochansicht (Rezept am Handy anzeigen) ──────────────────────
+// Vollbild-Ansicht zum Kochen: große Schrift, Portionen live änderbar,
+// Zutaten/Schritte zum Abhaken, Bildschirm bleibt an (Wake Lock).
+// opts wie buildRecipePrintPage: portions, substitutions, prepEnMap, recipeMaterials
+function cookQtyStr(q,unit){
+  q=Number(q)||0;
+  let u=unit||'';
+  if(u==='kg'&&q>0&&q<1){q*=1000;u='g';}
+  else if(u==='L'&&q>0&&q<1){q*=1000;u='ml';}
+  else if(u==='g'&&q>=1000){q/=1000;u='kg';}
+  else if(u==='ml'&&q>=1000){q/=1000;u='L';}
+  const dec=(u==='g'||u==='ml')?0:(q>=100?0:(q>=10?1:2));
+  return `${fmtNum(q,dec)} ${u}`.trim();
+}
+function openCookView(recipe,{portions,substitutions={},prepEnMap={},recipeMaterials=[]}={}){
+  if(document.querySelector('.cook-view')) return;
+  let p=Math.max(1,parseInt(portions)||1);
+  const name=(LANG==='en'&&recipe.name_en)?recipe.name_en:recipe.name;
+  const pick=(de,en)=>(LANG==='en'&&en)?en:de;
+  const sizes=['m','l','xl'];
+  let size=_lsGet('kf_cook_size');if(!sizes.includes(size)) size='l';
+  const checked=new Set();
+
+  const view=h('div',{class:'cook-view','data-size':size,role:'dialog','aria-modal':'true','aria-label':name});
+  const portVal=h('input',{type:'number',min:'1',step:'1',value:String(p),class:'cook-port-input','aria-label':t('cal_portionen_unit')});
+  const stepOf=n=>n<10?1:(n<50?5:10);
+  const setP=n=>{n=Math.max(1,Math.round(n)||1);if(n===p) {portVal.value=String(p);return;}p=n;portVal.value=String(p);renderBody();};
+  portVal.addEventListener('change',()=>setP(parseInt(portVal.value)));
+  // ± springt auf runde Werte: 1er bis 10, 5er bis 50, danach 10er
+  const minus=h('button',{class:'cook-step-btn','aria-label':'−',onClick:()=>{const st=p<=10?1:(p<=50?5:10);setP(Math.ceil(p/st)*st-st);}},'−');
+  const plus=h('button',{class:'cook-step-btn','aria-label':'+',onClick:()=>{const st=stepOf(p);setP(Math.floor(p/st)*st+st);}},'+');
+  const sizeBtn=h('button',{class:'cook-icon-btn',title:t('cook_textsize'),'aria-label':t('cook_textsize'),onClick:()=>{
+    size=sizes[(sizes.indexOf(size)+1)%sizes.length];view.dataset.size=size;
+    try{localStorage.setItem('kf_cook_size',size);}catch(_){}
+  }},'Aa');
+  const closeBtn=h('button',{class:'cook-icon-btn',title:t('btn_close'),onClick:()=>close()},'✕');
+  const lockNote=h('div',{class:'cook-lock-note',hidden:'hidden'},t('cook_screen_on'));
+
+  view.appendChild(h('div',{class:'cook-head'},
+    h('div',{class:'cook-head-row'},h('div',{class:'cook-title'},name),sizeBtn,closeBtn),
+    h('div',{class:'cook-head-row cook-port'},minus,portVal,plus,h('span',{class:'cook-port-unit'},t('cal_portionen_unit')))
+  ));
+  const body=h('div',{class:'cook-body'});
+  view.appendChild(body);
+
+  function ingRow(ri,key,isOpt){
+    const sub=substitutions[String(ri.id)];
+    const ing=(sub&&sub.ingredient_name)?{...ri,ingredient_name:sub.ingredient_name,ingredient_name_en:sub.ingredient_name_en||'',quantity_per_person:sub.quantity_per_person,unit:sub.unit||ri.unit,preparation:sub.preparation||ri.preparation}:ri;
+    const total=(ing.quantity_per_person||0)*p;
+    const prep=ing.preparation?(LANG==='en'?(prepEnMap[ing.preparation]||ing.preparation):ing.preparation):'';
+    const ab=ri.ingredient_abschnitt||0;
+    const sub2=[];
+    if(prep) sub2.push(prep);
+    if(ab>0&&!(sub&&sub.ingredient_name)) sub2.push(t('cook_netto',cookQtyStr(total*(1-ab/100),ing.unit)));
+    if(sub&&sub.ingredient_name) sub2.push(`⇄ ${t('pdf_instead_of')} ${riDisplayName(ri)}`);
+    const row=h('li',{class:'cook-ing'+(checked.has(key)?' done':'')+(isOpt?' opt':''),onClick:()=>{
+      checked.has(key)?checked.delete(key):checked.add(key);row.classList.toggle('done');
+    }},
+      h('span',{class:'cook-check'}),
+      h('span',{class:'cook-qty'},cookQtyStr(total,ing.unit)),
+      h('span',{class:'cook-ing-name'},riDisplayName(ing),sub2.length?h('small',{},sub2.join(' · ')):null)
+    );
+    return row;
+  }
+
+  function renderBody(){
+    const st=view.scrollTop;
+    body.innerHTML='';
+    const desc=pick(recipe.description,recipe.description_en);
+    if(desc) body.appendChild(h('p',{class:'cook-desc'},desc));
+    const info=[];
+    if(recipe.zubereitung_zeit) info.push(h('span',{class:'cook-chip'},`${t('pdf_prep_time_label')}: ${recipe.zubereitung_zeit}`));
+    if(recipe.garzeit) info.push(h('span',{class:'cook-chip'},`${t('pdf_cook_time_label')}: ${recipe.garzeit}`));
+    if(recipe.volumen_liter&&recipe.volumen_portionen) info.push(h('span',{class:'cook-chip'},`${t('x_volume')}: ≈ ${fmtNum(recipe.volumen_liter/recipe.volumen_portionen*p,1)} L`));
+    if(info.length) body.appendChild(h('div',{class:'cook-chips'},info));
+
+    // Zutaten
+    const req=recipe.ingredients.filter(i=>!i.optional);
+    const opt=recipe.ingredients.filter(i=>i.optional);
+    if(recipe.ingredients.length){
+      body.appendChild(h('h3',{class:'cook-h'},t('cook_ings'),h('small',{},t('cook_tap_hint'))));
+      body.appendChild(h('ul',{class:'cook-list'},req.map(ri=>ingRow(ri,'i'+ri.id,false))));
+      if(opt.length){
+        body.appendChild(h('div',{class:'cook-sub-h'},t('recipe_optional_ings')));
+        body.appendChild(h('ul',{class:'cook-list'},opt.map(ri=>ingRow(ri,'i'+ri.id,true))));
+      }
+    }
+    // Material
+    if(recipeMaterials.length){
+      body.appendChild(h('h3',{class:'cook-h'},t('recipe_material_label').replace(/^\S+\s/,'')));
+      body.appendChild(h('ul',{class:'cook-list'},recipeMaterials.map((rm,ix)=>{
+        const key='m'+ix;
+        const row=h('li',{class:'cook-ing'+(checked.has(key)?' done':''),onClick:()=>{checked.has(key)?checked.delete(key):checked.add(key);row.classList.toggle('done');}},
+          h('span',{class:'cook-check'}),h('span',{class:'cook-qty'},`${rm.quantity||1}×`),
+          h('span',{class:'cook-ing-name'},rm.name,rm.note?h('small',{},rm.note):null));
+        return row;
+      })));
+    }
+    // Allergene
+    const ah=pick(recipe.allergen_hinweis,recipe.allergen_hinweis_en);
+    if(recipe.allergens.length||ah){
+      body.appendChild(h('h3',{class:'cook-h'},t('recipe_allergens_label')));
+      if(recipe.allergens.length) body.appendChild(h('div',{class:'cook-chips'},recipe.allergens.map(a=>h('span',{class:'cook-chip cook-chip-warn'},allergenDisplayName(a)))));
+      if(ah) body.appendChild(h('p',{class:'cook-muted'},ah));
+    }
+    // Zubereitung: jede Zeile ein Schritt zum Abhaken
+    const z=pick(recipe.zubereitung,recipe.zubereitung_en);
+    if(z){
+      const steps=z.split(/\n+/).map(s=>s.trim()).filter(Boolean);
+      body.appendChild(h('h3',{class:'cook-h'},t('recipe_preparation_label')));
+      const numbered=steps.some(s=>/^\d+[.)]\s/.test(s));
+      body.appendChild(h('ol',{class:'cook-steps'+(numbered?' own-num':'')},steps.map((s,ix)=>{
+        const key='s'+ix;
+        const li=h('li',{class:'cook-stepline'+(checked.has(key)?' done':''),onClick:()=>{checked.has(key)?checked.delete(key):checked.add(key);li.classList.toggle('done');}},s);
+        return li;
+      })));
+    }
+    const hn=pick(recipe.hinweis,recipe.hinweis_en);
+    if(hn){
+      body.appendChild(h('h3',{class:'cook-h'},t('recipe_note_label')));
+      body.appendChild(h('div',{class:'cook-note'},hn));
+    }
+    body.appendChild(lockNote);
+    view.scrollTop=st;
+  }
+
+  // Bildschirm anlassen, solange die Ansicht offen ist
+  let lock=null;
+  async function grabLock(){
+    try{
+      if(!('wakeLock' in navigator)||document.visibilityState!=='visible') return;
+      lock=await navigator.wakeLock.request('screen');
+      lockNote.hidden=false;
+      lock.addEventListener('release',()=>{lockNote.hidden=true;});
+    }catch(_){lockNote.hidden=true;}
+  }
+  const onVis=()=>{if(document.visibilityState==='visible'&&(!lock||lock.released)) grabLock();};
+  const onKey=e=>{if(e.key==='Escape'&&!document.querySelector('#modal-root .modal-overlay')){e.preventDefault();close();}};
+  // Zurück-Taste am Handy schließt die Ansicht statt die App
+  let closed=false;
+  function teardown(){
+    if(closed) return;closed=true;
+    try{lock&&lock.release();}catch(_){}
+    document.removeEventListener('visibilitychange',onVis);
+    document.removeEventListener('keydown',onKey);
+    window.removeEventListener('popstate',onPop);
+    view.remove();
+  }
+  const onPop=()=>teardown();
+  function close(){
+    if(history.state&&history.state.kfCookView) history.back();
+    else teardown();
+  }
+  try{history.pushState({kfCookView:1},'');}catch(_){}
+  window.addEventListener('popstate',onPop);
+  document.addEventListener('visibilitychange',onVis);
+  document.addEventListener('keydown',onKey);
+
+  renderBody();
+  document.body.appendChild(view);
+  grabLock();
+  closeBtn.focus();
 }
 
 // Öffnet das Druckfenster mit den übergebenen Rezeptseiten
