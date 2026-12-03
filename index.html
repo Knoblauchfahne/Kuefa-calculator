@@ -77,6 +77,13 @@ input,select,textarea,button{font-family:inherit;font-size:inherit}
 .nav-btn:hover{background:var(--surface2)}
 .nav-btn .ic{width:17px;height:17px}
 .ct-unit-suffix{display:none}
+/* Portionen-Matrix: Summen */
+.cal-matrix .cm-sum{text-align:right;font-weight:600;font-variant-numeric:tabular-nums;padding-right:10px;white-space:nowrap}
+.cal-matrix tfoot td{border-top:2px solid var(--border);padding-top:8px;font-weight:700;font-size:var(--fs-sm)}
+.cal-matrix tfoot td:first-child{color:var(--text-muted);text-transform:uppercase;letter-spacing:.06em;font-size:var(--fs-xs)}
+.cal-matrix .cm-all{font-size:var(--fs-base)}
+.cm-summary{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.cm-pill{font-size:var(--fs-xs);font-weight:600;padding:3px 10px;border-radius:99px;background:var(--surface3);color:var(--text);font-variant-numeric:tabular-nums}
 /* Ziffern gleich breit, damit Zahlen in Spalten bündig stehen */
 .cal-matrix input,input[type=number],.summary-card .value,.ct-price,.num{font-variant-numeric:tabular-nums}
 .nav-group{font-size:var(--fs-xs);font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--text-muted);padding:14px 12px 4px;opacity:.8}
@@ -188,13 +195,13 @@ label.checkbox input{accent-color:var(--text);width:16px;height:16px}
 /* ── Action Bar ───────────────────────────────────────────── */
 .action-bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 /* Aktions-Umschalter im Seitenkopf */
-.action-switch{display:flex;align-items:center;gap:6px;margin-top:4px}
-.action-switch-label{font-size:12px;color:var(--text-muted)}
-.action-switch select{padding:3px 8px;font-size:12px;max-width:260px}
+.action-switch{display:flex;align-items:center;gap:8px;margin-top:6px}
+.action-switch-label{font-size:var(--fs-xs);color:var(--text-muted)}
+.action-switch select{padding:4px 28px 4px 12px;font-size:var(--fs-sm);font-weight:600;max-width:280px;border-radius:99px;border:1px solid var(--border);background-color:var(--surface3);color:var(--text)}
 /* Fortschritt der Aktion */
 .prog-card{margin-top:12px;padding:12px}
-.prog-title{font-size:13px;font-weight:700;margin-bottom:6px}
-.prog-row{display:flex;align-items:flex-start;gap:8px;width:100%;text-align:left;background:transparent;border:none;color:var(--text);padding:6px 4px;border-radius:6px;font:inherit}
+.prog-title{font-size:var(--fs-md);font-weight:700;margin-bottom:6px}
+.prog-row{display:flex;align-items:flex-start;gap:8px;width:100%;text-align:left;background:transparent;border:none;color:var(--text);padding:6px 4px;border-radius:var(--r-md);font:inherit}
 button.prog-row{cursor:pointer}
 button.prog-row:hover{background:var(--surface2)}
 .prog-dot{width:10px;height:10px;border-radius:50%;margin-top:4px;flex-shrink:0;background:var(--text-muted)}
@@ -202,12 +209,12 @@ button.prog-row:hover{background:var(--surface2)}
 .prog-warn .prog-dot{background:var(--warn)}
 .prog-todo .prog-dot{background:transparent;border:2px solid var(--text-muted)}
 .prog-text{display:flex;flex-direction:column;min-width:0}
-.prog-label{font-size:12px;font-weight:600}
-.prog-value{font-size:11px;color:var(--text-muted)}
+.prog-label{font-size:var(--fs-sm);font-weight:600}
+.prog-value{font-size:var(--fs-xs);color:var(--text-muted)}
 .prog-warn .prog-value{color:var(--warn)}
-.prog-hint{font-size:11px;color:var(--text-muted);padding:2px 4px 4px 22px}
-.apply-all-btn{margin-top:4px;font-size:11px}
-.notice-warn{background:var(--warn-dim);color:var(--warn);border-radius:8px;padding:8px 12px;font-size:12px;font-weight:600;margin-bottom:8px}
+.prog-hint{font-size:var(--fs-xs);color:var(--text-muted);padding:2px 4px 4px 22px}
+.apply-all-btn{margin-top:4px;font-size:var(--fs-xs)}
+.notice-warn{background:var(--warn-dim);color:var(--warn);border-radius:var(--r-md);padding:8px 12px;font-size:var(--fs-sm);font-weight:600;margin-bottom:8px}
 .action-bar select{min-width:260px}
 
 /* ── Two-Col Layout ───────────────────────────────────────── */
@@ -295,6 +302,8 @@ button.prog-row:hover{background:var(--surface2)}
   .page-header h1{font-size:var(--fs-lg);width:100%}
   .page-header>div{display:flex;flex-wrap:wrap;gap:6px;width:100%}
   .page-header .btn{font-size:var(--fs-xs);padding:5px 10px}
+  /* Hauptaktion („+ Neu …") schwebt unten rechts, mit dem Daumen erreichbar */
+  .page-header .btn-accent{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:900;padding:12px 18px;font-size:var(--fs-md);border-radius:99px;box-shadow:0 6px 18px rgba(0,0,0,.35)}
   /* Body */
   .page-body{padding:10px 10px 80px 10px;overflow-x:hidden}
   /* Two-col: stack vertically */
@@ -311,7 +320,7 @@ button.prog-row:hover{background:var(--surface2)}
   .filter-row>.search-input{flex-basis:100%!important}
   .tag-filter-wrap{flex-shrink:1}
   .og-dec{width:28px;height:28px}
-  #toast-root{left:12px;right:12px;bottom:12px;align-items:stretch}
+  #toast-root{left:12px;right:12px;bottom:76px;align-items:stretch}
   .toast{max-width:none}
   /* Forms */
   .form-row{flex-direction:column}
@@ -1421,6 +1430,10 @@ de: {
   x_nav_grp_plan: 'Planen',
   x_nav_grp_kitchen: 'Küche',
   x_nav_grp_tools: 'Werkzeuge',
+  x_cal_sum_col: 'Summe',
+  x_cal_pill_portions: '{0} Portionen',
+  x_cal_pill_meals: '{0} Mahlzeiten',
+  x_cal_pill_days: '{0} Kochtage',
 },
 en: {
   // ── nav ────────────────────────────────────────
@@ -2319,6 +2332,10 @@ en: {
   x_nav_grp_plan: 'Plan',
   x_nav_grp_kitchen: 'Kitchen',
   x_nav_grp_tools: 'Tools',
+  x_cal_sum_col: 'Sum',
+  x_cal_pill_portions: '{0} portions',
+  x_cal_pill_meals: '{0} meals',
+  x_cal_pill_days: '{0} cooking days',
 }
 };
 let LANG = localStorage.getItem('kuefa-lang') || 'de';
@@ -3924,8 +3941,26 @@ async function renderCalendarPage(container){
     const hrow=h('tr',{});
     hrow.appendChild(h('th',{},t('cal_col_day')));
     mealTypes.forEach(mt=>hrow.appendChild(h('th',{},mealTypeEnMap[mt]||mt)));
+    hrow.appendChild(h('th',{class:'cm-sum'},t('x_cal_sum_col')));
     hrow.appendChild(h('th',{},''));
     table.appendChild(h('thead',{},hrow));
+    // Summen: pro Tag (Spalte rechts), pro Mahlzeit (Fußzeile) und gesamt
+    const sumEls={day:{},meal:{},all:null};
+    const summaryLine=h('div',{class:'cm-summary'});
+    function refreshSums(){
+      let all=0,meals=0;const mealTot={};
+      cookingDays.forEach(cd=>{
+        let d=0;(slotsByDay[cd.id]||[]).forEach(sl=>{const n=sl.portion_count||0;d+=n;meals++;mealTot[sl.meal_type]=(mealTot[sl.meal_type]||0)+n;});
+        all+=d;if(sumEls.day[cd.id]) sumEls.day[cd.id].textContent=d?fmtNum(d):'—';
+      });
+      mealTypes.forEach(mt=>{if(sumEls.meal[mt]) sumEls.meal[mt].textContent=mealTot[mt]?fmtNum(mealTot[mt]):'—';});
+      if(sumEls.all) sumEls.all.textContent=fmtNum(all);
+      summaryLine.innerHTML='';
+      summaryLine.append(
+        h('span',{class:'cm-pill'},t('x_cal_pill_portions',fmtNum(all))),
+        h('span',{class:'cm-pill'},t('x_cal_pill_meals',meals)),
+        h('span',{class:'cm-pill'},t('x_cal_pill_days',cookingDays.length)));
+    }
     const tbody=h('tbody',{});
     cookingDays.forEach((cd,idx)=>{
       const tr=h('tr',{});
@@ -3942,10 +3977,13 @@ async function renderCalendarPage(container){
           else{input.value='';return;}
           slotsByDay[cd.id]=await getMealSlots(cd.id);
           if(dayMetaEls[cd.id]) dayMetaEls[cd.id].textContent=dayMetaText(slotsByDay[cd.id]);
+          refreshSums();
           refreshProgress();
         });
         tr.appendChild(h('td',{},input));
       });
+      sumEls.day[cd.id]=h('td',{class:'cm-sum'});
+      tr.appendChild(sumEls.day[cd.id]);
       const actionTd=h('td',{});
       if(idx>0) actionTd.appendChild(h('button',{class:'btn-icon btn-ghost',title:t('cal_copy_prev_day'),onClick:async()=>{
         await copyDaySlots(cookingDays[idx-1].id,cd.id);
@@ -3955,8 +3993,16 @@ async function renderCalendarPage(container){
       tbody.appendChild(tr);
     });
     table.appendChild(tbody);
+    const frow=h('tr',{});
+    frow.appendChild(h('td',{},t('x_total')));
+    mealTypes.forEach(mt=>{sumEls.meal[mt]=h('td',{class:'cm-sum'});frow.appendChild(sumEls.meal[mt]);});
+    sumEls.all=h('td',{class:'cm-sum cm-all'});frow.appendChild(sumEls.all);
+    frow.appendChild(h('td',{}));
+    table.appendChild(h('tfoot',{},frow));
     wrap.appendChild(table);
     mCard.appendChild(wrap);
+    mCard.appendChild(summaryLine);
+    refreshSums();
     mealPanel.appendChild(mCard);
   }
 
