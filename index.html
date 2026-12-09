@@ -183,6 +183,23 @@ label.checkbox input{accent-color:var(--text);width:16px;height:16px}
 .cook-h{font-size:1em;font-weight:700;margin:22px 0 8px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
 .cook-h small{font-size:.7em;font-weight:400;color:var(--text-muted)}
 .cook-sub-h{font-size:.85em;font-style:italic;color:var(--text-muted);margin:12px 0 4px}
+/* Zwischenprodukte */
+.zp-row{display:flex;align-items:center;gap:6px;padding:6px 8px;margin-bottom:4px;background:var(--surface2);border:1px solid var(--border);border-radius:var(--r-md)}
+.zp-row-main{flex:1;min-width:0;display:flex;flex-direction:column}
+.zp-row-title{font-size:var(--fs-sm);font-weight:600}
+.zp-row-meta,.zp-hint{font-size:var(--fs-xs);color:var(--text-muted)}
+.zp-pick-list{max-height:240px;overflow-y:auto;border:1px solid var(--border);border-radius:var(--r-md);padding:4px 8px;background:var(--surface2)}
+.zp-pick-list label.zp-pick-item{display:flex;padding:4px 0;margin:0}
+.zp-badge{font-size:11px;padding:1px 6px;border-radius:8px;background:var(--surface3);color:var(--text);border:1px solid var(--border);font-weight:600;white-space:nowrap}
+.zp-sec-h{font-weight:700;font-size:13px;margin:16px 0 8px;color:var(--text)}
+.zp-box{padding:8px 10px;margin-bottom:6px;background:var(--surface2);border:1px solid var(--border);border-left:3px solid var(--text-muted);border-radius:var(--r-md)}
+.zp-box.opt{border-left-style:dashed}
+.zp-box-head{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:13px}
+.zp-tag{font-size:11px;padding:0 6px;border-radius:8px;background:var(--surface3);color:var(--text-muted)}
+.zp-box-opts{font-size:13px;margin:2px 0}
+.zp-link{background:none;border:none;padding:0;color:var(--text);text-decoration:underline;cursor:pointer;font:inherit}
+.zp-assign-info{display:block;font-size:11px;color:var(--text-muted);margin-top:1px}
+.cook-zp-h{border-top:1px dashed var(--border);padding-top:14px}
 .cook-list{list-style:none;margin:0;padding:0;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);overflow:hidden}
 .cook-ing{display:flex;align-items:flex-start;gap:12px;padding:12px 14px;border-top:1px solid var(--border);cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none}
 .cook-ing:first-child{border-top:none}
@@ -1367,7 +1384,7 @@ de: {
   help_special_title: '📄  Einkaufsliste nach Rezept',
   help_special_text: 'Hier weist du den Mahlzeit-Slots konkrete Rezepte, Beilagen und Allergie-Essen zu. Die Einkaufsliste wird dann auf Zutatenebene berechnet. Bei mehreren Rezepten pro Slot werden die Portionen automatisch gleichmäßig aufgeteilt, genau so mit den Beilagen. Du kannst die Aufteilung aber auch manuell anpassen. Eine Summenanzeige warnt dich, wenn die Teilportionen nicht mit der definierten Gesamtzahl übereinstimmen. Allergie-Essen werden separat mit eigenen Portionszahlen verwaltet (Empfehlung: ca. 1% der Gesamtportionen). Über die Bestellgruppen-Leiste oben kannst du Kochtage verschiedenen Bestellungen zuordnen (z.B. Bestellung 1 für Tag 1–4, Bestellung 2 für Tag 5–8). Beim Generieren werden separate Einkaufslisten pro Bestellgruppe erzeugt. Über den Rezepte Drucken Button kann eine PDF-Datei erzeugt werden, welche die Rezepte für jede einzelne Mahlzeit ausgibt. Wenn ein Rezept Zutaten-Substitutionen enthält, erscheint beim Zuweisen ein Dialog, in dem du pro Zutat zwischen Original und Substitut wählen kannst. Die Einkaufsliste und das PDF verwenden dann automatisch die gewählten Substitutionen. Zuweisungen mit aktiven Substitutionen werden mit einem ⇄-Symbol gekennzeichnet.',
   help_recipe_title: '📖  Rezeptbuch',
-  help_recipe_text: 'Deine Rezeptsammlung. Jedes Rezept enthält Zutaten (mit Menge pro Person und Verarbeitungsmethode), Zubereitungsschritte, Hinweise und optional Zeitangaben. Beim Erstellen kannst du angeben, für wie viele Portionen deine Mengenangaben gelten — die App rechnet automatisch auf 1 Person herunter. Zutaten können als optional markiert werden; diese erscheinen in der Einkaufsliste mit dem Label „(optional)". Jede Zutat kann ein oder mehrere Substitutionen (Ersatzzutaten) haben — klicke auf den ⇄-Button neben einer Zutat, um Substitutionen zu definieren. Diese werden im Rezeptdetail mit „↳ oder:" angezeigt und beim Export/Import als „→ Substitut:"-Zeilen übertragen. Rezepte können als „Allergieessen" markiert werden, damit sie beim Zuweisen von Allergie-Essen zur Auswahl stehen. Rezepte werden den gleichen Mahlzeitkategorien zugeordnet wie die Standardmahlzeiten (z.B. Frühstück, Mittagessen). Dadurch werden in der Einkaufsliste nur passende Rezepte pro Mahlzeit angeboten. Zusätzlich können Rezepte mit frei definierbaren Tags versehen werden, um sie flexibel zu kategorisieren und zu filtern (z.B. „vegan", „schnell", „Sommer"). Du kannst Rezepte als .txt-Datei importieren und exportieren, duplizieren oder über eine Maske neu erstellen. Optional lassen sich benötigtes Material aus der Materialliste (Anzahl + Notiz) sowie das Volumen des fertigen Gerichts angeben („100 Portionen ergeben 35 L") — Grundlage für die Topf-Auswahl bei großen Aktionen. Über „🖨 Ausgeben" lässt sich jedes Rezept auch ohne Kochaktion direkt für eine beliebige Portionszahl ausgeben — inkl. Substitutions-Auswahl, als dieselbe A4-Rezeptseite wie beim Einkaufen nach Rezept.',
+  help_recipe_text: 'Deine Rezeptsammlung. Jedes Rezept enthält Zutaten (mit Menge pro Person und Verarbeitungsmethode), Zubereitungsschritte, Hinweise und optional Zeitangaben. Beim Erstellen kannst du angeben, für wie viele Portionen deine Mengenangaben gelten — die App rechnet automatisch auf 1 Person herunter. Zutaten können als optional markiert werden; diese erscheinen in der Einkaufsliste mit dem Label „(optional)". Jede Zutat kann ein oder mehrere Substitutionen (Ersatzzutaten) haben — klicke auf den ⇄-Button neben einer Zutat, um Substitutionen zu definieren. Diese werden im Rezeptdetail mit „↳ oder:" angezeigt und beim Export/Import als „→ Substitut:"-Zeilen übertragen. Rezepte können als „Allergieessen" markiert werden, damit sie beim Zuweisen von Allergie-Essen zur Auswahl stehen. Rezepte werden den gleichen Mahlzeitkategorien zugeordnet wie die Standardmahlzeiten (z.B. Frühstück, Mittagessen). Dadurch werden in der Einkaufsliste nur passende Rezepte pro Mahlzeit angeboten. Zusätzlich können Rezepte mit frei definierbaren Tags versehen werden, um sie flexibel zu kategorisieren und zu filtern (z.B. „vegan", „schnell", „Sommer"). Du kannst Rezepte als .txt-Datei importieren und exportieren, duplizieren oder über eine Maske neu erstellen. Optional lassen sich benötigtes Material aus der Materialliste (Anzahl + Notiz) sowie das Volumen des fertigen Gerichts angeben („100 Portionen ergeben 35 L") — Grundlage für die Topf-Auswahl bei großen Aktionen. Über „🖨 Ausgeben" lässt sich jedes Rezept auch ohne Kochaktion direkt für eine beliebige Portionszahl ausgeben — inkl. Substitutions-Auswahl, als dieselbe A4-Rezeptseite wie beim Einkaufen nach Rezept. Zwischenprodukte: Markiere ein Rezept (z.B. Pizzateig, Sauce) unter Kategorien als „Zwischenprodukt". In einem anderen Rezept bindest du es über „+ Zwischenprodukt" ein — mit einer oder mehreren Rezepten zur Wahl, als Pflicht oder optional und mit einer Menge je Portion (1 = eine Portion Zwischenprodukt pro Portion des Gerichts). Zutaten und Zubereitung des gewählten Zwischenprodukts fließen in Einkaufsliste, Rezeptdruck und Kochansicht ein; die Wahl triffst du beim Zuweisen bzw. Ausgeben.',
   help_ingredients_title: '📦  Zutaten',
   help_ingredients_text: 'Die Zutatendatenbank. Jede Zutat hat einen Namen, eine Einheit (kg, l, etc.), einen Preis pro Einheit als Referenz, eine Kategorie, einen Abschnitt-Wert (% Verlust beim Schälen/Schneiden), einen Kochfaktor (Gewichtsänderung beim Kochen), einen Quellfaktor (Gewichtsänderung beim Einweichen/Quellen), Verarbeitungs- und Lagerhinweise, zugeordnete Allergene sowie frei definierbare Tags (z.B. „bio", „regional", „TK"). Tags helfen beim Filtern und bei der Suche nach Zutaten — auch innerhalb der Rezeptbearbeitung. Der Abschnitt-Wert wird bei der Bestellmengenberechnung automatisch aufgeschlagen und im Rezept als Netto-Menge angezeigt. Der Kochfaktor ist ein Multiplikator (1 = unverändert, 2.6 = trockene Kichererbsen werden gekocht 2,6-fach schwerer, 0.15 = Spinat schrumpft beim Garen auf 15%) und wird in Rezept und PDF als Gekocht-Spalte dargestellt – rein informativ, damit der Koch weiß, wie viel am Ende auf dem Teller landet. Der Quellfaktor funktioniert genauso, bezieht sich aber aufs Einweichen (2.4 = Bulgur trocken→gequollen) und erscheint als eigene Gequollen-Spalte. Die Einheit wird automatisch in die Rezepte übernommen. Zutaten lassen sich als .csv oder .txt exportieren und importieren.',
   help_stock_title: '🗄  Lager',
@@ -1483,6 +1500,37 @@ de: {
   x_cal_pill_portions: '{0} Portionen',
   x_cal_pill_meals: '{0} Mahlzeiten',
   x_cal_pill_days: '{0} Kochtage',
+  // ── Zwischenprodukte ──
+  zp_label: 'Zwischenprodukt',
+  zp_label_hint: 'Als Zwischenprodukt (z.B. Pizzateig, Sauce) kann dieses Rezept in anderen Rezepten eingebunden werden',
+  zp_section: 'Zwischenprodukte',
+  zp_btn_add: '+  Zwischenprodukt',
+  zp_none_in_recipe: 'Keine Zwischenprodukte. Über „+ Zwischenprodukt" bindest du z.B. einen Pizzateig oder eine Sauce ein.',
+  zp_dlg_add: 'Zwischenprodukt hinzufügen',
+  zp_dlg_edit: 'Zwischenprodukt bearbeiten',
+  zp_dlg_no_candidates: 'Es gibt noch keine Rezepte mit dem Label „Zwischenprodukt". Markiere zuerst z.B. deinen Pizzateig im Rezept als Zwischenprodukt.',
+  zp_lbl_options: 'Rezepte, die hier zur Wahl stehen',
+  zp_lbl_default: 'Standard-Auswahl',
+  zp_lbl_label: 'Bezeichnung (optional, z.B. „Teig")',
+  zp_ph_label: 'leer = Name des Rezepts',
+  zp_lbl_optional: 'Optional — kann beim Kochen weggelassen werden',
+  zp_lbl_factor: 'Menge je Portion',
+  zp_factor_hint: '1 = eine Portion Zwischenprodukt pro Portion des Gerichts, 0,5 = eine halbe',
+  zp_factor_short: '{0}× je Portion',
+  zp_required: 'Pflicht',
+  zp_msg_pick_one: 'Bitte mindestens ein Rezept auswählen.',
+  zp_missing: 'Rezept nicht mehr vorhanden',
+  zp_used_in: 'Verwendet in',
+  zp_used_in_none: 'Noch in keinem Rezept eingebunden.',
+  zp_cost_hint: 'Mit Zwischenprodukten (Standard-Auswahl): +{0} € pro Person, zusammen {1} €',
+  zp_badge: 'Zwischenprodukt',
+  zp_filter: 'Nur Zwischenprodukte',
+  zp_without: 'ohne',
+  zp_dlg_choices: 'Auswahl für „{0}"',
+  zp_choices_hint: 'Wähle die Zwischenprodukte für dieses Gericht:',
+  zp_pdf_part: 'Zwischenprodukt: {0}',
+  zp_for_portions: 'für {0} Portionen',
+  zp_prep_of: 'Zubereitung – {0}',
 },
 en: {
   // ── nav ────────────────────────────────────────
@@ -2275,7 +2323,7 @@ en: {
   help_special_title: '📄  Shopping List by Recipe',
   help_special_text: 'Assign specific recipes, side dishes and allergy meals to meal slots here. The shopping list is then calculated at ingredient level. For multiple recipes per slot, servings are automatically split evenly — same for side dishes. You can also adjust the split manually. A total display warns you when partial servings do not match the defined total. Allergy meals are managed separately with their own serving counts (recommendation: approx. 1% of total servings). Use the order group bar at the top to assign cooking days to different orders (e.g. Order 1 for days 1–4, Order 2 for days 5–8). When generating, separate shopping lists per order group are created. The Print Recipes button generates a PDF with recipes for each individual meal. If a recipe contains ingredient substitutions, a dialog appears on assignment letting you choose between original and substitute per ingredient. The shopping list and PDF then use the chosen substitutions automatically. Assignments with active substitutions are marked with a ⇄ symbol.',
   help_recipe_title: '📖  Recipe Book',
-  help_recipe_text: 'Your recipe collection. Each recipe contains ingredients (with quantity per person and processing method), preparation steps, notes and optional time information. When creating, you can specify how many servings your quantities are for — the app automatically divides down to 1 person. Ingredients can be marked as optional; these appear in the shopping list with the label "(optional)". Each ingredient can have one or more substitutions (alternative ingredients) — click the ⇄ button next to an ingredient to define substitutions. They are shown in the recipe detail as "↳ or:" and exported/imported as "→ Substitute:" lines. Recipes can be marked as "Allergy meal" so they appear as an allergy alternative during assignment. Recipes are assigned to the same meal categories as standard meals (e.g. Breakfast, Lunch). This ensures only matching recipes are offered per meal in the shopping list. Recipes can also be tagged with freely definable tags for flexible categorisation and filtering (e.g. "vegan", "quick", "summer"). You can import and export recipes as .txt files, duplicate them or create new ones via a form. Optionally, required equipment from the material list (count + note) and the volume of the finished dish can be specified ("100 servings yield 35 L") — the basis for pot selection at large events. Via "🖨 Print", any recipe can be printed directly for any number of servings without a cooking event — including substitution selection, as the same A4 recipe page used in shopping by recipe.',
+  help_recipe_text: 'Your recipe collection. Each recipe contains ingredients (with quantity per person and processing method), preparation steps, notes and optional time information. When creating, you can specify how many servings your quantities are for — the app automatically divides down to 1 person. Ingredients can be marked as optional; these appear in the shopping list with the label "(optional)". Each ingredient can have one or more substitutions (alternative ingredients) — click the ⇄ button next to an ingredient to define substitutions. They are shown in the recipe detail as "↳ or:" and exported/imported as "→ Substitute:" lines. Recipes can be marked as "Allergy meal" so they appear as an allergy alternative during assignment. Recipes are assigned to the same meal categories as standard meals (e.g. Breakfast, Lunch). This ensures only matching recipes are offered per meal in the shopping list. Recipes can also be tagged with freely definable tags for flexible categorisation and filtering (e.g. "vegan", "quick", "summer"). You can import and export recipes as .txt files, duplicate them or create new ones via a form. Optionally, required equipment from the material list (count + note) and the volume of the finished dish can be specified ("100 servings yield 35 L") — the basis for pot selection at large events. Via "🖨 Print", any recipe can be printed directly for any number of servings without a cooking event — including substitution selection, as the same A4 recipe page used in shopping by recipe. Intermediates: label a recipe (e.g. pizza dough, sauce) as "Intermediate" under categories. In another recipe, include it via "+ Intermediate" — with one or more recipes to choose from, required or optional, and an amount per serving (1 = one serving of the intermediate per serving of the dish). Ingredients and preparation of the chosen intermediate flow into the shopping list, recipe print and cooking view; you choose when assigning or printing.',
   help_ingredients_title: '📦  Ingredients',
   help_ingredients_text: 'The ingredient database. Each ingredient has a name, a unit (kg, l, etc.), a reference price per unit, a category, a trim value (% loss during peeling/cutting), a cook factor (weight change during cooking), a swell factor (weight change during soaking), processing and storage notes, assigned allergens and freely definable tags (e.g. "organic", "regional", "frozen"). Tags help with filtering and searching for ingredients — including within recipe editing. The trim value is automatically added to order quantities and shown in recipes as the net quantity. The cook factor is a multiplier (1 = unchanged, 2.6 = dry chickpeas become 2.6× heavier when cooked, 0.15 = spinach shrinks to 15% when cooked) and is shown in recipes and PDFs as a "Cooked" column — purely informational so the chef knows how much ends up on the plate. The swell factor works the same way but refers to soaking (2.4 = dry bulgur becomes 2.4x heavier) and appears as its own Soaked column. The unit is automatically adopted into recipes. Ingredients can be exported and imported as .csv or .txt files.',
   help_stock_title: '🗄  Storage',
@@ -2391,6 +2439,37 @@ en: {
   x_cal_pill_portions: '{0} portions',
   x_cal_pill_meals: '{0} meals',
   x_cal_pill_days: '{0} cooking days',
+  // ── intermediates ──
+  zp_label: 'Intermediate',
+  zp_label_hint: 'As an intermediate (e.g. pizza dough, sauce) this recipe can be used inside other recipes',
+  zp_section: 'Intermediates',
+  zp_btn_add: '+  Intermediate',
+  zp_none_in_recipe: 'No intermediates. Use "+ Intermediate" to include e.g. a pizza dough or a sauce.',
+  zp_dlg_add: 'Add intermediate',
+  zp_dlg_edit: 'Edit intermediate',
+  zp_dlg_no_candidates: 'No recipe is labelled "Intermediate" yet. First mark e.g. your pizza dough recipe as intermediate.',
+  zp_lbl_options: 'Recipes to choose from',
+  zp_lbl_default: 'Default choice',
+  zp_lbl_label: 'Label (optional, e.g. "Dough")',
+  zp_ph_label: 'empty = recipe name',
+  zp_lbl_optional: 'Optional — can be left out when cooking',
+  zp_lbl_factor: 'Amount per serving',
+  zp_factor_hint: '1 = one serving of the intermediate per serving of the dish, 0.5 = half',
+  zp_factor_short: '{0}× per serving',
+  zp_required: 'Required',
+  zp_msg_pick_one: 'Please select at least one recipe.',
+  zp_missing: 'Recipe no longer exists',
+  zp_used_in: 'Used in',
+  zp_used_in_none: 'Not used in any recipe yet.',
+  zp_cost_hint: 'With intermediates (default choice): +{0} € per person, total {1} €',
+  zp_badge: 'Intermediate',
+  zp_filter: 'Intermediates only',
+  zp_without: 'without',
+  zp_dlg_choices: 'Choices for "{0}"',
+  zp_choices_hint: 'Choose the intermediates for this dish:',
+  zp_pdf_part: 'Intermediate: {0}',
+  zp_for_portions: 'for {0} servings',
+  zp_prep_of: 'Preparation – {0}',
 }
 };
 let LANG = localStorage.getItem('kuefa-lang') || 'de';
@@ -3020,7 +3099,7 @@ async function getRecipes(){
   return recipes;
 }
 async function createRecipe(name,desc,catIds,ingsData,extra={}){
-  const id=await dbAdd('recipes',{name,description:desc,name_en:extra.name_en||'',description_en:extra.description_en||'',zubereitung_zeit:extra.zubereitung_zeit||'',garzeit:extra.garzeit||'',zubereitung:extra.zubereitung||'',zubereitung_en:extra.zubereitung_en||'',hinweis:extra.hinweis||'',hinweis_en:extra.hinweis_en||'',allergen_hinweis:extra.allergen_hinweis||'',allergen_hinweis_en:extra.allergen_hinweis_en||'',is_allergy_friendly:extra.is_allergy_friendly||false,volumen_liter:extra.volumen_liter??null,volumen_portionen:extra.volumen_portionen??null,created_at:new Date().toISOString()});
+  const id=await dbAdd('recipes',{name,description:desc,name_en:extra.name_en||'',description_en:extra.description_en||'',zubereitung_zeit:extra.zubereitung_zeit||'',garzeit:extra.garzeit||'',zubereitung:extra.zubereitung||'',zubereitung_en:extra.zubereitung_en||'',hinweis:extra.hinweis||'',hinweis_en:extra.hinweis_en||'',allergen_hinweis:extra.allergen_hinweis||'',allergen_hinweis_en:extra.allergen_hinweis_en||'',is_allergy_friendly:extra.is_allergy_friendly||false,volumen_liter:extra.volumen_liter??null,volumen_portionen:extra.volumen_portionen??null,is_intermediate:!!extra.is_intermediate,intermediates:Array.isArray(extra.intermediates)?extra.intermediates:[],created_at:new Date().toISOString()});
   for(const cid of catIds) await dbAdd('recipe_categories',{recipe_id:id,category_id:cid});
   for(const i of ingsData){const riId=await dbAdd('recipe_ingredients',{recipe_id:id,ingredient_id:i.ingredient_id,quantity_per_person:i.quantity_per_person,unit:i.unit,preparation:i.preparation||'',optional:i.optional||false});if(i.substitutes&&i.substitutes.length) await setSubstitutes(riId,i.substitutes);}
   if(extra.allergenIds) await setRecipeAllergens(id,extra.allergenIds);
@@ -3029,7 +3108,7 @@ async function createRecipe(name,desc,catIds,ingsData,extra={}){
 }
 async function updateRecipe(id,name,desc,catIds,ingsData,extra={}){
   const existing=await dbGet('recipes',id);
-  await dbPut('recipes',{id,name,description:desc,name_en:extra.name_en||'',description_en:extra.description_en||'',zubereitung_zeit:extra.zubereitung_zeit||'',garzeit:extra.garzeit||'',zubereitung:extra.zubereitung||'',zubereitung_en:extra.zubereitung_en||'',hinweis:extra.hinweis||'',hinweis_en:extra.hinweis_en||'',allergen_hinweis:extra.allergen_hinweis||'',allergen_hinweis_en:extra.allergen_hinweis_en||'',is_allergy_friendly:extra.is_allergy_friendly||false,volumen_liter:extra.volumen_liter??null,volumen_portionen:extra.volumen_portionen??null,created_at:existing?.created_at||'',updated_at:new Date().toISOString()});
+  await dbPut('recipes',{id,name,description:desc,name_en:extra.name_en||'',description_en:extra.description_en||'',zubereitung_zeit:extra.zubereitung_zeit||'',garzeit:extra.garzeit||'',zubereitung:extra.zubereitung||'',zubereitung_en:extra.zubereitung_en||'',hinweis:extra.hinweis||'',hinweis_en:extra.hinweis_en||'',allergen_hinweis:extra.allergen_hinweis||'',allergen_hinweis_en:extra.allergen_hinweis_en||'',is_allergy_friendly:extra.is_allergy_friendly||false,volumen_liter:extra.volumen_liter??null,volumen_portionen:extra.volumen_portionen??null,is_intermediate:extra.is_intermediate!==undefined?!!extra.is_intermediate:!!existing?.is_intermediate,intermediates:Array.isArray(extra.intermediates)?extra.intermediates:(Array.isArray(existing?.intermediates)?existing.intermediates:[]),created_at:existing?.created_at||'',updated_at:new Date().toISOString()});
   await dbDelByIndex('recipe_categories','recipe_id',id);
   await deleteSubstitutesForRecipeIngredients(id);
   await dbDelByIndex('recipe_ingredients','recipe_id',id);
@@ -3049,8 +3128,90 @@ async function deleteRecipe(id){
   for(const a of allAssign){if(a.recipe_id===id) await dbDel('assignments',a.id);}
   await dbDelByIndex('recipe_materials','recipe_id',id);
   await dbDel('recipes',id);
+  // Als Zwischenprodukt-Option aus anderen Rezepten austragen
+  for(const r of await dbGetAll('recipes')){
+    if(!zpSlots(r).some(x=>x.options.includes(id))) continue;
+    r.intermediates=r.intermediates.map(x=>({...x,options:(x.options||[]).filter(o=>o!==id)})).filter(x=>x.options.length);
+    await dbPut('recipes',r);
+  }
 }
-function exportRecipeToText(recipe){
+// ── Zwischenprodukte ─────────────────────────────────────────────
+// Ein Rezept mit dem Label „Zwischenprodukt" (recipe.is_intermediate)
+// lässt sich in anderen Rezepten einbinden. recipe.intermediates ist eine
+// Liste von Plätzen: {key, label, options:[recipeId,…], optional, factor}.
+//   options — wählbare Zwischenprodukt-Rezepte, die erste ist Standard
+//   factor  — Portionen Zwischenprodukt je Portion des Gerichts (Std. 1)
+// Die Auswahl pro Zuweisung steht in assignment.zp_choices {key: id|0},
+// 0 = weglassen (nur bei optional). Fehlt eine Auswahl, gilt die erste
+// Option. Alte Rezepte ohne Feld haben einfach keine Plätze.
+const ZP_MAX_DEPTH=4;
+function recipeName(r){return r?((LANG==='en'&&r.name_en)?r.name_en:r.name):'?';}
+function zpSlots(recipe){return Array.isArray(recipe?.intermediates)?recipe.intermediates.filter(x=>x&&Array.isArray(x.options)&&x.options.length):[];}
+function zpNewKey(){return 'z'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);}
+function zpFactor(slot){const f=Number(slot?.factor);return f>0?f:1;}
+function zpChosenId(slot,choices){
+  const c=choices?choices[slot.key]:undefined;
+  if(c===0&&slot.optional) return 0;
+  if(c&&slot.options.includes(c)) return c;
+  return slot.options[0];
+}
+function zpNeedsChoice(recipe){return zpSlots(recipe).some(x=>x.options.length>1||x.optional);}
+// Rezept (aus getRecipes) mit den gewählten Zwischenprodukten „ausrollen".
+// Ergebnis ist eine Kopie: ingredients enthält zusätzlich die Zutaten der
+// Zwischenprodukte (Menge × factor, Feld zp_key), zp_parts die Teile in
+// Kochreihenfolge (verschachtelte zuerst), allergens ist vereint.
+function expandRecipe(recipe,choices,allRecipes,_depth=0,_seen=null){
+  const out={...recipe,ingredients:[...(recipe.ingredients||[])],allergens:[...(recipe.allergens||[])],autoAllergenIds:[...(recipe.autoAllergenIds||[])],zp_parts:[]};
+  const slots=zpSlots(recipe);
+  if(!slots.length||_depth>=ZP_MAX_DEPTH) return out;
+  const byId=allRecipes instanceof Map?allRecipes:new Map((allRecipes||[]).map(r=>[r.id,r]));
+  const seen=new Set(_seen||[]);seen.add(recipe.id);
+  const allergenIds=new Set(out.allergens.map(a=>a.id));
+  for(const slot of slots){
+    const id=zpChosenId(slot,choices);
+    const zr=id?byId.get(id):null;
+    if(!zr||seen.has(zr.id)) continue;
+    const sub=expandRecipe(zr,null,byId,_depth+1,seen);
+    const f=zpFactor(slot),opt=!!slot.optional;
+    const scale=(ings,key,fac,o)=>ings.map(i=>({...i,quantity_per_person:(i.quantity_per_person||0)*fac,optional:!!(i.optional||o),zp_key:key,substitutes:(i.substitutes||[]).map(x=>({...x,quantity_per_person:(x.quantity_per_person||0)*fac}))}));
+    for(const p of sub.zp_parts){
+      const np={...p,key:slot.key+'.'+p.key,factor:p.factor*f,optional:p.optional||opt};
+      np.ingredients=scale(p.ingredients,np.key,f,opt);
+      out.zp_parts.push(np);
+    }
+    const part={key:slot.key,label:slot.label||recipeName(zr),recipe:zr,optional:opt,factor:f,depth:_depth};
+    part.ingredients=scale(zr.ingredients||[],slot.key,f,opt);
+    out.zp_parts.push(part);
+    for(const a of (sub.allergens||[])){if(!allergenIds.has(a.id)){allergenIds.add(a.id);out.allergens.push(a);}if(!out.autoAllergenIds.includes(a.id)) out.autoAllergenIds.push(a.id);}
+  }
+  out.allergens.sort((a,b)=>a.name.localeCompare(b.name));
+  for(const p of out.zp_parts) out.ingredients.push(...p.ingredients);
+  return out;
+}
+// Für die Einkaufsliste: Zutaten-Zeilen eines Rezepts inkl. gewählter
+// Zwischenprodukte direkt aus der DB, je mit Faktor und optional-Flag
+async function zpExpandRis(recipeId,choices,factor=1,optional=false,depth=0,seen=null){
+  const r=await dbGet('recipes',recipeId);if(!r) return [];
+  const out=(await dbGetByIndex('recipe_ingredients','recipe_id',recipeId)).map(ri=>({ri,factor,optional:optional||!!ri.optional}));
+  if(depth>=ZP_MAX_DEPTH) return out;
+  const s2=new Set(seen||[]);s2.add(recipeId);
+  for(const slot of zpSlots(r)){
+    const id=zpChosenId(slot,depth===0?choices:null);
+    if(!id||s2.has(id)) continue;
+    out.push(...await zpExpandRis(id,null,factor*zpFactor(slot),optional||!!slot.optional,depth+1,s2));
+  }
+  return out;
+}
+// Material der Zwischenprodukte an das Rezept-Material anhängen
+async function zpRecipeMaterials(expanded){
+  const mats=await getRecipeMaterialsResolved(expanded.id);
+  for(const p of (expanded.zp_parts||[])){
+    for(const m of await getRecipeMaterialsResolved(p.recipe.id)) mats.push({...m,note:[m.note,p.label].filter(Boolean).join(' — ')});
+  }
+  return mats;
+}
+
+function exportRecipeToText(recipe,zpNames=null){
   let t="=== REZEPT ===\n";
   t+=`Name: ${recipe.name}\n`;
   t+=`Beschreibung: ${recipe.description||''}\n`;
@@ -3060,6 +3221,7 @@ function exportRecipeToText(recipe){
   if(recipe.allergens&&recipe.allergens.length) t+=`Allergene: ${recipe.allergens.map(a=>a.name).join(', ')}\n`;
   if(recipe.allergen_hinweis) t+=`Allergen-Hinweis: ${recipe.allergen_hinweis}\n`;
   if(recipe.is_allergy_friendly) t+=`Allergieessen: ja\n`;
+  if(recipe.is_intermediate) t+=`Zwischenprodukt: ja\n`;
   if(recipe.tags&&recipe.tags.length) t+=`Tags: ${recipe.tags.map(t=>t.name).join(', ')}\n`;
   t+="\n--- ZUTATEN (pro Person) ---\n";
   for(const i of recipe.ingredients){
@@ -3067,6 +3229,12 @@ function exportRecipeToText(recipe){
     if(i.substitutes&&i.substitutes.length){
       for(const s of i.substitutes) t+=`  → Substitut: ${s.ingredient_name}; ${s.quantity_per_person}; ${s.unit}; ${s.preparation||''}\n`;
     }
+  }
+  const zps=zpSlots(recipe);
+  if(zps.length&&zpNames){
+    // Bezeichnung; Option1 | Option2; optional; Faktor
+    t+="\n--- ZWISCHENPRODUKTE ---\n";
+    for(const x of zps) t+=`${x.label||''}; ${x.options.map(id=>zpNames.get(id)).filter(Boolean).join(' | ')}; ${x.optional?'optional':'pflicht'}; ${zpFactor(x)}\n`;
   }
   if(recipe.zubereitung){t+="\n--- ZUBEREITUNG ---\n";t+=recipe.zubereitung+"\n";}
   if(recipe.hinweis){t+="\n--- HINWEIS ---\n";t+=recipe.hinweis+"\n";}
@@ -3076,10 +3244,11 @@ function exportRecipeToText(recipe){
 async function importRecipeFromText(content,overwrite=false){
   const blocks=content.split("=== REZEPT ===");
   let added=0,updated=0,skipped=0;
+  const zpPending=[]; // Zwischenprodukte erst nach allen Rezepten auflösen
   for(let block of blocks){
     block=block.trim();if(!block) continue;
     block=block.replace(/===\s*ENDE\s*===/g,'').trim();
-    const r={name:'',description:'',categories:[],ingredients:[],zubereitung_zeit:'',garzeit:'',zubereitung:'',hinweis:'',allergens:[],allergen_hinweis:'',is_allergy_friendly:false,tags:[]};
+    const r={name:'',description:'',categories:[],ingredients:[],zubereitung_zeit:'',garzeit:'',zubereitung:'',hinweis:'',allergens:[],allergen_hinweis:'',is_allergy_friendly:false,is_intermediate:false,zp:[],tags:[]};
 
     const sections=block.split(/^---\s+/m);
     const headerLines=sections[0].split('\n');
@@ -3093,6 +3262,7 @@ async function importRecipeFromText(content,overwrite=false){
       else if(l.startsWith('Allergene:')) r.allergens=l.slice(10).split(',').map(a=>a.trim()).filter(Boolean);
       else if(l.startsWith('Allergen-Hinweis:')) r.allergen_hinweis=l.slice(17).trim();
       else if(l.startsWith('Allergieessen:')) r.is_allergy_friendly=l.slice(14).trim().toLowerCase()==='ja';
+      else if(l.startsWith('Zwischenprodukt:')) r.is_intermediate=l.slice(16).trim().toLowerCase()==='ja';
       else if(l.startsWith('Tags:')) r.tags=l.slice(5).split(',').map(t=>t.trim()).filter(Boolean);
     }
 
@@ -3109,6 +3279,12 @@ async function importRecipeFromText(content,overwrite=false){
               r.ingredients[r.ingredients.length-1].substitutes.push({name:sp[0],quantity:parseFloat(sp[1])||0,unit:sp[2],preparation:sp[3]||''});
             }
           } else if(l&&l.includes(';')){const p=l.split(';').map(x=>x.trim());if(p.length>=4)r.ingredients.push({name:p[0],preparation:p[1],quantity:parseFloat(p[2])||0,unit:p[3],optional:p[4]==='optional',substitutes:[]});else if(p.length>=3)r.ingredients.push({name:p[0],preparation:'',quantity:parseFloat(p[1])||0,unit:p[2],optional:false,substitutes:[]});}
+        }
+      } else if(sec.startsWith('ZWISCHENPRODUKTE')){
+        for(const line of sec.split('\n').slice(1)){
+          const p=line.split(';').map(x=>x.trim());
+          if(p.length<2||!p[1]) continue;
+          r.zp.push({label:p[0]||'',names:p[1].split('|').map(x=>x.trim()).filter(Boolean),optional:(p[2]||'').toLowerCase()==='optional',factor:parseFloat((p[3]||'1').replace(',','.'))||1});
         }
       } else if(sec.startsWith('ZUBEREITUNG')){
         r.zubereitung=sec.split('\n').slice(1).join('\n').trim();
@@ -3153,13 +3329,23 @@ async function importRecipeFromText(content,overwrite=false){
       let allTags=await getAllTags();let tag=allTags.find(t=>t.name===tn);
       if(!tag){const tid=await createTag(tn);tagIds.push(tid);}else tagIds.push(tag.id);
     }
-    const extra={zubereitung_zeit:r.zubereitung_zeit,garzeit:r.garzeit,zubereitung:r.zubereitung,hinweis:r.hinweis,allergen_hinweis:r.allergen_hinweis,is_allergy_friendly:r.is_allergy_friendly,allergenIds,tagIds};
+    const extra={zubereitung_zeit:r.zubereitung_zeit,garzeit:r.garzeit,zubereitung:r.zubereitung,hinweis:r.hinweis,allergen_hinweis:r.allergen_hinweis,is_allergy_friendly:r.is_allergy_friendly,is_intermediate:r.is_intermediate,allergenIds,tagIds};
+    let rid;
     if(existing){
       await updateRecipe(existing.id,r.name,r.description,catIds,ingData,extra);
-      updated++;
+      rid=existing.id;updated++;
     }else{
-      await createRecipe(r.name,r.description,catIds,ingData,extra);
+      rid=await createRecipe(r.name,r.description,catIds,ingData,extra);
       added++;
+    }
+    if(r.zp.length) zpPending.push({rid,zp:r.zp});
+  }
+  if(zpPending.length){
+    const byName=new Map((await dbGetAll('recipes')).map(x=>[x.name.toLowerCase(),x.id]));
+    for(const {rid,zp} of zpPending){
+      const rec=await dbGet('recipes',rid);if(!rec) continue;
+      rec.intermediates=zp.map(x=>({key:zpNewKey(),label:x.label,options:x.names.map(n=>byName.get(n.toLowerCase())).filter(id=>id&&id!==rid),optional:x.optional,factor:x.factor})).filter(x=>x.options.length);
+      await dbPut('recipes',rec);
     }
   }
   return {added,updated,skipped};
@@ -3178,11 +3364,11 @@ async function getAssignments(dayIds){
   return all;
 }
 function assignGroup(a){return a.is_allergy?'allergy':a.is_side?'side':'recipe';}
-async function assignRecipe(slotId,recipeId,isSide=false,isAllergy=false,substitutions=null){
+async function assignRecipe(slotId,recipeId,isSide=false,isAllergy=false,substitutions=null,zpChoices=null){
   const existing=await dbGetByIndex('assignments','meal_slot_id',slotId);
   const grp=isAllergy?'allergy':isSide?'side':'recipe';
   if(existing.find(a=>a.recipe_id===recipeId&&assignGroup(a)===grp)) return;
-  const newId=await dbAdd('assignments',{meal_slot_id:slotId,recipe_id:recipeId,portion_override:0,is_side:isSide,is_allergy:isAllergy,substitutions:substitutions||{}});
+  const newId=await dbAdd('assignments',{meal_slot_id:slotId,recipe_id:recipeId,portion_override:0,is_side:isSide,is_allergy:isAllergy,substitutions:substitutions||{},zp_choices:zpChoices||{}});
   await redistributePortions(slotId,grp);
   return newId;
 }
@@ -3267,18 +3453,19 @@ async function generateSpecialOrder(dayIds){
       const assigns=await dbGetByIndex('assignments','meal_slot_id',slot.id);
       for(const a of assigns){
         const portions=a.portion_override||slot.portion_count;
-        const ris=await dbGetByIndex('recipe_ingredients','recipe_id',a.recipe_id);
+        // inkl. Zutaten der gewählten Zwischenprodukte (Menge × Faktor)
+        const ris=await zpExpandRis(a.recipe_id,a.zp_choices||{});
         const subs=a.substitutions||{};
-        for(const ri of ris){
+        for(const {ri,factor,optional:zpOpt} of ris){
           let useIngId=ri.ingredient_id,useQty=ri.quantity_per_person,useUnit=ri.unit;
           const subChoice=subs[String(ri.id)];
           if(subChoice&&subChoice.ingredient_id){useIngId=subChoice.ingredient_id;useQty=subChoice.quantity_per_person;useUnit=subChoice.unit||ri.unit;}
           const ing=await dbGet('ingredients',useIngId);if(!ing) continue;
-          const rawQty=useQty*portions;
+          const rawQty=useQty*factor*portions;
           const abschnitt=ing.abschnitt||0;
           const qty=rawQty*(1+abschnitt/100);
           const subcat=ing.subcategory||t('misc_uncategorized');
-          const isOpt=ri.optional||false;
+          const isOpt=zpOpt||false;
           const key=`${useIngId}_${useUnit}_${isOpt?'opt':'req'}`;
           if(!items[key]) items[key]={ingredient_id:useIngId,name:ing.name,name_en:ing.name_en||'',quantity:0,unit:useUnit,subcategory:subcat,subcategory_en:subcatEnMap[subcat]||'',price:ing.price||0,abschnitt,optional:isOpt};
           items[key].quantity+=qty;
@@ -6426,7 +6613,8 @@ async function renderRecipeBookPage(container){
         const recipes=await getRecipes();
         if(!recipes.length){toast(t('msg_no_recipes'),'warn');return;}
         let allText='';
-        for(const r of recipes) allText+=exportRecipeToText(r)+'\n';
+        const zpNames=new Map(recipes.map(r=>[r.id,r.name]));
+        for(const r of recipes) allText+=exportRecipeToText(r,zpNames)+'\n';
         downloadFile('Rezeptbuch.txt',allText);
       }},t('btn_export')),
       h('button',{class:'btn btn-surface',onClick:importRecipes},t('btn_import')),
@@ -6447,6 +6635,7 @@ async function renderRecipeBookPage(container){
   recipeCatFilter.appendChild(h('option',{value:''},t('filter_all_categories')));
   recipeCatFilter.appendChild(h('option',{value:'__none__'},t('filter_no_category')));
   (await getMealTypeCategories()).forEach(c=>recipeCatFilter.appendChild(h('option',{value:String(c.id)},mealTypeCatDisplayName(c))));
+  recipeCatFilter.appendChild(h('option',{value:'__zp__'},t('zp_filter')));
   let recipeTagFilterId=null;
   const recipeTagFilterEl=createTagFilterInput((id)=>{recipeTagFilterId=id;renderList();});
   recipeTagFilterEl.style.marginBottom='8px';
@@ -6471,7 +6660,8 @@ async function renderRecipeBookPage(container){
     const q=searchInput.value.toLowerCase();
     if(q) recipes=recipes.filter(r=>r.name.toLowerCase().includes(q)||(r.name_en||'').toLowerCase().includes(q)||(r.description||'').toLowerCase().includes(q)||(r.description_en||'').toLowerCase().includes(q));
     const cf=recipeCatFilter.value;
-    if(cf==='__none__') recipes=recipes.filter(r=>!r.categories.length);
+    if(cf==='__none__') recipes=recipes.filter(r=>!r.categories.length&&!r.is_intermediate);
+    else if(cf==='__zp__') recipes=recipes.filter(r=>r.is_intermediate);
     else if(cf) recipes=recipes.filter(r=>r.categories.some(c=>c.id===parseInt(cf)));
     if(recipeTagFilterId) recipes=recipes.filter(r=>(r.tags||[]).some(tg=>tg.id===recipeTagFilterId));
     if(!recipes.length){listDiv.appendChild(h('div',{class:'empty-msg'},t('empty_no_recipes')));return;}
@@ -6481,6 +6671,7 @@ async function renderRecipeBookPage(container){
       const nameRow=h('div',{style:{display:'flex',alignItems:'center',gap:'6px'}});
       nameRow.appendChild(h('span',{class:'item-name'},(LANG==='en'&&r.name_en)?r.name_en:r.name));
       if(r.is_allergy_friendly) nameRow.appendChild(h('span',{style:{fontSize:'11px',padding:'1px 6px',borderRadius:'8px',background:'var(--green)',color:'#fff',fontWeight:'600',whiteSpace:'nowrap'}},t('recipe_allergy_badge')));
+      if(r.is_intermediate) nameRow.appendChild(h('span',{class:'zp-badge'},t('zp_badge')));
       item.appendChild(nameRow);
       if(r.categories.length) item.appendChild(h('div',{class:'item-meta'},r.categories.map(c=>mealTypeCatDisplayName(c)).join(', ')));
       if((r.tags||[]).length){const tagRow=h('div',{style:{display:'flex',flexWrap:'wrap',gap:'2px',marginTop:'2px'}});r.tags.forEach(tg=>tagRow.appendChild(h('span',{class:'tag-chip',style:{border:'none',fontSize:'11px',padding:'1px 6px',margin:0}},(LANG==='en'&&tg.name_en)?tg.name_en:tg.name)));item.appendChild(tagRow);}
@@ -6517,6 +6708,7 @@ async function renderRecipeBookPage(container){
     const titleRow=h('div',{style:{display:'flex',alignItems:'center',gap:'8px',flexWrap:'wrap'}});
     titleRow.appendChild(h('span',{style:{fontSize:'16px',fontWeight:'700'}},(LANG==='en'&&recipe.name_en)?recipe.name_en:recipe.name));
     if(recipe.is_allergy_friendly) titleRow.appendChild(h('span',{style:{fontSize:'11px',padding:'2px 8px',borderRadius:'12px',background:'var(--green)',color:'#fff',fontWeight:'600'}},t('recipe_allergy_badge')));
+    if(recipe.is_intermediate) titleRow.appendChild(h('span',{class:'zp-badge'},t('zp_badge')));
     top.appendChild(titleRow);
     const topBtns=h('div',{class:'recipe-detail-btns',style:{display:'flex',gap:'8px'}});
     topBtns.appendChild(h('button',{class:'btn btn-surface btn-sm',onClick:()=>recipeOutputDialog(recipe)},t('btn_output_recipe')));
@@ -6563,6 +6755,12 @@ async function renderRecipeBookPage(container){
     recipe.ingredients.forEach(i=>{const u=i.unit||'?';const netto=i.quantity_per_person*(1-(i.ingredient_abschnitt||0)/100);nettoByUnit[u]=(nettoByUnit[u]||0)+netto;});
     const nettoStr=Object.entries(nettoByUnit).map(([u,q])=>`${round2(q)} ${u}`).join(' + ');
     card.appendChild(h('div',{style:{fontWeight:'700',fontSize:'13px',margin:'12px 0 8px'}},t('recipe_ings_per_person',nettoStr,fmtMoneyNum(totalCost))));
+    const zpDetailSlots=zpSlots(recipe);
+    const recipesById=new Map(recipes.map(r=>[r.id,r]));
+    if(zpDetailSlots.length){
+      const zpCost=expandRecipe(recipe,null,recipesById).ingredients.filter(i=>i.zp_key).reduce((s,i)=>s+i.quantity_per_person*(i.ingredient_price||0),0);
+      if(zpCost>0) card.appendChild(h('div',{class:'zp-hint',style:{margin:'-4px 0 8px'}},t('zp_cost_hint',fmtMoneyNum(zpCost),fmtMoneyNum(totalCost+zpCost))));
+    }
 
     // Seasonality check: any seasonal ingredients not currently in season?
     {
@@ -6663,6 +6861,40 @@ async function renderRecipeBookPage(container){
       }
     }
 
+    // Zwischenprodukte dieses Rezepts
+    const gotoRecipe=id=>{recipeSelectedId=id;renderList();renderDetail();};
+    if(zpDetailSlots.length){
+      card.appendChild(h('div',{class:'zp-sec-h'},t('zp_section')));
+      zpDetailSlots.forEach(x=>{
+        const opts=x.options.map(id=>recipesById.get(id)).filter(Boolean);
+        const f=zpFactor(x);
+        const box=h('div',{class:'zp-box'+(x.optional?' opt':'')});
+        box.appendChild(h('div',{class:'zp-box-head'},
+          h('strong',{},x.label||(opts[0]?recipeName(opts[0]):'?')),
+          h('span',{class:'zp-tag'},x.optional?t('misc_optional'):t('zp_required')),
+          f!==1?h('span',{class:'zp-tag'},t('zp_factor_short',fmtNum(f,2))):null));
+        const links=h('div',{class:'zp-box-opts'});
+        opts.forEach((o,ix)=>{
+          if(ix) links.appendChild(document.createTextNode(' / '));
+          links.appendChild(h('button',{class:'zp-link',onClick:()=>gotoRecipe(o.id)},recipeName(o)));
+        });
+        if(!opts.length) links.appendChild(h('span',{class:'zp-hint'},t('zp_missing')));
+        box.appendChild(links);
+        if(opts[0]&&opts[0].ingredients.length) box.appendChild(h('div',{class:'zp-hint'},opts[0].ingredients.map(i=>`${riDisplayName(i)} ${fmtNum(i.quantity_per_person*f,4)} ${i.unit}`).join(', ')));
+        card.appendChild(box);
+      });
+    }
+    if(recipe.is_intermediate){
+      const usedIn=recipes.filter(r=>zpSlots(r).some(x=>x.options.includes(recipe.id)));
+      card.appendChild(h('div',{class:'zp-sec-h'},t('zp_used_in')));
+      if(!usedIn.length) card.appendChild(h('div',{class:'zp-hint'},t('zp_used_in_none')));
+      else{
+        const links=h('div',{class:'zp-box-opts'});
+        usedIn.forEach((r,ix)=>{if(ix) links.appendChild(document.createTextNode(', '));links.appendChild(h('button',{class:'zp-link',onClick:()=>gotoRecipe(r.id)},recipeName(r)));});
+        card.appendChild(links);
+      }
+    }
+
     // Material (optional)
     const recMats=await dbGetByIndex('recipe_materials','recipe_id',recipe.id);
     if(recMats.length){
@@ -6674,13 +6906,17 @@ async function renderRecipeBookPage(container){
       });
     }
 
-    // Allergene
-    if(recipe.allergens.length||recipe.allergen_hinweis){
+    // Allergene (inkl. aller möglichen Zwischenprodukte — sicherheitshalber alle Optionen)
+    const shownAllergens=[...recipe.allergens];
+    const zpAllergenIds=new Set();
+    zpDetailSlots.forEach(x=>x.options.forEach(id=>{const zr=recipesById.get(id);if(!zr) return;expandRecipe(zr,null,recipesById).allergens.forEach(a=>{if(!shownAllergens.some(b=>b.id===a.id)){shownAllergens.push(a);zpAllergenIds.add(a.id);}});}));
+    shownAllergens.sort((a,b)=>a.name.localeCompare(b.name));
+    if(shownAllergens.length||recipe.allergen_hinweis){
       card.appendChild(h('div',{style:{fontWeight:'700',fontSize:'13px',margin:'16px 0 8px',color:'var(--text)'}},t('recipe_allergens_label')));
-      if(recipe.allergens.length){
+      if(shownAllergens.length){
         const chips=h('div',{style:{marginBottom:'4px'}});
-        recipe.allergens.forEach(a=>{
-          const isAuto=recipe.autoAllergenIds.includes(a.id);
+        shownAllergens.forEach(a=>{
+          const isAuto=recipe.autoAllergenIds.includes(a.id)||zpAllergenIds.has(a.id);
           chips.appendChild(h('span',{class:'chip',style:{background:isAuto?'var(--warn-dim)':'var(--surface3)',color:isAuto?'var(--warn)':'var(--text-muted)'}},allergenDisplayName(a)+(isAuto?t('recipe_allergy_from_ing'):'')));
         });
         card.appendChild(chips);
@@ -6711,7 +6947,22 @@ async function renderRecipeBookPage(container){
   // Rezept einzeln ausgeben (ohne Aktion): Portionszahl + Substitutions-
   // Auswahl, dann dieselbe A4-Rezeptseite wie beim Einkaufen nach Rezept
   async function recipeOutputDialog(recipe){
+    const allRecipesOut=await getRecipes();
+    const outById=new Map(allRecipesOut.map(r=>[r.id,r]));
     const portInput=h('input',{type:'number',min:'1',step:'1',value:'100',style:{width:'100px'}});
+    // Zwischenprodukte mit Wahl (mehrere Optionen oder optional)
+    const zpSelects=[];
+    const zpDiv=h('div',{});
+    zpSlots(recipe).filter(x=>x.options.length>1||x.optional).forEach(x=>{
+      const opts=x.options.map(id=>outById.get(id)).filter(Boolean);
+      if(!opts.length) return;
+      const sel=h('select',{style:{flex:'1',minWidth:'160px'}});
+      opts.forEach(o=>sel.appendChild(h('option',{value:String(o.id)},recipeName(o))));
+      if(x.optional) sel.appendChild(h('option',{value:'0'},`— ${t('zp_without')} —`));
+      zpSelects.push({slot:x,sel});
+      zpDiv.appendChild(h('div',{style:{display:'flex',alignItems:'center',gap:'8px',marginBottom:'4px',flexWrap:'wrap'}},
+        h('span',{style:{width:'150px',fontSize:'12px'}},x.label||recipeName(opts[0])),sel));
+    });
     const subSelects=[];
     const subsDiv=h('div',{});
     recipe.ingredients.filter(i=>(i.substitutes||[]).length).forEach(ri=>{
@@ -6725,18 +6976,19 @@ async function renderRecipeBookPage(container){
     const m=showModal(h('div',{},
       h('h2',{},t('dlg_output_recipe',(LANG==='en'&&recipe.name_en)?recipe.name_en:recipe.name)),
       h('div',{class:'form-group'},h('label',{class:'form-label'},t('col_portions')),portInput),
+      zpSelects.length?h('div',{class:'form-group'},h('label',{class:'form-label'},t('zp_section')),zpDiv):null,
       subSelects.length?h('div',{class:'form-group'},h('label',{class:'form-label'},t('lbl_output_subs')),subsDiv):null,
       h('div',{class:'modal-buttons'},
         h('button',{class:'btn btn-surface',onClick:()=>closeModal(m)},t('btn_cancel')),
         h('button',{class:'btn btn-surface',onClick:async()=>{
           const o=await collectOpts();if(!o) return;
           closeModal(m);
-          openCookView(recipe,o);
+          openCookView(o.expanded,o);
         }},t('btn_cook_view')),
         h('button',{class:'btn btn-accent',onClick:async()=>{
           const o=await collectOpts();if(!o) return;
           const dateStr=new Date().toLocaleDateString(LOCALE());
-          const page=buildRecipePrintPage(recipe,{...o,metaSpans:[`<span>${dateStr}</span>`]});
+          const page=buildRecipePrintPage(o.expanded,{...o,metaSpans:[`<span>${dateStr}</span>`]});
           openRecipePrintWindow(page,(LANG==='en'&&recipe.name_en)?recipe.name_en:recipe.name);
           closeModal(m);
         }},t('btn_export_pdf'))
@@ -6753,8 +7005,11 @@ async function renderRecipeBookPage(container){
       });
       const prepEnMap={};
       if(LANG==='en'){(await getPreparationMethods()).forEach(x=>{if(x.name_en) prepEnMap[x.name]=x.name_en;});}
-      const recipeMaterials=await getRecipeMaterialsResolved(recipe.id);
-      return {portions,substitutions,prepEnMap,recipeMaterials};
+      const zpChoices={};
+      zpSelects.forEach(({slot,sel})=>{zpChoices[slot.key]=parseInt(sel.value)||0;});
+      const expanded=expandRecipe(recipe,zpChoices,outById);
+      const recipeMaterials=await zpRecipeMaterials(expanded);
+      return {portions,substitutions,prepEnMap,recipeMaterials,expanded};
     }
   }
 
@@ -6782,6 +7037,9 @@ async function renderRecipeBookPage(container){
       catVars[c.id]=cb;
       catFrame.appendChild(h('label',{class:'checkbox'},cb,c.name));
     });
+    // Label „Zwischenprodukt" — steht wie eine Kategorie zur Wahl
+    const zpLabelCb=h('input',{type:'checkbox'});zpLabelCb.checked=!!recipe?.is_intermediate;
+    catFrame.appendChild(h('label',{class:'checkbox',title:t('zp_label_hint')},zpLabelCb,t('zp_label')));
     content.appendChild(h('div',{class:'form-group'},h('label',{class:'form-label'},t('lbl_categories')),catFrame));
 
     // Allergy friendly checkbox
@@ -6975,6 +7233,83 @@ async function renderRecipeBookPage(container){
     ingBtnRow.appendChild(h('button',{class:'btn btn-surface btn-sm',onClick:()=>addIngRow(null,true)},t('btn_add_optional_ingredient')));
     content.appendChild(ingBtnRow);
 
+    // Zwischenprodukte (z.B. Pizzateig, Sauce): Plätze mit einer oder
+    // mehreren Rezept-Optionen, optional oder Pflicht
+    const zpRecs=(await dbGetAll('recipes')).filter(r=>r.id!==recipe?.id).sort((a,b)=>a.name.localeCompare(b.name));
+    const zpRecById=new Map(zpRecs.map(r=>[r.id,r]));
+    const zpSlotsArr=zpSlots(recipe).map(x=>({...x,options:[...x.options]}));
+    const zpListDiv=h('div',{});
+    function renderZpList(){
+      zpListDiv.innerHTML='';
+      if(!zpSlotsArr.length){zpListDiv.appendChild(h('div',{class:'zp-hint',style:{marginBottom:'4px'}},t('zp_none_in_recipe')));return;}
+      zpSlotsArr.forEach((x,idx)=>{
+        const names=x.options.map(id=>zpRecById.get(id)).filter(Boolean).map(recipeName);
+        const meta=[names.join(' / ')||t('zp_missing'),x.optional?t('misc_optional'):t('zp_required'),zpFactor(x)!==1?t('zp_factor_short',fmtNum(zpFactor(x),2)):''].filter(Boolean).join(' · ');
+        zpListDiv.appendChild(h('div',{class:'zp-row'},
+          h('div',{class:'zp-row-main'},h('span',{class:'zp-row-title'},x.label||names[0]||'?'),h('span',{class:'zp-row-meta'},meta)),
+          h('button',{class:'btn-icon btn-ghost',title:t('btn_edit'),onClick:()=>zpSlotDialog(x,upd=>{zpSlotsArr[idx]=upd;renderZpList();})},'✎'),
+          h('button',{class:'btn-icon btn-danger',onClick:()=>{zpSlotsArr.splice(idx,1);renderZpList();}},'✕')));
+      });
+    }
+    function zpSlotDialog(slot,onSave){
+      const cands=zpRecs.filter(r=>r.is_intermediate||(slot?.options||[]).includes(r.id));
+      const dlg=h('div',{});
+      dlg.appendChild(h('h2',{},slot?t('zp_dlg_edit'):t('zp_dlg_add')));
+      if(!cands.length){
+        dlg.append(h('p',{class:'zp-hint',style:{fontSize:'13px',marginBottom:'12px'}},t('zp_dlg_no_candidates')),
+          h('div',{class:'modal-buttons'},h('button',{class:'btn btn-surface',onClick:()=>closeModal(zm)},t('btn_close'))));
+        const zm=showModal(dlg);return;
+      }
+      const order=[...(slot?.options||[])].filter(id=>zpRecById.has(id)); // erste = Standard
+      const search=h('input',{type:'text',placeholder:t('ph_search'),style:{width:'100%',marginBottom:'6px'}});
+      const pickDiv=h('div',{class:'zp-pick-list'});
+      const defSel=h('select',{style:{width:'100%'}});
+      const defGroup=h('div',{class:'form-group'},h('label',{class:'form-label'},t('zp_lbl_default')),defSel);
+      function renderDefault(){
+        defSel.innerHTML='';
+        order.forEach(id=>defSel.appendChild(h('option',{value:String(id)},recipeName(zpRecById.get(id)))));
+        defGroup.style.display=order.length>1?'':'none';
+      }
+      defSel.addEventListener('change',()=>{const id=parseInt(defSel.value);order.splice(order.indexOf(id),1);order.unshift(id);});
+      function renderPick(){
+        pickDiv.innerHTML='';
+        const q=search.value.toLowerCase();
+        cands.filter(r=>!q||r.name.toLowerCase().includes(q)||(r.name_en||'').toLowerCase().includes(q)).forEach(r=>{
+          const cb=h('input',{type:'checkbox'});cb.checked=order.includes(r.id);
+          cb.addEventListener('change',()=>{
+            if(cb.checked){if(!order.includes(r.id)) order.push(r.id);}
+            else{const i=order.indexOf(r.id);if(i>=0) order.splice(i,1);}
+            renderDefault();
+          });
+          pickDiv.appendChild(h('label',{class:'checkbox zp-pick-item'},cb,recipeName(r)));
+        });
+      }
+      search.addEventListener('input',renderPick);
+      const labelInput=h('input',{type:'text',value:slot?.label||'',placeholder:t('zp_ph_label'),style:{width:'100%'}});
+      const optCb=h('input',{type:'checkbox'});optCb.checked=!!slot?.optional;
+      const factorInput=h('input',{type:'number',min:'0.05',step:'0.05',value:String(slot?zpFactor(slot):1),style:{width:'80px'}});
+      dlg.append(
+        h('div',{class:'form-group'},h('label',{class:'form-label'},t('zp_lbl_options')),cands.length>8?search:null,pickDiv),
+        defGroup,
+        h('div',{class:'form-group'},h('label',{class:'form-label'},t('zp_lbl_label')),labelInput),
+        h('div',{class:'form-group'},h('label',{class:'checkbox',style:{fontSize:'13px'}},optCb,t('zp_lbl_optional'))),
+        h('div',{class:'form-group'},h('label',{class:'form-label'},t('zp_lbl_factor')),
+          h('div',{style:{display:'flex',alignItems:'center',gap:'8px',flexWrap:'wrap'}},factorInput,h('span',{class:'zp-hint'},t('zp_factor_hint')))),
+        h('div',{class:'modal-buttons'},
+          h('button',{class:'btn btn-surface',onClick:()=>closeModal(zm)},t('btn_cancel')),
+          h('button',{class:'btn btn-accent',onClick:()=>{
+            if(!order.length){toast(t('zp_msg_pick_one'),'warn');return;}
+            const fv=parseFloat(factorInput.value);
+            onSave({key:slot?.key||zpNewKey(),label:labelInput.value.trim(),options:[...order],optional:optCb.checked,factor:fv>0?fv:1});
+            closeModal(zm);
+          }},t('btn_save'))));
+      renderPick();renderDefault();
+      const zm=showModal(dlg);
+    }
+    renderZpList();
+    content.appendChild(h('div',{class:'form-group',style:{marginTop:'16px'}},h('label',{class:'form-label'},t('zp_section')),zpListDiv,
+      h('button',{class:'btn btn-surface btn-sm',style:{marginTop:'4px'},onClick:()=>zpSlotDialog(null,x=>{zpSlotsArr.push(x);renderZpList();})},t('zp_btn_add'))));
+
     // Material (optional) — Verweise auf die Materialliste, Anzahl + Notiz
     let allMats=await getMaterials();
     const recMatRecords=recipe?await dbGetByIndex('recipe_materials','recipe_id',recipe.id):[];
@@ -7074,7 +7409,7 @@ async function renderRecipeBookPage(container){
         // Volumen nur speichern, wenn beide Angaben vorhanden und > 0
         const volL=parseFloat(volLiterInput.value),volP=parseFloat(volPortInput.value);
         const hasVol=!isNaN(volL)&&volL>0&&!isNaN(volP)&&volP>0;
-        const extra={name_en:nameEnInput.value.trim(),description_en:descEnInput.value.trim(),zubereitung_zeit:zubereitungZeitInput.value.trim(),garzeit:garzeitInput.value.trim(),zubereitung:zubereitungArea.value.trim(),zubereitung_en:zubereitungEnArea.value.trim(),hinweis:hinweisArea.value.trim(),hinweis_en:hinweisEnArea.value.trim(),allergen_hinweis:allergenHinweisInput.value.trim(),allergen_hinweis_en:allergenHinweisEnInput.value.trim(),is_allergy_friendly:allergyFriendlyCb.checked,volumen_liter:hasVol?volL:null,volumen_portionen:hasVol?volP:null,allergenIds:selAllergenIds,tagIds:selectedRecipeTagIds};
+        const extra={name_en:nameEnInput.value.trim(),description_en:descEnInput.value.trim(),zubereitung_zeit:zubereitungZeitInput.value.trim(),garzeit:garzeitInput.value.trim(),zubereitung:zubereitungArea.value.trim(),zubereitung_en:zubereitungEnArea.value.trim(),hinweis:hinweisArea.value.trim(),hinweis_en:hinweisEnArea.value.trim(),allergen_hinweis:allergenHinweisInput.value.trim(),allergen_hinweis_en:allergenHinweisEnInput.value.trim(),is_allergy_friendly:allergyFriendlyCb.checked,volumen_liter:hasVol?volL:null,volumen_portionen:hasVol?volP:null,allergenIds:selAllergenIds,tagIds:selectedRecipeTagIds,is_intermediate:zpLabelCb.checked,intermediates:zpSlotsArr};
         if(recipe){await updateRecipe(recipe.id,n,descInput.value.trim(),catIds,ingsData,extra);recipeSelectedId=recipe.id;}
         else{const id=await createRecipe(n,descInput.value.trim(),catIds,ingsData,extra);recipeSelectedId=id;}
         // Material-Zeilen ersetzen
@@ -7181,8 +7516,8 @@ async function renderRecipeBookPage(container){
     const modal=showModal(wrapper,'modal-with-side');
   }
 
-  function exportRecipe(recipe){
-    const text=exportRecipeToText(recipe);
+  async function exportRecipe(recipe){
+    const text=exportRecipeToText(recipe,new Map((await dbGetAll('recipes')).map(r=>[r.id,r.name])));
     const blob=new Blob([text],{type:'text/plain'});
     const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=`${recipe.name}.txt`;a.click();
   }
@@ -7190,7 +7525,7 @@ async function renderRecipeBookPage(container){
   async function duplicateRecipe(recipe){
     const catIds=recipe.categories.map(c=>c.id);
     const ingsData=recipe.ingredients.map(i=>({ingredient_id:i.ingredient_id,quantity_per_person:i.quantity_per_person,unit:i.unit,preparation:i.preparation||'',optional:i.optional||false,substitutes:(i.substitutes||[]).map(s=>({ingredient_id:s.ingredient_id,quantity_per_person:s.quantity_per_person,unit:s.unit,preparation:s.preparation||''}))}));
-    const extra={name_en:recipe.name_en||'',description_en:recipe.description_en||'',zubereitung_zeit:recipe.zubereitung_zeit||'',garzeit:recipe.garzeit||'',zubereitung:recipe.zubereitung||'',zubereitung_en:recipe.zubereitung_en||'',hinweis:recipe.hinweis||'',hinweis_en:recipe.hinweis_en||'',allergen_hinweis:recipe.allergen_hinweis||'',allergen_hinweis_en:recipe.allergen_hinweis_en||'',is_allergy_friendly:recipe.is_allergy_friendly||false,volumen_liter:recipe.volumen_liter??null,volumen_portionen:recipe.volumen_portionen??null,allergenIds:recipe.manualAllergenIds||[],tagIds:(recipe.tags||[]).map(t=>t.id)};
+    const extra={name_en:recipe.name_en||'',description_en:recipe.description_en||'',zubereitung_zeit:recipe.zubereitung_zeit||'',garzeit:recipe.garzeit||'',zubereitung:recipe.zubereitung||'',zubereitung_en:recipe.zubereitung_en||'',hinweis:recipe.hinweis||'',hinweis_en:recipe.hinweis_en||'',allergen_hinweis:recipe.allergen_hinweis||'',allergen_hinweis_en:recipe.allergen_hinweis_en||'',is_allergy_friendly:recipe.is_allergy_friendly||false,volumen_liter:recipe.volumen_liter??null,volumen_portionen:recipe.volumen_portionen??null,allergenIds:recipe.manualAllergenIds||[],tagIds:(recipe.tags||[]).map(t=>t.id),is_intermediate:!!recipe.is_intermediate,intermediates:zpSlots(recipe).map(x=>({...x,options:[...x.options]}))};
     const newId=await createRecipe(recipe.name+t('recipe_copy_suffix'),recipe.description||'',catIds,ingsData,extra);
     // Material-Zeilen mitkopieren
     const srcMats=await dbGetByIndex('recipe_materials','recipe_id',recipe.id);
@@ -7384,9 +7719,13 @@ async function getRecipeMaterialsResolved(recipeId){
 //   metaSpans      — zusätzliche <span>-Einträge für die Meta-Zeile
 //   prepEnMap      — EN-Übersetzungen der Verarbeitungsmethoden
 //   recipeMaterials— aufgelöstes Rezept-Material [{quantity, name, note}]
+// recipe darf ein expandRecipe()-Ergebnis sein: Zutaten mit zp_key
+// erscheinen dann gruppiert je Zwischenprodukt (zp_parts).
 function buildRecipePrintPage(recipe,{portions,substitutions={},metaSpans=[],prepEnMap={},recipeMaterials=[]}={}){
-  const reqIngs=recipe.ingredients.filter(i=>!i.optional);
-  const optIngs=recipe.ingredients.filter(i=>i.optional);
+  const mainIngs=recipe.ingredients.filter(i=>!i.zp_key);
+  const zpParts=recipe.zp_parts||[];
+  const reqIngs=mainIngs.filter(i=>!i.optional);
+  const optIngs=mainIngs.filter(i=>i.optional);
   const hasAb=recipe.ingredients.some(i=>(i.ingredient_abschnitt||0)>0);
   const hasKf=recipe.ingredients.some(i=>(i.ingredient_kochfaktor||1)!==1);
   const hasQf=recipe.ingredients.some(i=>(i.ingredient_quellfaktor||1)!==1);
@@ -7420,6 +7759,11 @@ function buildRecipePrintPage(recipe,{portions,substitutions={},metaSpans=[],pre
   }
   let ingRows='';
   for(const ing of reqIngs) ingRows+=ingTrWithSub(ing);
+  for(const part of zpParts){
+    const nm=recipeName(part.recipe);
+    ingRows+=`<tr><td colspan="${colSpan}" style="background:#eef2ee;font-weight:700;font-size:11px;padding:5px 10px">${esc(t('zp_pdf_part',part.label))}${part.label!==nm?' — '+esc(nm):''} <span style="font-weight:400;color:#666">(${esc(t('zp_for_portions',fmtNum(portions*part.factor,1)))}${part.optional?', '+esc(t('misc_optional')):''})</span></td></tr>`;
+    for(const ing of part.ingredients) ingRows+=ingTrWithSub(ing,ing.optional?' style="opacity:0.7;font-style:italic"':'');
+  }
   if(optIngs.length){
     ingRows+=`<tr><td colspan="${colSpan}" style="background:#f5f5f5;font-style:italic;font-size:10px;color:#888;padding:4px 10px">${t('pdf_optional_ings')}</td></tr>`;
     for(const ing of optIngs) ingRows+=ingTrWithSub(ing,' style="opacity:0.7;font-style:italic"');
@@ -7452,6 +7796,7 @@ function buildRecipePrintPage(recipe,{portions,substitutions={},metaSpans=[],pre
     </table>
     ${recipeMaterials.length?`<div class="section"><div class="section-title">${t('recipe_material_label')}</div><div class="section-body">${recipeMaterials.map(rm=>`☐ ${esc(rm.quantity||1)}× ${esc(rm.name)}${rm.note?' — '+esc(rm.note):''}`).join('<br>')}</div></div>`:''}
     ${(()=>{const ah=(LANG==='en'&&recipe.allergen_hinweis_en)?recipe.allergen_hinweis_en:recipe.allergen_hinweis;return recipe.allergens.length||ah?`<div class="section"><div class="section-title">${t('pdf_allergens_section')}</div><div class="section-body">${recipe.allergens.map(a=>`<span style="display:inline-block;background:#fce4e4;color:#c0392b;padding:2px 10px;border-radius:10px;font-size:11px;margin:2px 4px 2px 0">${allergenDisplayName(a)}</span>`).join('')}${ah?`<div style="margin-top:4px;font-style:italic;font-size:11px;color:#666">${esc(ah)}</div>`:''}</div></div>`:''})()}
+    ${zpParts.map(part=>{const z=(LANG==='en'&&part.recipe.zubereitung_en)?part.recipe.zubereitung_en:part.recipe.zubereitung;const hn=(LANG==='en'&&part.recipe.hinweis_en)?part.recipe.hinweis_en:part.recipe.hinweis;if(!z&&!hn) return '';return `<div class="section"><div class="section-title">${esc(t('zp_prep_of',part.label))} <span style="font-weight:400;text-transform:none">(${esc(t('zp_for_portions',fmtNum(portions*part.factor,1)))}${part.optional?', '+esc(t('misc_optional')):''})</span></div><div class="section-body">${z?esc(z).replace(/\n/g,'<br>'):''}${hn?`<div style="margin-top:4px;font-style:italic;font-size:11px;color:#666">${esc(hn).replace(/\n/g,'<br>')}</div>`:''}</div></div>`;}).join('')}
     ${(()=>{const z=(LANG==='en'&&recipe.zubereitung_en)?recipe.zubereitung_en:recipe.zubereitung;return z?`<div class="section"><div class="section-title">${t('pdf_preparation_section')}</div><div class="section-body">${esc(z).replace(/\n/g,'<br>')}</div></div>`:''})()}
     ${(()=>{const hn=(LANG==='en'&&recipe.hinweis_en)?recipe.hinweis_en:recipe.hinweis;return hn?`<div class="section"><div class="section-title">${t('pdf_note_section')}</div><div class="section-body">${esc(hn).replace(/\n/g,'<br>')}</div></div>`:''})()}
     <div class="notes-box">
@@ -7538,15 +7883,24 @@ function openCookView(recipe,{portions,substitutions={},prepEnMap={},recipeMater
     if(info.length) body.appendChild(h('div',{class:'cook-chips'},info));
 
     // Zutaten
-    const req=recipe.ingredients.filter(i=>!i.optional);
-    const opt=recipe.ingredients.filter(i=>i.optional);
-    if(recipe.ingredients.length){
+    const mainIngs=recipe.ingredients.filter(i=>!i.zp_key);
+    const zpParts=recipe.zp_parts||[];
+    const req=mainIngs.filter(i=>!i.optional);
+    const opt=mainIngs.filter(i=>i.optional);
+    if(mainIngs.length||zpParts.length){
       body.appendChild(h('h3',{class:'cook-h'},t('cook_ings'),h('small',{},t('cook_tap_hint'))));
-      body.appendChild(h('ul',{class:'cook-list'},req.map(ri=>ingRow(ri,'i'+ri.id,false))));
+      if(req.length) body.appendChild(h('ul',{class:'cook-list'},req.map(ri=>ingRow(ri,'i'+ri.id,false))));
       if(opt.length){
         body.appendChild(h('div',{class:'cook-sub-h'},t('recipe_optional_ings')));
         body.appendChild(h('ul',{class:'cook-list'},opt.map(ri=>ingRow(ri,'i'+ri.id,true))));
       }
+      // Zutaten je Zwischenprodukt
+      zpParts.forEach(part=>{
+        const meta=[t('zp_for_portions',fmtNum(p*part.factor,1))];
+        if(part.optional) meta.push(t('misc_optional'));
+        body.appendChild(h('h3',{class:'cook-h cook-zp-h'},part.label,h('small',{},meta.join(' · '))));
+        if(part.ingredients.length) body.appendChild(h('ul',{class:'cook-list'},part.ingredients.map(ri=>ingRow(ri,'z'+part.key+'_'+ri.id,ri.optional))));
+      });
     }
     // Material
     if(recipeMaterials.length){
@@ -7566,7 +7920,24 @@ function openCookView(recipe,{portions,substitutions={},prepEnMap={},recipeMater
       if(recipe.allergens.length) body.appendChild(h('div',{class:'cook-chips'},recipe.allergens.map(a=>h('span',{class:'cook-chip cook-chip-warn'},allergenDisplayName(a)))));
       if(ah) body.appendChild(h('p',{class:'cook-muted'},ah));
     }
-    // Zubereitung: jede Zeile ein Schritt zum Abhaken
+    // Zubereitung: jede Zeile ein Schritt zum Abhaken — erst die
+    // Zwischenprodukte, dann das Gericht
+    zpParts.forEach(part=>{
+      const zz=pick(part.recipe.zubereitung,part.recipe.zubereitung_en);
+      const hh=pick(part.recipe.hinweis,part.recipe.hinweis_en);
+      if(!zz&&!hh) return;
+      body.appendChild(h('h3',{class:'cook-h'},t('zp_prep_of',part.label),part.optional?h('small',{},t('misc_optional')):null));
+      if(zz){
+        const steps=zz.split(/\n+/).map(x=>x.trim()).filter(Boolean);
+        const numbered=steps.some(x=>/^\d+[.)]\s/.test(x));
+        body.appendChild(h('ol',{class:'cook-steps'+(numbered?' own-num':'')},steps.map((x,ix)=>{
+          const key='zs'+part.key+'_'+ix;
+          const li=h('li',{class:'cook-stepline'+(checked.has(key)?' done':''),onClick:()=>{checked.has(key)?checked.delete(key):checked.add(key);li.classList.toggle('done');}},x);
+          return li;
+        })));
+      }
+      if(hh) body.appendChild(h('div',{class:'cook-note'},hh));
+    });
     const z=pick(recipe.zubereitung,recipe.zubereitung_en);
     if(z){
       const steps=z.split(/\n+/).map(s=>s.trim()).filter(Boolean);
@@ -7812,9 +8183,11 @@ async function renderSpecialOrderPage(container){
 
     // === RECIPE PAGES === (gemeinsamer Seiten-Builder, s. buildRecipePrintPage)
     let pages=overviewPage;
+    const allRecipesById=new Map(allRecipes.map(r=>[r.id,r]));
     for(const a of assignments){
-      const recipe=allRecipes.find(r=>r.id===a.recipe_id);
-      if(!recipe) continue;
+      const baseRecipe=allRecipesById.get(a.recipe_id);
+      if(!baseRecipe) continue;
+      const recipe=expandRecipe(baseRecipe,a.zp_choices||{},allRecipesById);
       const portions=a.portion_override||a.portion_count;
       const dateStr=a.date?formatDate(a.date):'';
       const typeLabel=a.is_allergy?t('order_allergy_label'):a.is_side?t('order_side_label'):t('order_recipe_label');
@@ -7823,7 +8196,7 @@ async function renderSpecialOrderPage(container){
         dateStr?`<span>${dateStr}</span>`:'',
         `<span>${pdfMealTypeEnMap[a.meal_type]||a.meal_type} — ${typeLabel}</span>`
       ].filter(Boolean);
-      pages+=buildRecipePrintPage(recipe,{portions,substitutions:a.substitutions||{},metaSpans,prepEnMap:pdfPrepEnMap,recipeMaterials:await getRecipeMaterialsResolved(recipe.id)});
+      pages+=buildRecipePrintPage(recipe,{portions,substitutions:a.substitutions||{},metaSpans,prepEnMap:pdfPrepEnMap,recipeMaterials:await zpRecipeMaterials(recipe)});
     }
     openRecipePrintWindow(pages,`${t('x_recipes')} — ${actionName}`);
   }
@@ -7900,6 +8273,7 @@ async function renderSpecialOrderPage(container){
     const slots=await getAllMealSlotsForDays(dayIds);
     if(!slots.length){assignDiv.appendChild(h('div',{class:'empty-msg'},t('empty_no_meals_assign')));return;}
     const assignments=await getAssignments(dayIds);
+    const rawRecipesById=new Map((await dbGetAll('recipes')).map(r=>[r.id,r]));
     const mealTypeEnMap={};if(LANG==='en'){(await getMealTypeCategories()).forEach(c=>{if(c.name_en) mealTypeEnMap[c.name]=c.name_en;});}
     const withoutRecipe=slots.filter(x=>!assignments.some(a=>a.meal_slot_id===x.id)).length;
     if(withoutRecipe) assignDiv.appendChild(h('div',{class:'notice-warn',role:'status'},t('order_no_recipe_warning',withoutRecipe)));
@@ -7946,6 +8320,12 @@ async function renderSpecialOrderPage(container){
                 const subCount=Object.keys(a.substitutions).length;
                 nameSpan.appendChild(h('span',{style:{marginLeft:'6px',fontSize:'11px',padding:'1px 6px',borderRadius:'8px',background:'var(--warn-dim)',color:'var(--warn)',cursor:'help'},title:t('misc_substitutions_active',subCount)},t('misc_subs_count',subCount)));
               }
+              // gewählte Zwischenprodukte (nur Plätze mit Wahl)
+              const zpInfo=zpSlots(rawRecipesById.get(a.recipe_id)).filter(x=>x.options.length>1||x.optional).map(x=>{
+                const id=zpChosenId(x,a.zp_choices);const zr=id?rawRecipesById.get(id):null;
+                return `${x.label||recipeName(rawRecipesById.get(x.options[0]))}: ${zr?recipeName(zr):t('zp_without')}`;
+              });
+              if(zpInfo.length) nameSpan.appendChild(h('span',{class:'zp-assign-info'},zpInfo.join(' · ')));
               aRow.appendChild(nameSpan);
               const portInput=h('input',{type:'number',value:a.portion_override||a.portion_count,style:{width:'60px',textAlign:'center',fontSize:'12px'},title:'Portionen'});
               portInput.addEventListener('input',updateHint);
@@ -8008,9 +8388,9 @@ async function renderSpecialOrderPage(container){
           if(!rid) return;
           const recipe=recipes.find(r=>r.id===rid);
           const ingsWithSubs=(recipe?recipe.ingredients:[]).filter(i=>i.substitutes&&i.substitutes.length>0);
-          if(ingsWithSubs.length>0){
+          if(ingsWithSubs.length>0||zpNeedsChoice(recipe)){
             closeModal(modal);
-            showSubstitutionPicker(slotId,rid,isSide,false,recipe,ingsWithSubs,()=>renderAssignments());
+            showSubstitutionPicker(slotId,rid,isSide,false,recipe,ingsWithSubs,()=>renderAssignments(),allRecipes);
           } else {
             await assignRecipe(slotId,rid,isSide);closeModal(modal);renderAssignments();
           }
@@ -8024,10 +8404,37 @@ async function renderSpecialOrderPage(container){
     recipeSel.addEventListener('change',syncOk);searchInput.addEventListener('input',syncOk);syncOk();searchInput.focus();
   }
 
-  function showSubstitutionPicker(slotId,recipeId,isSide,isAllergy,recipe,ingsWithSubs,onDone){
+  function showSubstitutionPicker(slotId,recipeId,isSide,isAllergy,recipe,ingsWithSubs,onDone,allRecipes=[]){
     const content2=h('div',{});
-    content2.appendChild(h('h2',{},t('dlg_substitutions')));
-    content2.appendChild(h('div',{style:{fontSize:'12px',color:'var(--text-muted)',marginBottom:'12px'}},t('dlg_substitutions_hint',recipe.name)));
+    // Zwischenprodukte mit Wahl: je Platz Optionen (+ „ohne" bei optional)
+    const zpById=new Map(allRecipes.map(r=>[r.id,r]));
+    const zpWithChoice=zpSlots(recipe).filter(x=>x.options.length>1||x.optional);
+    const zpChoices={};
+    if(zpWithChoice.length){
+      content2.appendChild(h('h2',{},t('zp_dlg_choices',recipeName(recipe))));
+      content2.appendChild(h('div',{style:{fontSize:'12px',color:'var(--text-muted)',marginBottom:'12px'}},t('zp_choices_hint')));
+      zpWithChoice.forEach(x=>{
+        const opts=x.options.map(id=>zpById.get(id)).filter(Boolean);
+        if(!opts.length) return;
+        zpChoices[x.key]=opts[0].id;
+        const group=h('div',{style:{marginBottom:'12px',padding:'8px',background:'var(--surface2)',borderRadius:'8px'}});
+        group.appendChild(h('div',{style:{fontWeight:'600',fontSize:'13px',marginBottom:'6px'}},(x.label||recipeName(opts[0]))+(x.optional?` (${t('misc_optional')})`:'')));
+        const radioName='zp_'+x.key;
+        const addOpt=(val,label)=>{
+          const r=h('input',{type:'radio',name:radioName,value:String(val)});
+          r.checked=zpChoices[x.key]===val;
+          r.addEventListener('change',()=>{zpChoices[x.key]=val;});
+          group.appendChild(h('label',{style:{display:'flex',alignItems:'center',gap:'6px',fontSize:'12px',marginBottom:'4px',cursor:'pointer'}},r,h('span',{},label)));
+        };
+        opts.forEach(o=>addOpt(o.id,recipeName(o)));
+        if(x.optional) addOpt(0,`— ${t('zp_without')} —`);
+        content2.appendChild(group);
+      });
+    }
+    if(ingsWithSubs.length){
+      content2.appendChild(h('h2',{},t('dlg_substitutions')));
+      content2.appendChild(h('div',{style:{fontSize:'12px',color:'var(--text-muted)',marginBottom:'12px'}},t('dlg_substitutions_hint',recipe.name)));
+    }
     const choices={};
     ingsWithSubs.forEach(ing=>{
       choices[String(ing.id)]=null; // null = original
@@ -8056,7 +8463,7 @@ async function renderSpecialOrderPage(container){
       h('button',{class:'btn btn-accent',onClick:async()=>{
         const subs={};
         for(const[k,v] of Object.entries(choices)){if(v) subs[k]=v;}
-        await assignRecipe(slotId,recipeId,isSide,isAllergy,Object.keys(subs).length?subs:null);
+        await assignRecipe(slotId,recipeId,isSide,isAllergy,Object.keys(subs).length?subs:null,Object.keys(zpChoices).length?zpChoices:null);
         closeModal(subModal);onDone();
       }},t('btn_assign'))
     ));
@@ -8096,14 +8503,14 @@ async function renderSpecialOrderPage(container){
           const portions=parseInt(portInput.value)||defaultPortions;
           const recipe=recipes.find(r=>r.id===rid);
           const ingsWithSubs=(recipe?recipe.ingredients:[]).filter(i=>i.substitutes&&i.substitutes.length>0);
-          if(ingsWithSubs.length>0){
+          if(ingsWithSubs.length>0||zpNeedsChoice(recipe)){
             closeModal(modal);
             showSubstitutionPicker(slotId,rid,false,true,recipe,ingsWithSubs,async()=>{
               const assigns=await dbGetByIndex('assignments','meal_slot_id',slotId);
               const allergyAssign=assigns.find(a=>a.recipe_id===rid&&a.is_allergy);
               if(allergyAssign){allergyAssign.portion_override=portions;await dbPut('assignments',allergyAssign);}
               renderAssignments();
-            });
+            },allRecipes);
           } else {
             await assignRecipe(slotId,rid,false,true);
             const assigns=await dbGetByIndex('assignments','meal_slot_id',slotId);
