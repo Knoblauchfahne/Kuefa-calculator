@@ -190,6 +190,14 @@ label.checkbox input{accent-color:var(--text);width:16px;height:16px}
 .zp-row-meta,.zp-hint{font-size:var(--fs-xs);color:var(--text-muted)}
 .zp-pick-list{max-height:240px;overflow-y:auto;border:1px solid var(--border);border-radius:var(--r-md);padding:4px 8px;background:var(--surface2)}
 .zp-pick-list label.zp-pick-item{display:flex;padding:4px 0;margin:0}
+.cuisine-chip{display:inline-block;padding:2px 10px;background:var(--accent-dim);border:1px solid var(--accent);border-radius:var(--r-lg);font-size:var(--fs-xs);color:var(--text);font-weight:600;margin-right:6px;margin-bottom:4px}
+.rb-group-h{display:flex;justify-content:space-between;align-items:baseline;font-size:var(--fs-sm);font-weight:700;padding:10px 4px 4px;margin-top:4px;border-bottom:1px solid var(--border);color:var(--text)}
+.rb-group-h .rb-group-n{font-size:var(--fs-xs);font-weight:400;color:var(--text-muted)}
+.rb-filter-row{display:flex;gap:6px;margin-bottom:8px}
+.rb-filter-row select{flex:1;min-width:0;margin:0}
+.menu-pop{position:fixed;z-index:1200;min-width:180px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);box-shadow:0 6px 18px rgba(0,0,0,.35);padding:4px;display:flex;flex-direction:column}
+.menu-pop button{background:none;border:none;color:var(--text);text-align:left;padding:8px 12px;border-radius:var(--r-sm,4px);font:inherit;font-size:var(--fs-sm);cursor:pointer;white-space:nowrap}
+.menu-pop button:hover,.menu-pop button:focus{background:var(--surface3);outline:none}
 .zp-badge{font-size:11px;padding:1px 6px;border-radius:8px;background:var(--surface3);color:var(--text);border:1px solid var(--border);font-weight:600;white-space:nowrap}
 .zp-sec-h{font-weight:700;font-size:13px;margin:16px 0 8px;color:var(--text)}
 .zp-box{padding:8px 10px;margin-bottom:6px;background:var(--surface2);border:1px solid var(--border);border-left:3px solid var(--text-muted);border-radius:var(--r-md)}
@@ -1287,6 +1295,7 @@ de: {
   store_recipe_tags: 'Rezept-Tags',
   store_ingredient_tags: 'Zutaten-Tags',
   store_recipe_ingredient_substitutes: 'Rezept-Substitutionen',
+  store_cuisines: 'Küchen',
   store_general_order_edits: 'Grundbedarf-Anpassungen',
 
   // ── general order export ────────────────────────────────────────
@@ -1543,6 +1552,36 @@ de: {
   zp_msg_amount: 'Bitte eine Menge pro Portion angeben.',
   zp_output_batches: 'Anzahl Ansätze (je {0})',
   zp_batches_unit: '× {0}',
+  // ── Küchen / Rezeptbuch-Feinschliff ──
+  rb_lbl_meals: 'Mahlzeiten',
+  rb_lbl_cuisine: 'Küche',
+  rb_cuisine_none: '— keine —',
+  filter_all_meals: 'Alle Mahlzeiten',
+  filter_no_meal: 'Ohne Mahlzeit',
+  filter_all_cuisines: 'Alle Küchen',
+  filter_no_cuisine: 'Ohne Küche',
+  rb_group_by_cuisine: 'Nach Küche gruppieren',
+  rb_group_none: 'Ohne Küche',
+  rb_n_ingredients: '{0} Zutaten',
+  rb_n_ingredients_one: '1 Zutat',
+  rb_manage: 'Verwalten ▾',
+  rb_manage_meals: '🍽 Mahlzeiten',
+  rb_manage_cuisines: '🌍 Küchen',
+  rb_manage_processing: '🔪 Verarbeitung',
+  rb_manage_tags: '🏷 Tags',
+  dlg_cuisines: 'Küchen verwalten',
+  dlg_cuisines_hint: 'Jedes Rezept kann genau einer Küche zugeordnet werden, z.B. Indisch oder Italienisch.',
+  ph_cuisine: 'Neue Küche…',
+  lbl_emoji: 'Emoji',
+  msg_cuisine_exists: 'Diese Küche gibt es schon.',
+  msg_confirm_delete_cuisine: 'Küche „{0}" löschen?\n{1} Rezept(e) verlieren dadurch ihre Küche.',
+  empty_no_cuisines: 'Noch keine Küchen angelegt.',
+  tag_scope_recipe: 'Rezepte',
+  tag_scope_ingredient: 'Zutaten',
+  tag_scope_both: 'Beides',
+  tag_scope_lbl: 'Gilt für',
+  tag_create_new: '+ „{0}" erstellen',
+  ph_tag_add_input: 'Tag hinzufügen…',
 },
 en: {
   // ── nav ────────────────────────────────────────
@@ -2238,6 +2277,7 @@ en: {
   store_recipe_tags: 'Recipe tags',
   store_ingredient_tags: 'Ingredient tags',
   store_recipe_ingredient_substitutes: 'Recipe substitutions',
+  store_cuisines: 'Cuisines',
   store_general_order_edits: 'Basic needs adjustments',
 
   // ── general order export ────────────────────────────────────────
@@ -2494,6 +2534,36 @@ en: {
   zp_msg_amount: 'Please enter an amount per serving.',
   zp_output_batches: 'Number of batches (each {0})',
   zp_batches_unit: '× {0}',
+  // ── cuisines / recipe book polish ──
+  rb_lbl_meals: 'Meals',
+  rb_lbl_cuisine: 'Cuisine',
+  rb_cuisine_none: '— none —',
+  filter_all_meals: 'All meals',
+  filter_no_meal: 'No meal',
+  filter_all_cuisines: 'All cuisines',
+  filter_no_cuisine: 'No cuisine',
+  rb_group_by_cuisine: 'Group by cuisine',
+  rb_group_none: 'No cuisine',
+  rb_n_ingredients: '{0} ingredients',
+  rb_n_ingredients_one: '1 ingredient',
+  rb_manage: 'Manage ▾',
+  rb_manage_meals: '🍽 Meals',
+  rb_manage_cuisines: '🌍 Cuisines',
+  rb_manage_processing: '🔪 Processing',
+  rb_manage_tags: '🏷 Tags',
+  dlg_cuisines: 'Manage cuisines',
+  dlg_cuisines_hint: 'Each recipe can belong to exactly one cuisine, e.g. Indian or Italian.',
+  ph_cuisine: 'New cuisine…',
+  lbl_emoji: 'Emoji',
+  msg_cuisine_exists: 'This cuisine already exists.',
+  msg_confirm_delete_cuisine: 'Delete cuisine "{0}"?\n{1} recipe(s) will lose their cuisine.',
+  empty_no_cuisines: 'No cuisines yet.',
+  tag_scope_recipe: 'Recipes',
+  tag_scope_ingredient: 'Ingredients',
+  tag_scope_both: 'Both',
+  tag_scope_lbl: 'Applies to',
+  tag_create_new: '+ create "{0}"',
+  ph_tag_add_input: 'Add tag…',
 }
 };
 let LANG = localStorage.getItem('kuefa-lang') || 'de';
@@ -2524,7 +2594,7 @@ document.addEventListener('DOMContentLoaded', () => {
 //  DATABASE (IndexedDB)
 // ══════════════════════════════════════════════════════════════
 const DB_NAME = 'kf_portionsrechner';
-const DB_VERSION = 10;
+const DB_VERSION = 11;
 let db;
 
 const UNITS = ["kg","g","L","ml","Stück","Bund","Dose(n)","Packung","Becher","EL","TL"];
@@ -2569,6 +2639,7 @@ function openDB(){
       if(!d.objectStoreNames.contains('material_categories')){d.createObjectStore('material_categories',{keyPath:'id',autoIncrement:true});}
       if(!d.objectStoreNames.contains('recipe_materials')){const s=d.createObjectStore('recipe_materials',{keyPath:'id',autoIncrement:true});s.createIndex('recipe_id','recipe_id');}
       if(!d.objectStoreNames.contains('loan_lists')){d.createObjectStore('loan_lists',{keyPath:'id',autoIncrement:true});}
+      if(!d.objectStoreNames.contains('cuisines')){const s=d.createObjectStore('cuisines',{keyPath:'id',autoIncrement:true});s.createIndex('name','name',{unique:true});}
       // v9-Migration: freie Materiallager-Einträge (nur name) bekommen
       // einen Eintrag in der Materialliste und verweisen fortan per material_id
       if(e.oldVersion>0&&e.oldVersion<9){
@@ -2612,6 +2683,43 @@ async function seedSubcategories(){
   if(existing.length===0){
     for(const name of DEFAULT_SUBCATS) await dbAdd('subcategories',{name});
   }
+}
+
+// ── Küchen (Länderküchen) ────────────────────────────────────
+// Jedes Rezept hat höchstens eine Küche (recipe.cuisine_id).
+// Keine Flaggen-Emojis: Windows zeigt die nur als Buchstaben an.
+const DEFAULT_CUISINES=[
+  ['Deutsch/Hausmannskost','German/Home cooking','🥨'],
+  ['Italienisch','Italian','🍝'],
+  ['Mediterran','Mediterranean','🫒'],
+  ['Orientalisch/Levante','Middle Eastern/Levant','🧆'],
+  ['Nordafrikanisch','North African','🥘'],
+  ['Indisch','Indian','🍛'],
+  ['Ostasiatisch','East Asian','🥢'],
+  ['Südostasiatisch','Southeast Asian','🍜'],
+  ['Mexikanisch/Lateinamerika','Mexican/Latin American','🌮'],
+  ['Osteuropäisch','Eastern European','🥟'],
+  ['Westafrikanisch','West African','🥜'],
+];
+async function seedCuisines(){
+  if((await dbGetAll('cuisines')).length) return;
+  for(let i=0;i<DEFAULT_CUISINES.length;i++){const [name,name_en,emoji]=DEFAULT_CUISINES[i];await dbAdd('cuisines',{name,name_en,emoji,sort_order:i+1});}
+}
+async function getCuisines(){return (await dbGetAll('cuisines')).sort((a,b)=>(a.sort_order||0)-(b.sort_order||0)||a.name.localeCompare(b.name));}
+async function createCuisine(name,name_en='',emoji=''){const all=await getCuisines();const order=all.length?Math.max(...all.map(c=>c.sort_order||0))+1:1;return dbAdd('cuisines',{name,name_en,emoji,sort_order:order});}
+async function updateCuisine(id,fields){const c=await dbGet('cuisines',id);if(c){Object.assign(c,fields);await dbPut('cuisines',c);}}
+async function deleteCuisine(id){
+  for(const r of await dbGetAll('recipes')){if(r.cuisine_id===id){r.cuisine_id=null;await dbPut('recipes',r);}}
+  await dbDel('cuisines',id);
+}
+function cuisineDisplayName(c){return LANG==='en'&&c.name_en?c.name_en:c.name;}
+function cuisineLabel(c){return (c.emoji?c.emoji+' ':'')+cuisineDisplayName(c);}
+// Küche per Name finden oder anlegen (Text-Import)
+async function cuisineIdByName(name){
+  const n=(name||'').trim();if(!n) return null;
+  const all=await getCuisines();
+  const found=all.find(c=>c.name.toLowerCase()===n.toLowerCase()||(c.name_en||'').toLowerCase()===n.toLowerCase());
+  return found?found.id:createCuisine(n);
 }
 
 // ── High-level DB functions ──────────────────────────────────
@@ -2736,7 +2844,26 @@ async function setRecipeAllergens(recipeId,allergenIds){
 
 // Tags
 async function getAllTags(){return (await dbGetAll('tags')).sort((a,b)=>a.name.localeCompare(b.name));}
-async function createTag(name){return dbAdd('tags',{name});}
+// scope: 'recipe' | 'ingredient' | 'both' — wo der Tag angeboten wird
+async function createTag(name,scope='both'){return dbAdd('tags',{name,scope});}
+function tagInScope(tag,scope){return !scope||!tag.scope||tag.scope==='both'||tag.scope===scope;}
+async function setTagScope(id,scope){const tag=await dbGet('tags',id);if(tag&&tag.scope!==scope){tag.scope=scope;await dbPut('tags',tag);}}
+// Tag wird am anderen Ort verwendet → gilt fortan für beides
+async function widenTagScopes(tagIds,scope){
+  for(const tid of tagIds){const tag=await dbGet('tags',tid);if(tag&&tag.scope&&tag.scope!=='both'&&tag.scope!==scope){tag.scope='both';await dbPut('tags',tag);}}
+}
+// Einmalige Migration: Tags ohne scope bekommen ihn aus der Verwendung
+async function migrateTagScopes(){
+  const tags=await dbGetAll('tags');
+  const todo=tags.filter(tg=>!tg.scope);if(!todo.length) return;
+  const inR=new Set((await dbGetAll('recipe_tags')).map(x=>x.tag_id));
+  const inI=new Set((await dbGetAll('ingredient_tags')).map(x=>x.tag_id));
+  for(const tg of todo){
+    const r=inR.has(tg.id),i=inI.has(tg.id);
+    tg.scope=(r&&!i)?'recipe':(i&&!r)?'ingredient':'both';
+    await dbPut('tags',tg);
+  }
+}
 async function deleteTag(id){
   const its=await dbGetAll('ingredient_tags');for(const it of its){if(it.tag_id===id) await dbDel('ingredient_tags',it.id);}
   const rts=await dbGetAll('recipe_tags');for(const rt of rts){if(rt.tag_id===id) await dbDel('recipe_tags',rt.id);}
@@ -2752,6 +2879,7 @@ async function setIngredientTags(ingredientId,tagIds){
   const existing=await dbGetByIndex('ingredient_tags','ingredient_id',ingredientId);
   for(const e of existing) await dbDel('ingredient_tags',e.id);
   for(const tid of tagIds) await dbAdd('ingredient_tags',{ingredient_id:ingredientId,tag_id:tid});
+  await widenTagScopes(tagIds,'ingredient');
 }
 async function getRecipeTags(recipeId){
   const rts=await dbGetByIndex('recipe_tags','recipe_id',recipeId);
@@ -2762,6 +2890,7 @@ async function setRecipeTags(recipeId,tagIds){
   const existing=await dbGetByIndex('recipe_tags','recipe_id',recipeId);
   for(const e of existing) await dbDel('recipe_tags',e.id);
   for(const tid of tagIds) await dbAdd('recipe_tags',{recipe_id:recipeId,tag_id:tid});
+  await widenTagScopes(tagIds,'recipe');
 }
 
 // ── Substitutes ──
@@ -2783,10 +2912,12 @@ async function deleteSubstitutesForRecipeIngredients(recipeId){
   for(const ri of ris){const subs=await dbGetByIndex('recipe_ingredient_substitutes','recipe_ingredient_id',ri.id);for(const s of subs) await dbDel('recipe_ingredient_substitutes',s.id);}
 }
 
-function createTagInput(existingTagIds,onChange){
+// scope: 'recipe' | 'ingredient' — nur passende Tags werden angeboten,
+// neue Tags bekommen diesen scope
+function createTagInput(existingTagIds,onChange,scope=null){
   let selectedIds=[...existingTagIds];
   const wrap=h('div',{class:'tag-input-wrap'});
-  const input=h('input',{type:'text',placeholder:'Tag hinzufügen...'});
+  const input=h('input',{type:'text',placeholder:t('ph_tag_add_input')});
   const dropdown=h('div',{class:'tag-autocomplete',style:{display:'none'}});
   wrap.append(dropdown);
   let activeIdx=-1;
@@ -2807,7 +2938,8 @@ function createTagInput(existingTagIds,onChange){
     const q=input.value.trim().toLowerCase();
     const allTags=await getAllTags();
     const avail=allTags.filter(t=>!selectedIds.includes(t.id));
-    const filtered=q?avail.filter(t=>t.name.toLowerCase().includes(q)):avail;
+    // Exakter Treffer aus dem anderen Bereich wird trotzdem angeboten
+    const filtered=q?avail.filter(t=>t.name.toLowerCase()===q||(tagInScope(t,scope)&&t.name.toLowerCase().includes(q))):avail.filter(t=>tagInScope(t,scope));
     dropdown.innerHTML='';activeIdx=-1;
     filtered.forEach((t,i)=>{
       const item=h('div',{class:'tag-autocomplete-item',onMousedown:(e)=>{e.preventDefault();selectTag(t.id);}}
@@ -2817,12 +2949,12 @@ function createTagInput(existingTagIds,onChange){
     if(q&&!allTags.find(t=>t.name.toLowerCase()===q)){
       const newItem=h('div',{class:'tag-autocomplete-item tag-autocomplete-new',onMousedown:async(e)=>{
         e.preventDefault();
-        try{const id=await createTag(q);selectedIds.push(id);input.value='';renderChips();onChange(selectedIds);dropdown.style.display='none';}catch(ex){
+        try{const id=await createTag(input.value.trim()||q,scope||'both');selectedIds.push(id);input.value='';renderChips();onChange(selectedIds);dropdown.style.display='none';}catch(ex){
           const existing=await getAllTags();const found=existing.find(t=>t.name.toLowerCase()===q);
           if(found&&!selectedIds.includes(found.id)){selectedIds.push(found.id);input.value='';renderChips();onChange(selectedIds);}
           dropdown.style.display='none';
         }
-      }},`+ "${q}" erstellen`);
+      }},t('tag_create_new',input.value.trim()||q));
       dropdown.appendChild(newItem);
     }
     dropdown.style.display=(dropdown.children.length)?'block':'none';
@@ -2847,7 +2979,7 @@ function createTagInput(existingTagIds,onChange){
         const q=input.value.trim().toLowerCase();
         const allTags=await getAllTags();const found=allTags.find(t=>t.name.toLowerCase()===q);
         if(found&&!selectedIds.includes(found.id)){selectTag(found.id);}
-        else if(!found){try{const id=await createTag(input.value.trim());selectedIds.push(id);input.value='';renderChips();onChange(selectedIds);dropdown.style.display='none';}catch(ex){}}
+        else if(!found){try{const id=await createTag(input.value.trim(),scope||'both');selectedIds.push(id);input.value='';renderChips();onChange(selectedIds);dropdown.style.display='none';}catch(ex){}}
       }
     }
     else if(e.key==='Backspace'&&!input.value&&selectedIds.length){selectedIds.pop();renderChips();onChange(selectedIds);}
@@ -2859,7 +2991,7 @@ function createTagInput(existingTagIds,onChange){
 }
 
 // Single-select tag filter with autocomplete — for filter bars
-function createTagFilterInput(onChange){
+function createTagFilterInput(onChange,scope=null){
   let selId=null,selName='';
   const wrap=h('div',{class:'tag-input-wrap tag-filter-wrap'});
   const input=h('input',{type:'text',placeholder:t('filter_all_tags')});
@@ -2882,7 +3014,8 @@ function createTagFilterInput(onChange){
   async function showDropdown(){
     const q=input.value.trim().toLowerCase();
     const allTags=await getAllTags();
-    const filtered=q?allTags.filter(tg=>tg.name.toLowerCase().includes(q)):allTags;
+    const inScope=allTags.filter(tg=>tagInScope(tg,scope));
+    const filtered=q?inScope.filter(tg=>tg.name.toLowerCase().includes(q)):inScope;
     dropdown.innerHTML='';activeIdx=-1;
     filtered.forEach(tg=>{
       dropdown.appendChild(h('div',{class:'tag-autocomplete-item',onMousedown:(e)=>{
@@ -2909,7 +3042,7 @@ function createTagFilterInput(onChange){
 
 // Tag management modal — callable from any page
 function showTagManager(){
-  const content=h('div',{style:{minWidth:'300px',maxWidth:'460px',width:'100%'}});
+  const content=h('div',{style:{minWidth:'300px',width:'100%'}});
   content.appendChild(h('h2',{},t('tag_manage_title')));
   content.appendChild(h('div',{style:{fontSize:'13px',color:'var(--text-muted)',marginBottom:'12px'}},t('tag_manage_desc')));
   const tagListDiv=h('div',{style:{maxHeight:'55vh',overflowY:'auto'}});
@@ -2917,7 +3050,7 @@ function showTagManager(){
   content.appendChild(h('div',{class:'modal-buttons',style:{justifyContent:'flex-end',marginTop:'16px'}},
     h('button',{class:'btn btn-surface',onClick:()=>closeModal(modal)},t('btn_close'))
   ));
-  const modal=showModal(content);
+  const modal=showModal(content,'modal-lg');
 
   async function refreshTagList(){
     tagListDiv.innerHTML='';
@@ -2935,6 +3068,11 @@ function showTagManager(){
         if(tag.name_en) row.appendChild(h('span',{style:{fontSize:'11px',color:'var(--text-muted)'}},`🇬🇧 ${tag.name_en}`));
         row.appendChild(h('span',{style:{fontSize:'12px',color:'var(--text-muted)',flex:1}},
           `${t('tag_used_recipes',rc)}, ${t('tag_used_ingredients',ic)}`));
+        const scopeSel=h('select',{title:t('tag_scope_lbl'),'aria-label':t('tag_scope_lbl'),style:{fontSize:'11px',padding:'2px 4px',width:'auto',flexShrink:0}},
+          ...['recipe','ingredient','both'].map(sc=>h('option',{value:sc},t('tag_scope_'+sc))));
+        scopeSel.value=tag.scope||'both';
+        scopeSel.addEventListener('change',async()=>{await setTagScope(tag.id,scopeSel.value);setTimeout(()=>{modal._dirty=false;},0);});
+        row.appendChild(scopeSel);
         row.appendChild(h('button',{class:'btn btn-surface btn-sm',style:{fontSize:'11px',padding:'2px 10px',flexShrink:0},onClick:()=>{
           const nameIn=h('input',{type:'text',value:tag.name,style:{width:'100%'}});
           const nameEnIn=h('input',{type:'text',placeholder:t('ph_tag_name_en'),value:tag.name_en||'',style:{width:'100%'}});
@@ -3123,7 +3261,7 @@ async function getRecipes(){
   return recipes;
 }
 async function createRecipe(name,desc,catIds,ingsData,extra={}){
-  const id=await dbAdd('recipes',{name,description:desc,name_en:extra.name_en||'',description_en:extra.description_en||'',zubereitung_zeit:extra.zubereitung_zeit||'',garzeit:extra.garzeit||'',zubereitung:extra.zubereitung||'',zubereitung_en:extra.zubereitung_en||'',hinweis:extra.hinweis||'',hinweis_en:extra.hinweis_en||'',allergen_hinweis:extra.allergen_hinweis||'',allergen_hinweis_en:extra.allergen_hinweis_en||'',is_allergy_friendly:extra.is_allergy_friendly||false,volumen_liter:extra.volumen_liter??null,volumen_portionen:extra.volumen_portionen??null,is_intermediate:!!extra.is_intermediate,intermediates:Array.isArray(extra.intermediates)?extra.intermediates:[],yield_mode:extra.yield_mode==='amount'?'amount':'portion',yield_qty:Number(extra.yield_qty)||null,yield_unit:extra.yield_unit||'',created_at:new Date().toISOString()});
+  const id=await dbAdd('recipes',{name,description:desc,name_en:extra.name_en||'',description_en:extra.description_en||'',zubereitung_zeit:extra.zubereitung_zeit||'',garzeit:extra.garzeit||'',zubereitung:extra.zubereitung||'',zubereitung_en:extra.zubereitung_en||'',hinweis:extra.hinweis||'',hinweis_en:extra.hinweis_en||'',allergen_hinweis:extra.allergen_hinweis||'',allergen_hinweis_en:extra.allergen_hinweis_en||'',is_allergy_friendly:extra.is_allergy_friendly||false,volumen_liter:extra.volumen_liter??null,volumen_portionen:extra.volumen_portionen??null,is_intermediate:!!extra.is_intermediate,intermediates:Array.isArray(extra.intermediates)?extra.intermediates:[],yield_mode:extra.yield_mode==='amount'?'amount':'portion',yield_qty:Number(extra.yield_qty)||null,yield_unit:extra.yield_unit||'',cuisine_id:extra.cuisine_id??null,created_at:new Date().toISOString()});
   for(const cid of catIds) await dbAdd('recipe_categories',{recipe_id:id,category_id:cid});
   for(const i of ingsData){const riId=await dbAdd('recipe_ingredients',{recipe_id:id,ingredient_id:i.ingredient_id,quantity_per_person:i.quantity_per_person,unit:i.unit,preparation:i.preparation||'',optional:i.optional||false});if(i.substitutes&&i.substitutes.length) await setSubstitutes(riId,i.substitutes);}
   if(extra.allergenIds) await setRecipeAllergens(id,extra.allergenIds);
@@ -3132,7 +3270,7 @@ async function createRecipe(name,desc,catIds,ingsData,extra={}){
 }
 async function updateRecipe(id,name,desc,catIds,ingsData,extra={}){
   const existing=await dbGet('recipes',id);
-  await dbPut('recipes',{id,name,description:desc,name_en:extra.name_en||'',description_en:extra.description_en||'',zubereitung_zeit:extra.zubereitung_zeit||'',garzeit:extra.garzeit||'',zubereitung:extra.zubereitung||'',zubereitung_en:extra.zubereitung_en||'',hinweis:extra.hinweis||'',hinweis_en:extra.hinweis_en||'',allergen_hinweis:extra.allergen_hinweis||'',allergen_hinweis_en:extra.allergen_hinweis_en||'',is_allergy_friendly:extra.is_allergy_friendly||false,volumen_liter:extra.volumen_liter??null,volumen_portionen:extra.volumen_portionen??null,is_intermediate:extra.is_intermediate!==undefined?!!extra.is_intermediate:!!existing?.is_intermediate,intermediates:Array.isArray(extra.intermediates)?extra.intermediates:(Array.isArray(existing?.intermediates)?existing.intermediates:[]),yield_mode:extra.yield_mode!==undefined?(extra.yield_mode==='amount'?'amount':'portion'):(existing?.yield_mode||'portion'),yield_qty:extra.yield_qty!==undefined?(Number(extra.yield_qty)||null):(existing?.yield_qty??null),yield_unit:extra.yield_unit!==undefined?extra.yield_unit:(existing?.yield_unit||''),created_at:existing?.created_at||'',updated_at:new Date().toISOString()});
+  await dbPut('recipes',{id,name,description:desc,name_en:extra.name_en||'',description_en:extra.description_en||'',zubereitung_zeit:extra.zubereitung_zeit||'',garzeit:extra.garzeit||'',zubereitung:extra.zubereitung||'',zubereitung_en:extra.zubereitung_en||'',hinweis:extra.hinweis||'',hinweis_en:extra.hinweis_en||'',allergen_hinweis:extra.allergen_hinweis||'',allergen_hinweis_en:extra.allergen_hinweis_en||'',is_allergy_friendly:extra.is_allergy_friendly||false,volumen_liter:extra.volumen_liter??null,volumen_portionen:extra.volumen_portionen??null,is_intermediate:extra.is_intermediate!==undefined?!!extra.is_intermediate:!!existing?.is_intermediate,intermediates:Array.isArray(extra.intermediates)?extra.intermediates:(Array.isArray(existing?.intermediates)?existing.intermediates:[]),yield_mode:extra.yield_mode!==undefined?(extra.yield_mode==='amount'?'amount':'portion'):(existing?.yield_mode||'portion'),yield_qty:extra.yield_qty!==undefined?(Number(extra.yield_qty)||null):(existing?.yield_qty??null),yield_unit:extra.yield_unit!==undefined?extra.yield_unit:(existing?.yield_unit||''),cuisine_id:extra.cuisine_id!==undefined?(extra.cuisine_id??null):(existing?.cuisine_id??null),created_at:existing?.created_at||'',updated_at:new Date().toISOString()});
   await dbDelByIndex('recipe_categories','recipe_id',id);
   await deleteSubstitutesForRecipeIngredients(id);
   await dbDelByIndex('recipe_ingredients','recipe_id',id);
@@ -3255,11 +3393,12 @@ async function zpRecipeMaterials(expanded){
   return mats;
 }
 
-function exportRecipeToText(recipe,zpNames=null){
+function exportRecipeToText(recipe,zpNames=null,cuisineNames=null){
   let t="=== REZEPT ===\n";
   t+=`Name: ${recipe.name}\n`;
   t+=`Beschreibung: ${recipe.description||''}\n`;
   t+=`Kategorien: ${recipe.categories.map(c=>c.name).join(', ')}\n`;
+  if(recipe.cuisine_id&&cuisineNames&&cuisineNames.get(recipe.cuisine_id)) t+=`Küche: ${cuisineNames.get(recipe.cuisine_id)}\n`;
   if(recipe.zubereitung_zeit) t+=`Zubereitung: ${recipe.zubereitung_zeit}\n`;
   if(recipe.garzeit) t+=`Garzeit: ${recipe.garzeit}\n`;
   if(recipe.allergens&&recipe.allergens.length) t+=`Allergene: ${recipe.allergens.map(a=>a.name).join(', ')}\n`;
@@ -3301,6 +3440,7 @@ async function importRecipeFromText(content,overwrite=false){
       const l=line.trim();
       if(l.startsWith('Name:')) r.name=l.slice(5).trim();
       else if(l.startsWith('Beschreibung:')) r.description=l.slice(13).trim();
+      else if(l.startsWith('Küche:')) r.cuisine=l.slice(6).trim();
       else if(l.startsWith('Kategorien:')) r.categories=l.slice(11).split(',').map(c=>c.trim()).filter(Boolean);
       else if(l.startsWith('Zubereitung:')) r.zubereitung_zeit=l.slice(12).trim();
       else if(l.startsWith('Garzeit:')) r.garzeit=l.slice(8).trim();
@@ -3374,9 +3514,9 @@ async function importRecipeFromText(content,overwrite=false){
     const tagIds=[];
     for(const tn of (r.tags||[])){
       let allTags=await getAllTags();let tag=allTags.find(t=>t.name===tn);
-      if(!tag){const tid=await createTag(tn);tagIds.push(tid);}else tagIds.push(tag.id);
+      if(!tag){const tid=await createTag(tn,'recipe');tagIds.push(tid);}else tagIds.push(tag.id);
     }
-    const extra={zubereitung_zeit:r.zubereitung_zeit,garzeit:r.garzeit,zubereitung:r.zubereitung,hinweis:r.hinweis,allergen_hinweis:r.allergen_hinweis,is_allergy_friendly:r.is_allergy_friendly,is_intermediate:r.is_intermediate,yield_mode:r.yield_mode||'portion',yield_qty:r.yield_qty||null,yield_unit:r.yield_unit||'',allergenIds,tagIds};
+    const extra={zubereitung_zeit:r.zubereitung_zeit,garzeit:r.garzeit,zubereitung:r.zubereitung,hinweis:r.hinweis,allergen_hinweis:r.allergen_hinweis,is_allergy_friendly:r.is_allergy_friendly,is_intermediate:r.is_intermediate,cuisine_id:r.cuisine!==undefined?await cuisineIdByName(r.cuisine):undefined,yield_mode:r.yield_mode||'portion',yield_qty:r.yield_qty||null,yield_unit:r.yield_unit||'',allergenIds,tagIds};
     let rid;
     if(existing){
       await updateRecipe(existing.id,r.name,r.description,catIds,ingData,extra);
@@ -4384,7 +4524,7 @@ async function renderIngredientsPage(container){
   catFilter.appendChild(h('option',{value:'__none__'},t('filter_no_category')));
   (await getSubcategories()).forEach(s=>catFilter.appendChild(h('option',{value:s.name},subcatDisplayName(s))));
   let ingTagFilterId=null;
-  const tagFilterEl=createTagFilterInput((id)=>{ingTagFilterId=id;renderTable();});
+  const tagFilterEl=createTagFilterInput((id)=>{ingTagFilterId=id;renderTable();},'ingredient');
   filterRow.append(searchInput,catFilter,tagFilterEl);
   body.appendChild(filterRow);
 
@@ -4501,7 +4641,7 @@ async function renderIngredientsPage(container){
 
     // Tag input
     let selectedTagIds=ing?(ing.tags||[]).map(t=>t.id):[];
-    const tagInput=createTagInput(selectedTagIds,(ids)=>{selectedTagIds=ids;});
+    const tagInput=createTagInput(selectedTagIds,(ids)=>{selectedTagIds=ids;},'ingredient');
 
     const modal=showModal(h('div',{},
       h('h2',{},ing?t('dlg_edit_ingredient'):t('dlg_new_ingredient')),
@@ -4815,7 +4955,7 @@ async function renderIngredientsPage(container){
             const tIds=[];
             for(const tn of tagNames){
               let allT=await getAllTags();let tag=allT.find(t=>t.name===tn);
-              if(!tag){const tid=await createTag(tn);tIds.push(tid);}else tIds.push(tag.id);
+              if(!tag){const tid=await createTag(tn,'ingredient');tIds.push(tid);}else tIds.push(tag.id);
             }
             if(tIds.length) await setIngredientTags(ingId,tIds);
           }
@@ -4917,6 +5057,97 @@ function showMealTypeCatsDialog(onClose){
       listDiv2.appendChild(row);
     });
     if(!cats.length) listDiv2.appendChild(h('div',{class:'empty-msg'},t('empty_no_cat_list')));
+  }
+  refreshList();
+}
+
+// Kleines Aufklapp-Menü an einem Knopf: items=[{label,onClick}]
+function createMenuButton(label,items,cls='btn btn-surface'){
+  const btn=h('button',{class:cls,type:'button','aria-haspopup':'menu','aria-expanded':'false'},label);
+  let pop=null;
+  function close(){if(!pop) return;pop.remove();pop=null;btn.setAttribute('aria-expanded','false');document.removeEventListener('mousedown',onDoc,true);document.removeEventListener('keydown',onKey,true);window.removeEventListener('resize',close);}
+  function onDoc(e){if(pop&&!pop.contains(e.target)&&e.target!==btn) close();}
+  function onKey(e){if(e.key==='Escape'){e.stopPropagation();close();btn.focus();}}
+  btn.addEventListener('click',()=>{
+    if(pop){close();return;}
+    pop=h('div',{class:'menu-pop',role:'menu'},...items.map(it=>h('button',{type:'button',role:'menuitem',onClick:()=>{close();it.onClick();}},it.label)));
+    document.body.appendChild(pop);
+    const r=btn.getBoundingClientRect();
+    const w=pop.offsetWidth;
+    pop.style.top=(r.bottom+4)+'px';
+    pop.style.left=Math.max(8,Math.min(r.left,window.innerWidth-w-8))+'px';
+    btn.setAttribute('aria-expanded','true');
+    document.addEventListener('mousedown',onDoc,true);
+    document.addEventListener('keydown',onKey,true);
+    window.addEventListener('resize',close);
+    pop.querySelector('button')?.focus();
+  });
+  return btn;
+}
+
+function showCuisinesDialog(onClose){
+  const content=h('div',{});
+  content.appendChild(h('h2',{},t('dlg_cuisines')));
+  content.appendChild(h('div',{style:{fontSize:'12px',color:'var(--text-muted)',marginBottom:'12px'}},t('dlg_cuisines_hint')));
+  const addRow=h('div',{style:{display:'flex',gap:'8px',marginBottom:'12px'}});
+  const newEmoji=h('input',{type:'text',placeholder:'🍽',maxlength:'8','aria-label':t('lbl_emoji'),style:{width:'52px',textAlign:'center'}});
+  const newInput=h('input',{type:'text',placeholder:t('ph_cuisine'),style:{flex:1}});
+  const addBtn=h('button',{class:'btn btn-accent btn-sm',onClick:async()=>{
+    const v=newInput.value.trim();if(!v) return;
+    try{await createCuisine(v,'',newEmoji.value.trim());}catch(e){toast(t('msg_cuisine_exists'),'error');}
+    newInput.value='';newEmoji.value='';modal._dirty=false;refreshList();
+  }},'+');
+  newInput.addEventListener('keydown',e=>{if(e.key==='Enter')addBtn.click();});
+  addRow.append(newEmoji,newInput,addBtn);
+  content.appendChild(addRow);
+  const listDiv2=h('div',{});content.appendChild(listDiv2);
+  content.appendChild(h('div',{style:{marginTop:'16px',textAlign:'center'}},h('button',{class:'btn btn-surface',onClick:()=>{closeModal(modal);if(onClose)onClose();}},t('btn_close'))));
+  const modal=showModal(content);
+  async function refreshList(){
+    listDiv2.innerHTML='';
+    const cuisines=await getCuisines();
+    const recipes=await dbGetAll('recipes');
+    cuisines.forEach((c,idx)=>{
+      const count=recipes.filter(r=>r.cuisine_id===c.id).length;
+      const row=h('div',{style:{display:'flex',justifyContent:'space-between',alignItems:'center',padding:'6px 0',borderBottom:'1px solid var(--border)'}});
+      const leftPart=h('div',{style:{display:'flex',alignItems:'center',gap:'8px',minWidth:0}});
+      const arrows=h('div',{style:{display:'flex',flexDirection:'column',gap:'2px',width:'20px',flexShrink:0}});
+      // Verschieben: Reihenfolge neu durchnummerieren (robust bei gleichen sort_order)
+      const move=async dir=>{const arr=[...cuisines];[arr[idx],arr[idx+dir]]=[arr[idx+dir],arr[idx]];for(let i=0;i<arr.length;i++){if(arr[i].sort_order!==i+1) await updateCuisine(arr[i].id,{sort_order:i+1});}refreshList();};
+      if(idx>0) arrows.appendChild(h('button',{class:'btn-icon btn-ghost',style:{width:'20px',height:'16px',fontSize:'11px'},'aria-label':'▲',onClick:()=>move(-1)},'▲'));
+      if(idx<cuisines.length-1) arrows.appendChild(h('button',{class:'btn-icon btn-ghost',style:{width:'20px',height:'16px',fontSize:'11px'},'aria-label':'▼',onClick:()=>move(1)},'▼'));
+      const nameEl=h('span',{style:{fontSize:'13px',fontWeight:'600'}},cuisineLabel(c));
+      if(c.name_en&&LANG!=='en') nameEl.appendChild(h('span',{style:{color:'var(--text-muted)',fontSize:'11px',fontWeight:'400',marginLeft:'6px'}},'('+c.name_en+')'));
+      nameEl.appendChild(h('span',{style:{color:'var(--text-muted)',fontSize:'11px',fontWeight:'400',marginLeft:'6px'}},'· '+t('tag_used_recipes',count)));
+      leftPart.append(arrows,nameEl);
+      row.appendChild(leftPart);
+      const btns=h('div',{style:{display:'flex',gap:'4px',flexShrink:0}});
+      btns.appendChild(h('button',{class:'btn-icon btn-ghost','aria-label':t('btn_edit'),onClick:()=>{
+        const emojiIn=h('input',{type:'text',value:c.emoji||'',maxlength:'8',style:{width:'64px',textAlign:'center'}});
+        const nameIn=h('input',{type:'text',value:c.name,style:{width:'100%'}});
+        const nameEnIn=h('input',{type:'text',placeholder:t('ph_name_en'),value:c.name_en||'',style:{width:'100%'}});
+        const sub=showModal(h('div',{},
+          h('h2',{},t('btn_edit')),
+          h('div',{class:'form-group'},h('label',{class:'form-label'},t('lbl_emoji')),emojiIn),
+          h('div',{class:'form-group'},h('label',{class:'form-label'},t('lbl_name')),nameIn),
+          h('div',{class:'form-group'},h('label',{class:'form-label'},t('lbl_name_en')),nameEnIn),
+          h('div',{class:'modal-buttons'},
+            h('button',{class:'btn btn-surface',onClick:()=>closeModal(sub)},t('btn_cancel')),
+            h('button',{class:'btn btn-accent',onClick:async()=>{
+              const n=nameIn.value.trim();if(!n) return;
+              try{await updateCuisine(c.id,{name:n,name_en:nameEnIn.value.trim(),emoji:emojiIn.value.trim()});}catch(e){toast(t('msg_cuisine_exists'),'error');return;}
+              closeModal(sub);refreshList();
+            }},t('btn_save'))
+          )
+        ));
+      }},'✎'));
+      btns.appendChild(h('button',{class:'btn-icon btn-danger','aria-label':'✕',onClick:async()=>{
+        if(await confirmDialog(t('msg_confirm_delete_cuisine',cuisineDisplayName(c),count))){await deleteCuisine(c.id);refreshList();}
+      }},'✕'));
+      row.appendChild(btns);
+      listDiv2.appendChild(row);
+    });
+    if(!cuisines.length) listDiv2.appendChild(h('div',{class:'empty-msg'},t('empty_no_cuisines')));
   }
   refreshList();
 }
@@ -6661,14 +6892,18 @@ async function renderRecipeBookPage(container){
         if(!recipes.length){toast(t('msg_no_recipes'),'warn');return;}
         let allText='';
         const zpNames=new Map(recipes.map(r=>[r.id,r.name]));
-        for(const r of recipes) allText+=exportRecipeToText(r,zpNames)+'\n';
+        const cuisineNames=new Map((await getCuisines()).map(c=>[c.id,c.name]));
+        for(const r of recipes) allText+=exportRecipeToText(r,zpNames,cuisineNames)+'\n';
         downloadFile('Rezeptbuch.txt',allText);
       }},t('btn_export')),
       h('button',{class:'btn btn-surface',onClick:importRecipes},t('btn_import')),
       h('button',{class:'btn btn-surface',onClick:convertRecipeDialog},t('btn_convert')),
-      h('button',{class:'btn btn-surface',onClick:()=>showMealTypeCatsDialog(()=>{renderList();renderDetail();})},t('btn_categories')),
-      h('button',{class:'btn btn-surface',onClick:managePreparationMethods},t('btn_processing')),
-      h('button',{class:'btn btn-surface',onClick:showTagManager},t('btn_manage_tags')),
+      createMenuButton(t('rb_manage'),[
+        {label:t('rb_manage_meals'),onClick:()=>showMealTypeCatsDialog(async()=>{await refreshFilterOptions();renderList();renderDetail();})},
+        {label:t('rb_manage_cuisines'),onClick:()=>showCuisinesDialog(async()=>{await refreshFilterOptions();renderList();renderDetail();})},
+        {label:t('rb_manage_processing'),onClick:managePreparationMethods},
+        {label:t('rb_manage_tags'),onClick:showTagManager},
+      ]),
       h('button',{class:'btn btn-accent',onClick:()=>recipeDialog(null)},t('btn_new_recipe'))
     )
   );
@@ -6678,15 +6913,35 @@ async function renderRecipeBookPage(container){
   const cols=h('div',{class:'two-col'});
   const leftCol=h('div',{class:'col-left'});
   const searchInput=h('input',{type:'text',class:'search-input',placeholder:t('ph_search'),style:{width:'100%'}});
-  const recipeCatFilter=h('select',{style:{width:'100%',marginBottom:'8px'}});
-  recipeCatFilter.appendChild(h('option',{value:''},t('filter_all_categories')));
-  recipeCatFilter.appendChild(h('option',{value:'__none__'},t('filter_no_category')));
-  (await getMealTypeCategories()).forEach(c=>recipeCatFilter.appendChild(h('option',{value:String(c.id)},mealTypeCatDisplayName(c))));
-  recipeCatFilter.appendChild(h('option',{value:'__zp__'},t('zp_filter')));
+  searchInput.style.marginBottom='8px';
+  const recipeCatFilter=h('select',{'aria-label':t('rb_lbl_meals')});
+  const recipeCuisineFilter=h('select',{'aria-label':t('rb_lbl_cuisine')});
+  let cuisines=[];
+  // Optionen neu aufbauen (nach Verwalten-Dialogen), Auswahl bleibt erhalten
+  async function refreshFilterOptions(){
+    const cv=recipeCatFilter.value,kv=recipeCuisineFilter.value;
+    recipeCatFilter.innerHTML='';
+    recipeCatFilter.appendChild(h('option',{value:''},t('filter_all_meals')));
+    recipeCatFilter.appendChild(h('option',{value:'__none__'},t('filter_no_meal')));
+    (await getMealTypeCategories()).forEach(c=>recipeCatFilter.appendChild(h('option',{value:String(c.id)},mealTypeCatDisplayName(c))));
+    recipeCatFilter.appendChild(h('option',{value:'__zp__'},t('zp_filter')));
+    cuisines=await getCuisines();
+    recipeCuisineFilter.innerHTML='';
+    recipeCuisineFilter.appendChild(h('option',{value:''},t('filter_all_cuisines')));
+    recipeCuisineFilter.appendChild(h('option',{value:'__none__'},t('filter_no_cuisine')));
+    cuisines.forEach(c=>recipeCuisineFilter.appendChild(h('option',{value:String(c.id)},cuisineLabel(c))));
+    recipeCatFilter.value=[...recipeCatFilter.options].some(o=>o.value===cv)?cv:'';
+    recipeCuisineFilter.value=[...recipeCuisineFilter.options].some(o=>o.value===kv)?kv:'';
+  }
+  await refreshFilterOptions();
   let recipeTagFilterId=null;
-  const recipeTagFilterEl=createTagFilterInput((id)=>{recipeTagFilterId=id;renderList();});
+  const recipeTagFilterEl=createTagFilterInput((id)=>{recipeTagFilterId=id;renderList();},'recipe');
   recipeTagFilterEl.style.marginBottom='8px';
-  leftCol.append(searchInput,recipeCatFilter,recipeTagFilterEl);
+  const GROUP_KEY='kf_recipes_group_cuisine';
+  const groupCb=h('input',{type:'checkbox'});groupCb.checked=_lsGet(GROUP_KEY)==='1';
+  groupCb.addEventListener('change',()=>{_lsSet(GROUP_KEY,groupCb.checked?'1':'0');renderList();});
+  const groupRow=h('label',{class:'checkbox',style:{fontSize:'12px',marginBottom:'8px',display:'flex'}},groupCb,t('rb_group_by_cuisine'));
+  leftCol.append(searchInput,h('div',{class:'rb-filter-row'},recipeCatFilter,recipeCuisineFilter),recipeTagFilterEl,groupRow);
   const listDiv=h('div',{style:{overflowY:'auto',flex:1}});
   leftCol.appendChild(listDiv);
   const detailDiv=h('div',{class:'col-right'});
@@ -6695,15 +6950,20 @@ async function renderRecipeBookPage(container){
 
   searchInput.addEventListener('input',renderList);
   recipeCatFilter.addEventListener('change',renderList);
+  recipeCuisineFilter.addEventListener('change',renderList);
 
   async function renderList(){
     const snap=captureScroll();
     await renderListInner();
     restoreScroll(snap);
   }
+  let listGen=0;
   async function renderListInner(){
-    listDiv.innerHTML='';
+    // getRecipes ist langsam: nur der jüngste Aufruf darf die Liste füllen
+    const gen=++listGen;
     let recipes=await getRecipes();
+    if(gen!==listGen) return;
+    listDiv.innerHTML='';
     const q=searchInput.value.toLowerCase();
     if(q) recipes=recipes.filter(r=>r.name.toLowerCase().includes(q)||(r.name_en||'').toLowerCase().includes(q)||(r.description||'').toLowerCase().includes(q)||(r.description_en||'').toLowerCase().includes(q));
     const cf=recipeCatFilter.value;
@@ -6711,8 +6971,21 @@ async function renderRecipeBookPage(container){
     else if(cf==='__zp__') recipes=recipes.filter(r=>r.is_intermediate);
     else if(cf) recipes=recipes.filter(r=>r.categories.some(c=>c.id===parseInt(cf)));
     if(recipeTagFilterId) recipes=recipes.filter(r=>(r.tags||[]).some(tg=>tg.id===recipeTagFilterId));
+    const cuisineById=new Map(cuisines.map(c=>[c.id,c]));
+    const cuisineOf=r=>cuisineById.get(r.cuisine_id)||null;
+    const kf=recipeCuisineFilter.value;
+    if(kf==='__none__') recipes=recipes.filter(r=>!cuisineOf(r));
+    else if(kf) recipes=recipes.filter(r=>r.cuisine_id===parseInt(kf));
     if(!recipes.length){listDiv.appendChild(h('div',{class:'empty-msg'},t('empty_no_recipes')));return;}
-    recipes.forEach(r=>{
+    const grouped=groupCb.checked;
+    if(!grouped){recipes.forEach(r=>listDiv.appendChild(listItem(r)));return;}
+    // Gruppen in Reihenfolge der Küchen, „Ohne Küche" zuletzt
+    const groups=[...cuisines.map(c=>({c,items:recipes.filter(r=>r.cuisine_id===c.id)})),{c:null,items:recipes.filter(r=>!cuisineOf(r))}].filter(g=>g.items.length);
+    groups.forEach(g=>{
+      listDiv.appendChild(h('div',{class:'rb-group-h'},h('span',{},g.c?cuisineLabel(g.c):t('rb_group_none')),h('span',{class:'rb-group-n'},String(g.items.length))));
+      g.items.forEach(r=>listDiv.appendChild(listItem(r)));
+    });
+    function listItem(r){
       const isSel=r.id===recipeSelectedId;
       const item=h('div',{class:`list-item ${isSel?'active':''}`,onClick:()=>{recipeSelectedId=r.id;renderList();renderDetail().then(()=>{if(window.innerWidth<=768) detailDiv.scrollIntoView({behavior:'smooth',block:'start'});});}});
       const nameRow=h('div',{style:{display:'flex',alignItems:'center',gap:'6px'}});
@@ -6720,11 +6993,16 @@ async function renderRecipeBookPage(container){
       if(r.is_allergy_friendly) nameRow.appendChild(h('span',{style:{fontSize:'11px',padding:'1px 6px',borderRadius:'8px',background:'var(--green)',color:'#fff',fontWeight:'600',whiteSpace:'nowrap'}},t('recipe_allergy_badge')));
       if(r.is_intermediate) nameRow.appendChild(h('span',{class:'zp-badge'},t('zp_badge')));
       item.appendChild(nameRow);
-      if(r.categories.length) item.appendChild(h('div',{class:'item-meta'},r.categories.map(c=>mealTypeCatDisplayName(c)).join(', ')));
+      // Zeile 2: „🍛 Indisch · Mittagessen, Abendessen · 12 Zutaten"
+      const meta=[];
+      const cu=cuisineOf(r);
+      if(cu&&!grouped) meta.push(cuisineLabel(cu));
+      if(r.categories.length) meta.push(r.categories.map(c=>mealTypeCatDisplayName(c)).join(', '));
+      if(r.ingredients.length) meta.push(t(r.ingredients.length===1?'rb_n_ingredients_one':'rb_n_ingredients',r.ingredients.length));
+      if(meta.length) item.appendChild(h('div',{class:'item-meta'},meta.join(' · ')));
       if((r.tags||[]).length){const tagRow=h('div',{style:{display:'flex',flexWrap:'wrap',gap:'2px',marginTop:'2px'}});r.tags.forEach(tg=>tagRow.appendChild(h('span',{class:'tag-chip',style:{border:'none',fontSize:'11px',padding:'1px 6px',margin:0}},(LANG==='en'&&tg.name_en)?tg.name_en:tg.name)));item.appendChild(tagRow);}
-      item.appendChild(h('div',{class:'item-meta'},`${r.ingredients.length} Zutaten`));
-      listDiv.appendChild(item);
-    });
+      return item;
+    }
   }
 
   async function renderDetail(){
@@ -6769,8 +7047,10 @@ async function renderRecipeBookPage(container){
 
     const displayDesc=(LANG==='en'&&recipe.description_en)?recipe.description_en:recipe.description;
     if(displayDesc) card.appendChild(h('div',{style:{fontSize:'12px',color:'var(--text-muted)',marginBottom:'8px'}},displayDesc));
-    if(recipe.categories.length){
+    const recipeCuisine=recipe.cuisine_id?(await getCuisines()).find(c=>c.id===recipe.cuisine_id):null;
+    if(recipeCuisine||recipe.categories.length){
       const chips=h('div',{style:{marginBottom:'8px'}});
+      if(recipeCuisine) chips.appendChild(h('span',{class:'cuisine-chip',title:t('rb_lbl_cuisine')},cuisineLabel(recipeCuisine)));
       recipe.categories.forEach(c=>chips.appendChild(h('span',{class:'chip'},mealTypeCatDisplayName(c))));
       card.appendChild(chips);
     }
@@ -7091,7 +7371,17 @@ async function renderRecipeBookPage(container){
     // Label „Zwischenprodukt" — steht wie eine Kategorie zur Wahl
     const zpLabelCb=h('input',{type:'checkbox'});zpLabelCb.checked=!!recipe?.is_intermediate;
     catFrame.appendChild(h('label',{class:'checkbox',title:t('zp_label_hint')},zpLabelCb,t('zp_label')));
-    content.appendChild(h('div',{class:'form-group'},h('label',{class:'form-label'},t('lbl_categories')),catFrame));
+    content.appendChild(h('div',{class:'form-group'},h('label',{class:'form-label'},t('rb_lbl_meals')),catFrame));
+    // Küche (genau eine oder keine)
+    const cuisineSel=h('select',{style:{width:'100%'}});
+    cuisineSel.appendChild(h('option',{value:''},t('rb_cuisine_none')));
+    (await getCuisines()).forEach(c=>cuisineSel.appendChild(h('option',{value:String(c.id)},cuisineLabel(c))));
+    cuisineSel.value=recipe?.cuisine_id&&[...cuisineSel.options].some(o=>o.value===String(recipe.cuisine_id))?String(recipe.cuisine_id):'';
+    content.appendChild(h('div',{class:'form-group'},h('label',{class:'form-label'},t('rb_lbl_cuisine')),cuisineSel));
+    // Tags direkt bei Mahlzeiten/Küche
+    let selectedRecipeTagIds=recipe?(recipe.tags||[]).map(t=>t.id):[];
+    const recipeTagInput=createTagInput(selectedRecipeTagIds,(ids)=>{selectedRecipeTagIds=ids;},'recipe');
+    content.appendChild(h('div',{class:'form-group'},h('label',{class:'form-label'},t('lbl_tags')),recipeTagInput));
 
     // Allergy friendly checkbox
     const allergyFriendlyCb=h('input',{type:'checkbox'});
@@ -7471,11 +7761,6 @@ async function renderRecipeBookPage(container){
     const allergenHinweisEnInput=h('input',{type:'text',placeholder:t('ph_allergen_hint'),value:recipe?.allergen_hinweis_en||'',style:{width:'100%'}});
     content.appendChild(h('div',{class:'form-group'},h('label',{class:'form-label'},t('lbl_allergen_note_en')),allergenHinweisEnInput));
 
-    // Tags
-    let selectedRecipeTagIds=recipe?(recipe.tags||[]).map(t=>t.id):[];
-    const recipeTagInput=createTagInput(selectedRecipeTagIds,(ids)=>{selectedRecipeTagIds=ids;});
-    content.appendChild(h('div',{class:'form-group',style:{marginTop:'16px'}},h('label',{class:'form-label'},t('lbl_tags')),recipeTagInput));
-
     // Zubereitung (steps)
     const zubereitungArea=h('textarea',{placeholder:t('ph_preparation_steps'),style:{width:'100%',minHeight:'120px',resize:'vertical'}});
     if(recipe?.zubereitung) zubereitungArea.value=recipe.zubereitung;
@@ -7505,7 +7790,7 @@ async function renderRecipeBookPage(container){
         // Volumen nur speichern, wenn beide Angaben vorhanden und > 0
         const volL=parseFloat(volLiterInput.value),volP=parseFloat(volPortInput.value);
         const hasVol=!isNaN(volL)&&volL>0&&!isNaN(volP)&&volP>0;
-        const extra={name_en:nameEnInput.value.trim(),description_en:descEnInput.value.trim(),zubereitung_zeit:zubereitungZeitInput.value.trim(),garzeit:garzeitInput.value.trim(),zubereitung:zubereitungArea.value.trim(),zubereitung_en:zubereitungEnArea.value.trim(),hinweis:hinweisArea.value.trim(),hinweis_en:hinweisEnArea.value.trim(),allergen_hinweis:allergenHinweisInput.value.trim(),allergen_hinweis_en:allergenHinweisEnInput.value.trim(),is_allergy_friendly:allergyFriendlyCb.checked,volumen_liter:hasVol?volL:null,volumen_portionen:hasVol?volP:null,allergenIds:selAllergenIds,tagIds:selectedRecipeTagIds,is_intermediate:zpLabelCb.checked,intermediates:zpSlotsArr,yield_mode:isAmountRecipe?'amount':'portion',yield_qty:isAmountRecipe?parseFloat(yieldQtyInput.value):null,yield_unit:isAmountRecipe?yieldUnitSel.value:''};
+        const extra={name_en:nameEnInput.value.trim(),description_en:descEnInput.value.trim(),zubereitung_zeit:zubereitungZeitInput.value.trim(),garzeit:garzeitInput.value.trim(),zubereitung:zubereitungArea.value.trim(),zubereitung_en:zubereitungEnArea.value.trim(),hinweis:hinweisArea.value.trim(),hinweis_en:hinweisEnArea.value.trim(),allergen_hinweis:allergenHinweisInput.value.trim(),allergen_hinweis_en:allergenHinweisEnInput.value.trim(),is_allergy_friendly:allergyFriendlyCb.checked,volumen_liter:hasVol?volL:null,volumen_portionen:hasVol?volP:null,allergenIds:selAllergenIds,tagIds:selectedRecipeTagIds,cuisine_id:cuisineSel.value?parseInt(cuisineSel.value):null,is_intermediate:zpLabelCb.checked,intermediates:zpSlotsArr,yield_mode:isAmountRecipe?'amount':'portion',yield_qty:isAmountRecipe?parseFloat(yieldQtyInput.value):null,yield_unit:isAmountRecipe?yieldUnitSel.value:''};
         if(recipe){await updateRecipe(recipe.id,n,descInput.value.trim(),catIds,ingsData,extra);recipeSelectedId=recipe.id;}
         else{const id=await createRecipe(n,descInput.value.trim(),catIds,ingsData,extra);recipeSelectedId=id;}
         // Material-Zeilen ersetzen
@@ -7613,7 +7898,7 @@ async function renderRecipeBookPage(container){
   }
 
   async function exportRecipe(recipe){
-    const text=exportRecipeToText(recipe,new Map((await dbGetAll('recipes')).map(r=>[r.id,r.name])));
+    const text=exportRecipeToText(recipe,new Map((await dbGetAll('recipes')).map(r=>[r.id,r.name])),new Map((await getCuisines()).map(c=>[c.id,c.name])));
     const blob=new Blob([text],{type:'text/plain'});
     const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=`${recipe.name}.txt`;a.click();
   }
@@ -7621,7 +7906,7 @@ async function renderRecipeBookPage(container){
   async function duplicateRecipe(recipe){
     const catIds=recipe.categories.map(c=>c.id);
     const ingsData=recipe.ingredients.map(i=>({ingredient_id:i.ingredient_id,quantity_per_person:i.quantity_per_person,unit:i.unit,preparation:i.preparation||'',optional:i.optional||false,substitutes:(i.substitutes||[]).map(s=>({ingredient_id:s.ingredient_id,quantity_per_person:s.quantity_per_person,unit:s.unit,preparation:s.preparation||''}))}));
-    const extra={name_en:recipe.name_en||'',description_en:recipe.description_en||'',zubereitung_zeit:recipe.zubereitung_zeit||'',garzeit:recipe.garzeit||'',zubereitung:recipe.zubereitung||'',zubereitung_en:recipe.zubereitung_en||'',hinweis:recipe.hinweis||'',hinweis_en:recipe.hinweis_en||'',allergen_hinweis:recipe.allergen_hinweis||'',allergen_hinweis_en:recipe.allergen_hinweis_en||'',is_allergy_friendly:recipe.is_allergy_friendly||false,volumen_liter:recipe.volumen_liter??null,volumen_portionen:recipe.volumen_portionen??null,allergenIds:recipe.manualAllergenIds||[],tagIds:(recipe.tags||[]).map(t=>t.id),is_intermediate:!!recipe.is_intermediate,intermediates:zpSlots(recipe).map(x=>({...x,options:[...x.options]})),yield_mode:recipe.yield_mode||'portion',yield_qty:recipe.yield_qty??null,yield_unit:recipe.yield_unit||''};
+    const extra={name_en:recipe.name_en||'',description_en:recipe.description_en||'',zubereitung_zeit:recipe.zubereitung_zeit||'',garzeit:recipe.garzeit||'',zubereitung:recipe.zubereitung||'',zubereitung_en:recipe.zubereitung_en||'',hinweis:recipe.hinweis||'',hinweis_en:recipe.hinweis_en||'',allergen_hinweis:recipe.allergen_hinweis||'',allergen_hinweis_en:recipe.allergen_hinweis_en||'',is_allergy_friendly:recipe.is_allergy_friendly||false,volumen_liter:recipe.volumen_liter??null,volumen_portionen:recipe.volumen_portionen??null,allergenIds:recipe.manualAllergenIds||[],tagIds:(recipe.tags||[]).map(t=>t.id),cuisine_id:recipe.cuisine_id??null,is_intermediate:!!recipe.is_intermediate,intermediates:zpSlots(recipe).map(x=>({...x,options:[...x.options]})),yield_mode:recipe.yield_mode||'portion',yield_qty:recipe.yield_qty??null,yield_unit:recipe.yield_unit||''};
     const newId=await createRecipe(recipe.name+t('recipe_copy_suffix'),recipe.description||'',catIds,ingsData,extra);
     // Material-Zeilen mitkopieren
     const srcMats=await dbGetByIndex('recipe_materials','recipe_id',recipe.id);
@@ -9739,7 +10024,7 @@ async function renderStockPage(container){
 // ══════════════════════════════════════════════════════════════
 //  DATABASE PAGE
 // ══════════════════════════════════════════════════════════════
-const ALL_STORES=['actions','cooking_days','meal_slots','ingredients','subcategories','standard_meals','meal_components','categories','recipes','recipe_categories','recipe_ingredients','assignments','preparation_methods','meal_type_categories','allergens','ingredient_allergens','recipe_allergens','tags','recipe_tags','ingredient_tags','recipe_ingredient_substitutes','general_order_edits','food_stock','material_stock','materials','material_categories','recipe_materials','loan_lists'];
+const ALL_STORES=['actions','cooking_days','meal_slots','ingredients','subcategories','standard_meals','meal_components','categories','recipes','recipe_categories','recipe_ingredients','assignments','preparation_methods','meal_type_categories','allergens','ingredient_allergens','recipe_allergens','tags','recipe_tags','ingredient_tags','recipe_ingredient_substitutes','general_order_edits','food_stock','material_stock','materials','material_categories','recipe_materials','loan_lists','cuisines'];
 // Stores, die zu konkreten Kochaktionen / Planungen / lokalen Beständen gehören und beim Laden des Standard-Datenbestands bewahrt werden sollen
 const ACTION_STORES=['actions','cooking_days','meal_slots','assignments','general_order_edits','food_stock','material_stock','materials','material_categories','recipe_materials','loan_lists'];
 
@@ -10089,7 +10374,7 @@ async function renderDatabasePage(container){
   const infoCard=h('div',{class:'card',style:{marginBottom:'16px'}});
   infoCard.appendChild(h('div',{style:{fontWeight:'700',fontSize:'14px',marginBottom:'12px'}},t('db_overview_title')));
   const infoTable=h('div',{});
-  const storeLabels={actions:t('store_actions'),cooking_days:t('store_cooking_days'),meal_slots:t('store_meal_slots'),ingredients:t('store_ingredients'),subcategories:t('store_subcategories'),standard_meals:t('store_standard_meals'),meal_components:t('store_meal_components'),categories:t('store_categories'),recipes:t('store_recipes'),recipe_categories:t('store_recipe_categories'),recipe_ingredients:t('store_recipe_ingredients'),assignments:t('store_assignments'),preparation_methods:t('store_preparation_methods'),meal_type_categories:t('store_meal_type_categories'),allergens:t('store_allergens'),ingredient_allergens:t('store_ingredient_allergens'),recipe_allergens:t('store_recipe_allergens'),tags:t('store_tags'),recipe_tags:t('store_recipe_tags'),ingredient_tags:t('store_ingredient_tags'),recipe_ingredient_substitutes:t('store_recipe_ingredient_substitutes')};
+  const storeLabels={actions:t('store_actions'),cooking_days:t('store_cooking_days'),meal_slots:t('store_meal_slots'),ingredients:t('store_ingredients'),subcategories:t('store_subcategories'),standard_meals:t('store_standard_meals'),meal_components:t('store_meal_components'),categories:t('store_categories'),recipes:t('store_recipes'),recipe_categories:t('store_recipe_categories'),recipe_ingredients:t('store_recipe_ingredients'),assignments:t('store_assignments'),preparation_methods:t('store_preparation_methods'),meal_type_categories:t('store_meal_type_categories'),allergens:t('store_allergens'),ingredient_allergens:t('store_ingredient_allergens'),recipe_allergens:t('store_recipe_allergens'),tags:t('store_tags'),recipe_tags:t('store_recipe_tags'),ingredient_tags:t('store_ingredient_tags'),recipe_ingredient_substitutes:t('store_recipe_ingredient_substitutes'),cuisines:t('store_cuisines')};
   async function refreshInfoTable(){
     infoTable.innerHTML='';
     for(const store of ALL_STORES){
@@ -10459,6 +10744,8 @@ if('serviceWorker' in navigator){
 async function init(){
   await openDB();
   await seedSubcategories();
+  await seedCuisines();
+  await migrateTagScopes();
   const actions=await getActions();
   if(actions.length) selectedActionId=actions[0].id;
   buildNav();
