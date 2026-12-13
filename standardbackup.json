@@ -1,7 +1,7 @@
 {
   "_meta": {
     "version": 10,
-    "exported_at": "2026-08-19T16:40:53.619Z",
+    "exported_at": "2026-12-12T20:09:35.550Z",
     "app": "KüFa Organizer"
   },
   "ingredients": [
@@ -107,32 +107,15 @@
     {
       "id": 505,
       "name": "Aprikosen getrocknet",
-      "name_en": "Dried Apricots",
       "unit": "kg",
-      "price": 10,
-      "subcategory": "Nüsse, Samen und Trockenfrüchte",
+      "price": 8,
+      "subcategory": "Obst",
       "verarbeitungshinweis": "einweichen macht sie weicher (30 min)",
       "lagerhinweis": "Kühl/trocken/luftdicht 6-12 Monate",
-      "verarbeitungshinweis_en": "soaking softens them (30 min)",
-      "lagerhinweis_en": "cool/dry/airtight 6–12 months",
       "abschnitt": 0,
-      "kochfaktor": 1,
-      "quellfaktor": 1,
-      "months": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "season_category": ""
+      "name_en": "Dried Apricots",
+      "verarbeitungshinweis_en": "soaking softens them (30 min)",
+      "lagerhinweis_en": "cool/dry/airtight 6–12 months"
     },
     {
       "id": 506,
@@ -503,37 +486,13 @@
       "name": "Cashews",
       "unit": "kg",
       "price": 12,
-      "subcategory": "Nüsse, Samen und Trockenfrüchte",
+      "subcategory": "Nüsse und Samen",
       "verarbeitungshinweis": "eingeweicht für Saucen/Cremes 2-4 Std.",
       "lagerhinweis": "Kühl/dunkel/luftdicht 3-6 Monate",
       "abschnitt": 0,
       "name_en": "Cashews",
       "verarbeitungshinweis_en": "soak 2–4 hrs for sauces/creams",
-      "lagerhinweis_en": "cool/dark/airtight 3–6 months",
-      "allergens": [
-        {
-          "name": "Schalenfrüchte (Nüsse)",
-          "id": 8,
-          "name_en": "Tree nuts (nuts)"
-        }
-      ],
-      "tags": [],
-      "kochfaktor": 1,
-      "months": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "season_category": ""
+      "lagerhinweis_en": "cool/dark/airtight 3–6 months"
     },
     {
       "id": 526,
@@ -602,31 +561,13 @@
       "name": "Chiasamen",
       "unit": "kg",
       "price": 7,
-      "subcategory": "Nüsse, Samen und Trockenfrüchte",
+      "subcategory": "Nüsse und Samen",
       "verarbeitungshinweis": "10-15 min in Flüssigkeit quellen lassen (bilden Gel)",
       "lagerhinweis": "Kühl/dunkel/luftdicht 1-2 Jahre",
       "abschnitt": 0,
       "name_en": "Chia Seeds",
       "verarbeitungshinweis_en": "soak in liquid for 10–15 min (forms a gel)",
-      "lagerhinweis_en": "cool/dark/airtight 1–2 years",
-      "allergens": [],
-      "tags": [],
-      "kochfaktor": 1,
-      "months": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "season_category": ""
+      "lagerhinweis_en": "cool/dark/airtight 1–2 years"
     },
     {
       "id": 530,
@@ -898,42 +839,13 @@
       "name": "Erdnüsse",
       "unit": "kg",
       "price": 5,
-      "subcategory": "Nüsse, Samen und Trockenfrüchte",
+      "subcategory": "Nüsse und Samen",
       "verarbeitungshinweis": "rösten intensiviert Aroma",
       "lagerhinweis": "Kühl/dunkel/luftdicht 3-6 Monate, mag keine Feuchtigkeit",
       "abschnitt": 0,
       "name_en": "Peanuts",
       "verarbeitungshinweis_en": "toasting intensifies aroma",
-      "lagerhinweis_en": "cool/dark/airtight 3–6 months, dislikes moisture",
-      "allergens": [
-        {
-          "name": "Erdnüsse",
-          "id": 5,
-          "name_en": "Peanuts"
-        },
-        {
-          "name": "Histermin",
-          "id": 16,
-          "name_en": "Histamine"
-        }
-      ],
-      "tags": [],
-      "kochfaktor": 1,
-      "months": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "season_category": ""
+      "lagerhinweis_en": "cool/dark/airtight 3–6 months, dislikes moisture"
     },
     {
       "id": 546,
@@ -1026,31 +938,13 @@
       "name": "Flohsamenschalen",
       "unit": "kg",
       "price": 20,
-      "subcategory": "Nüsse, Samen und Trockenfrüchte",
+      "subcategory": "Nüsse und Samen",
       "verarbeitungshinweis": "Mit viel Wasser verwenden (1 TL auf 200ml),  als Bindemittel",
       "lagerhinweis": "Kühl/trocken/luftdicht 2 Jahre",
       "abschnitt": 0,
       "name_en": "Psyllium Husks",
       "verarbeitungshinweis_en": "use with plenty of water (1 tsp per 200 ml), as a thickener",
-      "lagerhinweis_en": "cool/dry/airtight 2 years",
-      "allergens": [],
-      "tags": [],
-      "kochfaktor": 1,
-      "months": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "season_category": ""
+      "lagerhinweis_en": "cool/dry/airtight 2 years"
     },
     {
       "id": 551,
@@ -1327,37 +1221,13 @@
       "name": "Haselnüsse",
       "unit": "kg",
       "price": 12,
-      "subcategory": "Nüsse, Samen und Trockenfrüchte",
+      "subcategory": "Nüsse und Samen",
       "verarbeitungshinweis": "rösten verbessert das Aroma",
       "lagerhinweis": "Kühl/dunkel/luftdicht 3-6 Monate",
       "abschnitt": 0,
       "name_en": "Hazelnuts",
       "verarbeitungshinweis_en": "toasting improves the aroma",
-      "lagerhinweis_en": "cool/dark/airtight 3–6 months",
-      "allergens": [
-        {
-          "name": "Schalenfrüchte (Nüsse)",
-          "id": 8,
-          "name_en": "Tree nuts (nuts)"
-        }
-      ],
-      "tags": [],
-      "kochfaktor": 1,
-      "months": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "season_category": ""
+      "lagerhinweis_en": "cool/dark/airtight 3–6 months"
     },
     {
       "id": 566,
@@ -1770,31 +1640,13 @@
       "name": "Kokosraspeln",
       "unit": "kg",
       "price": 6,
-      "subcategory": "Nüsse, Samen und Trockenfrüchte",
+      "subcategory": "Nüsse und Samen",
       "verarbeitungshinweis": "trocken rösten für mehr Aroma",
       "lagerhinweis": "Kühl/trocken/luftdicht 6 Monate",
       "abschnitt": 0,
       "name_en": "Desiccated Coconut",
       "verarbeitungshinweis_en": "dry toast for more aroma",
-      "lagerhinweis_en": "cool/dry/airtight 6 months",
-      "allergens": [],
-      "tags": [],
-      "kochfaktor": 1,
-      "months": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "season_category": ""
+      "lagerhinweis_en": "cool/dry/airtight 6 months"
     },
     {
       "id": 589,
@@ -1962,31 +1814,13 @@
       "name": "Leinsamen",
       "unit": "kg",
       "price": 3,
-      "subcategory": "Nüsse, Samen und Trockenfrüchte",
+      "subcategory": "Nüsse und Samen",
       "verarbeitungshinweis": "eingeweicht als Ei-Ersatz (1 EL + 3 EL Wasser)",
       "lagerhinweis": "Ganz: kühl/dunkel 1 Jahr",
       "abschnitt": 0,
       "name_en": "Linseeds",
       "verarbeitungshinweis_en": "soaked as egg substitute (1 tbsp + 3 tbsp water)",
-      "lagerhinweis_en": "whole: cool/dark 1 year",
-      "allergens": [],
-      "tags": [],
-      "kochfaktor": 1,
-      "months": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "season_category": ""
+      "lagerhinweis_en": "whole: cool/dark 1 year"
     },
     {
       "id": 598,
@@ -2174,74 +2008,26 @@
       "name": "Mandeln",
       "unit": "kg",
       "price": 12,
-      "subcategory": "Nüsse, Samen und Trockenfrüchte",
+      "subcategory": "Nüsse und Samen",
       "verarbeitungshinweis": "blanchieren: kurz in kochendes Wasser, Haut abziehen",
       "lagerhinweis": "Kühl/dunkel/luftdicht 6-12 Monate",
       "abschnitt": 0,
       "name_en": "Almonds",
       "verarbeitungshinweis_en": "blanch: briefly in boiling water, remove skin",
-      "lagerhinweis_en": "cool/dark/airtight 6–12 months",
-      "allergens": [
-        {
-          "name": "Schalenfrüchte (Nüsse)",
-          "id": 8,
-          "name_en": "Tree nuts (nuts)"
-        }
-      ],
-      "tags": [],
-      "kochfaktor": 1,
-      "months": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "season_category": ""
+      "lagerhinweis_en": "cool/dark/airtight 6–12 months"
     },
     {
       "id": 609,
       "name": "Mandelsplitter",
       "unit": "kg",
       "price": 18,
-      "subcategory": "Nüsse, Samen und Trockenfrüchte",
+      "subcategory": "Nüsse und Samen",
       "verarbeitungshinweis": "Trocken rösten für mehr Aroma",
       "lagerhinweis": "Kühl/dunkel/luftdicht 3-6 Monate",
       "abschnitt": 0,
       "name_en": "Flaked Almonds",
       "verarbeitungshinweis_en": "dry toast for more aroma",
-      "lagerhinweis_en": "cool/dark/airtight 3–6 months",
-      "allergens": [
-        {
-          "name": "Schalenfrüchte (Nüsse)",
-          "id": 8,
-          "name_en": "Tree nuts (nuts)"
-        }
-      ],
-      "tags": [],
-      "kochfaktor": 1,
-      "months": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "season_category": ""
+      "lagerhinweis_en": "cool/dark/airtight 3–6 months"
     },
     {
       "id": 610,
@@ -2342,31 +2128,15 @@
     {
       "id": 615,
       "name": "Milchreis",
-      "name_en": "Pudding Rice",
       "unit": "kg",
       "price": 5,
-      "subcategory": "Reis",
+      "subcategory": "Milchreis",
       "verarbeitungshinweis": "5-fache Flüssigkeitsmenge,  25-30 min bei niedriger Hitze unter Rühren köcheln",
       "lagerhinweis": "gekocht: Kühlschrank 2-3 Tage",
-      "verarbeitungshinweis_en": "5x liquid, simmer 25–30 min over low heat, stirring",
-      "lagerhinweis_en": "cooked: fridge 2–3 days",
       "abschnitt": 0,
-      "kochfaktor": 1,
-      "months": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "season_category": ""
+      "name_en": "Pudding Rice",
+      "verarbeitungshinweis_en": "5x liquid, simmer 25–30 min over low heat, stirring",
+      "lagerhinweis_en": "cooked: fridge 2–3 days"
     },
     {
       "id": 616,
@@ -2955,37 +2725,13 @@
       "name": "Pinienkerne",
       "unit": "kg",
       "price": 25,
-      "subcategory": "Nüsse, Samen und Trockenfrüchte",
+      "subcategory": "Nüsse und Samen",
       "verarbeitungshinweis": "Trocken rösten für mehr Aroma - verbrennt aber schnell",
       "lagerhinweis": "Kühl/dunkel/luftdicht 1-3 Monate",
       "abschnitt": 0,
       "name_en": "Pine Nuts",
       "verarbeitungshinweis_en": "dry toast for more aroma – burns quickly",
-      "lagerhinweis_en": "cool/dark/airtight 1–3 months",
-      "allergens": [
-        {
-          "name": "Schalenfrüchte (Nüsse)",
-          "id": 8,
-          "name_en": "Tree nuts (nuts)"
-        }
-      ],
-      "tags": [],
-      "kochfaktor": 1,
-      "months": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "season_category": ""
+      "lagerhinweis_en": "cool/dark/airtight 1–3 months"
     },
     {
       "id": 645,
@@ -3006,42 +2752,13 @@
       "name": "Pistazien",
       "unit": "kg",
       "price": 20,
-      "subcategory": "Nüsse, Samen und Trockenfrüchte",
+      "subcategory": "Nüsse und Samen",
       "verarbeitungshinweis": "",
       "lagerhinweis": "Kühl/dunkel/luftdicht 3-6 Monate",
       "abschnitt": 0,
       "name_en": "Pistachios",
       "verarbeitungshinweis_en": "",
-      "lagerhinweis_en": "cool/dark/airtight 3–6 months",
-      "allergens": [
-        {
-          "name": "Schalenfrüchte (Nüsse)",
-          "id": 8,
-          "name_en": "Tree nuts (nuts)"
-        },
-        {
-          "name": "FODMAPs",
-          "id": 23,
-          "name_en": "FODMAPs"
-        }
-      ],
-      "tags": [],
-      "kochfaktor": 1,
-      "months": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "season_category": ""
+      "lagerhinweis_en": "cool/dark/airtight 3–6 months"
     },
     {
       "id": 647,
@@ -3155,49 +2872,15 @@
     {
       "id": 655,
       "name": "Rosinen",
-      "name_en": "Raisins",
       "unit": "kg",
       "price": 5,
-      "subcategory": "Nüsse, Samen und Trockenfrüchte",
+      "subcategory": "Obst",
       "verarbeitungshinweis": "einweichen macht sie weicher (30 min)",
       "lagerhinweis": "Kühl/trocken/luftdicht 6-12 Monate",
-      "verarbeitungshinweis_en": "soaking softens them (30 min)",
-      "lagerhinweis_en": "cool/dry/airtight 6–12 months",
       "abschnitt": 0,
-      "kochfaktor": 1,
-      "months": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "season_category": "",
-      "allergens": [
-        {
-          "name": "Schwefeldioxid & Sulfite",
-          "id": 13,
-          "name_en": "Sulfur dioxide & sulfites"
-        },
-        {
-          "name": "Histermin",
-          "id": 16,
-          "name_en": "Histamine"
-        },
-        {
-          "name": "Fruktose",
-          "id": 18,
-          "name_en": "Fructose"
-        }
-      ],
-      "tags": []
+      "name_en": "Raisins",
+      "verarbeitungshinweis_en": "soaking softens them (30 min)",
+      "lagerhinweis_en": "cool/dry/airtight 6–12 months"
     },
     {
       "id": 656,
@@ -4008,16 +3691,16 @@
     {
       "id": 702,
       "name": "Tomaten",
-      "name_en": "Tomatoes",
       "unit": "kg",
       "price": 3,
       "subcategory": "Gemüse",
       "verarbeitungshinweis": "",
       "lagerhinweis": "Raumtemperatur (nie kühlen - verlieren Aroma), reif 3-5 Tage",
-      "verarbeitungshinweis_en": "",
-      "lagerhinweis_en": "room temperature (never refrigerate – loses aroma), ripe: 3–5 days",
       "abschnitt": 5,
       "kochfaktor": 0.7,
+      "name_en": "Tomatoes",
+      "verarbeitungshinweis_en": "",
+      "lagerhinweis_en": "room temperature (never refrigerate – loses aroma), ripe: 3–5 days",
       "months": [
         0,
         0,
@@ -4171,42 +3854,13 @@
       "name": "Walnüsse",
       "unit": "kg",
       "price": 18,
-      "subcategory": "Nüsse, Samen und Trockenfrüchte",
+      "subcategory": "Nüsse und Samen",
       "verarbeitungshinweis": "",
       "lagerhinweis": "Kühl/dunkel/luftdicht 3-6 Monate",
       "abschnitt": 0,
       "name_en": "Walnuts",
       "verarbeitungshinweis_en": "",
-      "lagerhinweis_en": "cool/dark/airtight 3–6 months",
-      "allergens": [
-        {
-          "name": "Schalenfrüchte (Nüsse)",
-          "id": 8,
-          "name_en": "Tree nuts (nuts)"
-        },
-        {
-          "name": "Histermin",
-          "id": 16,
-          "name_en": "Histamine"
-        }
-      ],
-      "tags": [],
-      "kochfaktor": 1,
-      "months": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "season_category": ""
+      "lagerhinweis_en": "cool/dark/airtight 3–6 months"
     },
     {
       "id": 712,
@@ -5582,7 +5236,7 @@
       "name_en": "Sunflower seeds",
       "unit": "kg",
       "price": 5,
-      "subcategory": "Nüsse, Samen und Trockenfrüchte",
+      "subcategory": "Nüsse und Samen",
       "verarbeitungshinweis": "Kurz anrösten intensiviert den Geschmack. Auch als Basis für veganen Parmesan.",
       "lagerhinweis": "Trocken/dunkel; nach Öffnen in Dose ca. 6 Monate",
       "abschnitt": 0,
@@ -5603,9 +5257,7 @@
         0,
         0
       ],
-      "season_category": "",
-      "allergens": [],
-      "tags": []
+      "season_category": ""
     },
     {
       "id": 788,
@@ -5613,7 +5265,7 @@
       "name_en": "Pumpkin seeds",
       "unit": "kg",
       "price": 20,
-      "subcategory": "Nüsse, Samen und Trockenfrüchte",
+      "subcategory": "Nüsse und Samen",
       "verarbeitungshinweis": "Als Topping oder in Pesto. Rösten bringt Nussaroma hervor.",
       "lagerhinweis": "Kühl/trocken; nach Öffnen ca. 6 Monate",
       "abschnitt": 0,
@@ -5634,9 +5286,7 @@
         0,
         0
       ],
-      "season_category": "",
-      "allergens": [],
-      "tags": []
+      "season_category": ""
     },
     {
       "id": 789,
@@ -5644,7 +5294,7 @@
       "name_en": "Hemp seeds",
       "unit": "kg",
       "price": 15,
-      "subcategory": "Nüsse, Samen und Trockenfrüchte",
+      "subcategory": "Nüsse und Samen",
       "verarbeitungshinweis": "Mild-nussig. Unerhitzt über Salat oder Bowls; hitzeempfindlich.",
       "lagerhinweis": "Kühlschrank oder kühl/dunkel",
       "abschnitt": 0,
@@ -5665,9 +5315,7 @@
         0,
         0
       ],
-      "season_category": "",
-      "allergens": [],
-      "tags": []
+      "season_category": ""
     },
     {
       "id": 790,
@@ -6308,46 +5956,18 @@
       "season_category": ""
     },
     {
-      "name": "Grüne Schälerbsen",
-      "name_en": "Green Shell Peas",
+      "name": "Dunkler Gemüsefond",
+      "name_en": "",
       "unit": "kg",
-      "price": 4,
-      "subcategory": "Hülsenfrüchte und Trockenwaren",
-      "verarbeitungshinweis": "3 Teile Wasser auf ein Teil Schälerbsen",
-      "lagerhinweis": "",
-      "verarbeitungshinweis_en": "3 parts water to 1 part split peas",
-      "lagerhinweis_en": "",
-      "abschnitt": 0,
-      "kochfaktor": 1,
-      "months": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "season_category": "",
-      "id": 815
-    },
-    {
-      "name": "Gerstengraupen",
-      "name_en": "Barley groats",
-      "unit": "kg",
-      "price": 4,
-      "subcategory": "Hülsenfrüchte und Trockenwaren",
+      "price": 0,
+      "subcategory": "",
       "verarbeitungshinweis": "",
       "lagerhinweis": "",
       "verarbeitungshinweis_en": "",
       "lagerhinweis_en": "",
       "abschnitt": 0,
       "kochfaktor": 1,
+      "quellfaktor": 1,
       "months": [
         0,
         0,
@@ -6363,596 +5983,7 @@
         0
       ],
       "season_category": "",
-      "id": 816
-    },
-    {
-      "name": "Reismehl",
-      "name_en": "Rice flour",
-      "unit": "kg",
-      "price": 3,
-      "subcategory": "Mehl",
-      "verarbeitungshinweis": "",
-      "lagerhinweis": "",
-      "verarbeitungshinweis_en": "",
-      "lagerhinweis_en": "",
-      "abschnitt": 0,
-      "kochfaktor": 1,
-      "months": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "season_category": "",
-      "id": 817
-    },
-    {
-      "id": 818,
-      "name": "Gemüsebrühpulver (allergiefreundlich)",
-      "name_en": "Vegetable bouillon powder (hypoallergenic)",
-      "unit": "kg",
-      "price": 10,
-      "subcategory": "Gewürze und Kräuter",
-      "verarbeitungshinweis": "",
-      "lagerhinweis": "",
-      "verarbeitungshinweis_en": "",
-      "lagerhinweis_en": "",
-      "abschnitt": 0,
-      "kochfaktor": 1,
-      "months": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "season_category": ""
-    },
-    {
-      "name": "Dinkelflakes",
-      "name_en": "Spelt flakes",
-      "unit": "kg",
-      "price": 4,
-      "subcategory": "Haferflocken und Cerealien",
-      "verarbeitungshinweis": "",
-      "lagerhinweis": "",
-      "verarbeitungshinweis_en": "",
-      "lagerhinweis_en": "",
-      "abschnitt": 0,
-      "kochfaktor": 1,
-      "months": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "season_category": "",
-      "id": 819
-    },
-    {
-      "name": "Nudeln (glutenfrei)",
-      "name_en": "Pasta (gluten free)",
-      "unit": "kg",
-      "price": 6,
-      "subcategory": "Pasta und Nudeln",
-      "verarbeitungshinweis": "",
-      "lagerhinweis": "",
-      "verarbeitungshinweis_en": "",
-      "lagerhinweis_en": "",
-      "abschnitt": 0,
-      "kochfaktor": 1,
-      "months": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "season_category": "",
-      "id": 820
-    },
-    {
-      "id": 821,
-      "name": "Karotte (violett)",
-      "name_en": "Carrot (purple)",
-      "unit": "kg",
-      "price": 3.5,
-      "subcategory": "Gemüse",
-      "verarbeitungshinweis": "",
-      "lagerhinweis": "möglichst kühl und feucht, ideal etwa 0–5 °C",
-      "verarbeitungshinweis_en": "",
-      "lagerhinweis_en": "as cool and humid as possible, ideally around 0–5°C",
-      "abschnitt": 10,
-      "kochfaktor": 0.9,
-      "months": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        2,
-        2,
-        2,
-        1,
-        1
-      ],
-      "season_category": "Gemüse"
-    },
-    {
-      "name": "Wirsingkohl",
-      "name_en": "Savoy cabbage",
-      "unit": "kg",
-      "price": 3,
-      "subcategory": "Gemüse",
-      "verarbeitungshinweis": "äußere beschädigte/welke Blätter entfernen; vierteln; kräftigen Strunk herausschneiden; Blätter/Streifen gründlich waschen. Die weicheren Teile des Strunks können bei Eintöpfen fein geschnitten mitverwendet werden.",
-      "lagerhinweis": "möglichst kalt und feucht, ideal etwa 0–1 °C; im normalen Kühlschrank ungefähr bis 5 Tage.",
-      "verarbeitungshinweis_en": "Remove outer damaged or wilted leaves; cut into quarters; cut out the tough core; wash the leaves or strips thoroughly. The softer parts of the core can be finely chopped and used in stews.",
-      "lagerhinweis_en": "As cold and humid as possible, ideally around 0–1°C; in a standard refrigerator, for up to about 5 days.",
-      "abschnitt": 20,
-      "kochfaktor": 0.8,
-      "months": [
-        1,
-        1,
-        1,
-        0,
-        0,
-        2,
-        2,
-        2,
-        2,
-        2,
-        2,
-        1
-      ],
-      "season_category": "Gemüse",
-      "id": 822
-    },
-    {
-      "name": "Staudensellerie",
-      "name_en": "Celery stalks",
-      "unit": "kg",
-      "price": 3,
-      "subcategory": "Gemüse",
-      "verarbeitungshinweis": "Wurzelansatz abschneiden, einzelne Stangen lösen und gründlich waschen; welke oder beschädigte Stellen entfernen. Blätter unbedingt mitverwenden – sehr aromatisch.",
-      "lagerhinweis": "etwa 2–7 °C, möglichst vor Austrocknung geschützt; im Kühlschrank bis ungefähr 2 Wochen.",
-      "verarbeitungshinweis_en": "Trim off the root ends, separate the stalks, and wash thoroughly; remove any wilted or damaged parts. Be sure to use the leaves as well—they are very aromatic.",
-      "lagerhinweis_en": "approx. 2–7°C, ideally protected from drying out; in the refrigerator for up to approximately 2 weeks.",
-      "abschnitt": 10,
-      "kochfaktor": 0.85,
-      "months": [
-        0,
-        0,
-        0,
-        0,
-        2,
-        2,
-        2,
-        2,
-        2,
-        1,
-        1,
-        0
-      ],
-      "season_category": "Gemüse",
-      "id": 823
-    },
-    {
-      "name": "Pflaume",
-      "name_en": "Plum",
-      "unit": "kg",
-      "price": 3,
-      "subcategory": "Obst",
-      "verarbeitungshinweis": "",
-      "lagerhinweis": "",
-      "verarbeitungshinweis_en": "",
-      "lagerhinweis_en": "",
-      "abschnitt": 10,
-      "kochfaktor": 0.85,
-      "months": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        2,
-        2,
-        1,
-        0,
-        0
-      ],
-      "season_category": "Obst",
-      "id": 824
-    },
-    {
-      "name": "Zwetschge",
-      "name_en": "Damson plum",
-      "unit": "kg",
-      "price": 3,
-      "subcategory": "Obst",
-      "verarbeitungshinweis": "",
-      "lagerhinweis": "",
-      "verarbeitungshinweis_en": "",
-      "lagerhinweis_en": "",
-      "abschnitt": 8,
-      "kochfaktor": 0.85,
-      "months": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        2,
-        2,
-        1,
-        0,
-        0
-      ],
-      "season_category": "",
-      "id": 825
-    },
-    {
-      "name": "Rettich (weiß)",
-      "name_en": "White radish",
-      "unit": "kg",
-      "price": 3,
-      "subcategory": "Gemüse",
-      "verarbeitungshinweis": "Einsalzen zieht Wasser und mildert die Schärfe.",
-      "lagerhinweis": "0–5 °C, Grün vorher entfernen; gegen Austrocknung schützen",
-      "verarbeitungshinweis_en": "Salting draws out moisture and mellows the pungency.",
-      "lagerhinweis_en": "0–5 °C; remove greens beforehand; protect against drying out.",
-      "abschnitt": 15,
-      "kochfaktor": 0.9,
-      "months": [
-        0,
-        0,
-        0,
-        0,
-        2,
-        2,
-        2,
-        2,
-        2,
-        1,
-        0,
-        0
-      ],
-      "season_category": "Gemüse",
-      "id": 826
-    },
-    {
-      "name": "Steckrübe",
-      "name_en": "Rutabaga",
-      "unit": "kg",
-      "price": 2,
-      "subcategory": "Gemüse",
-      "verarbeitungshinweis": "",
-      "lagerhinweis": "kühl, dunkel und möglichst ganz lagern",
-      "verarbeitungshinweis_en": "",
-      "lagerhinweis_en": "Store in a cool, dark place and keep whole if possible.",
-      "abschnitt": 25,
-      "kochfaktor": 0.9,
-      "months": [
-        1,
-        1,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        2,
-        1
-      ],
-      "season_category": "Gemüse",
-      "id": 827
-    },
-    {
-      "id": 828,
-      "name": "Datteltomate",
-      "name_en": "Date tomato",
-      "unit": "kg",
-      "price": 4,
-      "subcategory": "Gemüse",
-      "verarbeitungshinweis": "",
-      "lagerhinweis": "",
-      "verarbeitungshinweis_en": "",
-      "lagerhinweis_en": "",
-      "abschnitt": 5,
-      "kochfaktor": 0.85,
-      "months": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        2,
-        2,
-        2,
-        2,
-        1,
-        1
-      ],
-      "season_category": "Gemüse"
-    },
-    {
-      "id": 829,
-      "name": "Strauchtomaten",
-      "name_en": "Vine-ripened tomatoes",
-      "unit": "kg",
-      "price": 2.5,
-      "subcategory": "Gemüse",
-      "verarbeitungshinweis": "",
-      "lagerhinweis": "",
-      "verarbeitungshinweis_en": "",
-      "lagerhinweis_en": "",
-      "abschnitt": 5,
-      "kochfaktor": 0.85,
-      "months": [
-        0,
-        0,
-        0,
-        2,
-        2,
-        2,
-        2,
-        2,
-        2,
-        1,
-        1,
-        0
-      ],
-      "season_category": ""
-    },
-    {
-      "name": "Romatomaten",
-      "name_en": "Roma tomatoes",
-      "unit": "kg",
-      "price": 4,
-      "subcategory": "Gemüse",
-      "verarbeitungshinweis": "",
-      "lagerhinweis": "",
-      "verarbeitungshinweis_en": "",
-      "lagerhinweis_en": "",
-      "abschnitt": 3,
-      "kochfaktor": 0.85,
-      "months": [
-        0,
-        0,
-        0,
-        2,
-        2,
-        2,
-        2,
-        2,
-        2,
-        1,
-        1,
-        0
-      ],
-      "season_category": "",
-      "id": 830
-    },
-    {
-      "id": 831,
-      "name": "Ochsenherztomate",
-      "name_en": "bull's heart tomato",
-      "unit": "kg",
-      "price": 6,
-      "subcategory": "Gemüse",
-      "verarbeitungshinweis": "",
-      "lagerhinweis": "",
-      "verarbeitungshinweis_en": "",
-      "lagerhinweis_en": "",
-      "abschnitt": 5,
-      "kochfaktor": 0.85,
-      "months": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        2,
-        2,
-        2,
-        1,
-        0,
-        0
-      ],
-      "season_category": ""
-    },
-    {
-      "name": "Gemüsezwiebel",
-      "name_en": "Large onion",
-      "unit": "kg",
-      "price": 2.5,
-      "subcategory": "Zwiebeln",
-      "verarbeitungshinweis": "",
-      "lagerhinweis": "",
-      "verarbeitungshinweis_en": "",
-      "lagerhinweis_en": "",
-      "abschnitt": 8,
-      "kochfaktor": 0.75,
-      "months": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        2,
-        2,
-        2,
-        0,
-        0
-      ],
-      "season_category": "",
-      "id": 832
-    },
-    {
-      "id": 833,
-      "name": "Grünkernschrot",
-      "name_en": "Cracked green spelt",
-      "unit": "kg",
-      "price": 4.5,
-      "subcategory": "Hülsenfrüchte und Trockenwaren",
-      "verarbeitungshinweis": "",
-      "lagerhinweis": "",
-      "verarbeitungshinweis_en": "",
-      "lagerhinweis_en": "",
-      "abschnitt": 0,
-      "kochfaktor": 2.5,
-      "months": [
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        2,
-        1,
-        1,
-        1,
-        1,
-        1
-      ],
-      "season_category": ""
-    },
-    {
-      "id": 834,
-      "name": "Grünkern",
-      "name_en": "Green spelt",
-      "unit": "kg",
-      "price": 4.5,
-      "subcategory": "Hülsenfrüchte und Trockenwaren",
-      "verarbeitungshinweis": "",
-      "lagerhinweis": "",
-      "verarbeitungshinweis_en": "",
-      "lagerhinweis_en": "",
-      "abschnitt": 0,
-      "kochfaktor": 2.5,
-      "months": [
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        2,
-        1,
-        1,
-        1,
-        1,
-        1
-      ],
-      "season_category": ""
-    },
-    {
-      "name": "Sultaninen",
-      "name_en": "sultanas",
-      "unit": "kg",
-      "price": 7,
-      "subcategory": "Nüsse, Samen und Trockenfrüchte",
-      "verarbeitungshinweis": "",
-      "lagerhinweis": "Soak in water or juice for a softer consistency.",
-      "verarbeitungshinweis_en": "Für weichere Konsistenz in Wasser/Saft einweichen",
-      "lagerhinweis_en": "",
-      "abschnitt": 0,
-      "kochfaktor": 1.5,
-      "months": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "season_category": "",
-      "id": 835,
-      "allergens": [
-        {
-          "name": "Schwefeldioxid & Sulfite",
-          "id": 13,
-          "name_en": "Sulfur dioxide & sulfites"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "name": "Reisflocken",
-      "name_en": "Rice flakes",
-      "unit": "kg",
-      "price": 6,
-      "subcategory": "Haferflocken und Cerealien",
-      "verarbeitungshinweis": "In heiße Flüssigkeit einrühren, kurz kochen und nachquellen lassen",
-      "lagerhinweis": "",
-      "verarbeitungshinweis_en": "Stir into hot liquid, bring briefly to a boil, and let stand.",
-      "lagerhinweis_en": "",
-      "abschnitt": 0,
-      "kochfaktor": 1,
-      "quellfaktor": 5,
-      "months": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "season_category": "",
-      "id": 836
+      "id": 812
     }
   ],
   "subcategories": [
@@ -7027,6 +6058,11 @@
       "name_en": "Bread"
     },
     {
+      "name": "Milchreis",
+      "id": 21,
+      "name_en": "Rice pudding"
+    },
+    {
       "name": "Pflanzendrink",
       "id": 22,
       "name_en": "Plant drink"
@@ -7042,9 +6078,9 @@
       "name_en": "Spices and herbs"
     },
     {
-      "name": "Nüsse, Samen und Trockenfrüchte",
+      "name": "Nüsse und Samen",
       "id": 25,
-      "name_en": "Nuts, seeds and dried fruits"
+      "name_en": "Nuts and seeds"
     },
     {
       "name": "Saucen & Pasten",
@@ -7090,37 +6126,38 @@
   "standard_meals": [
     {
       "meal_type": "Frühstück",
-      "name": "Gemischtes Frühstück",
-      "id": 1,
-      "description": "Das gemischte Frühstück ziehlt darauf ab viele Optionen zu bieten.\n[Overnight Oats oder Porridge, Obstsalat, Brot mit Aufstrich (Gemüse) und Milchreis (Glutenfrei), optional Kaffee oder Pancaces]"
+      "name": "Frühstück 1",
+      "id": 1
     },
     {
       "meal_type": "Abendessen",
-      "name": "Gemischtes Abendessen",
-      "id": 3,
-      "description": "",
-      "is_default": false
+      "name": "Abend gemischt",
+      "id": 3
     },
     {
-      "meal_type": "Zwischenmahlzeit/Aktionsessen",
-      "name": "Action food (Brot)",
-      "id": 4,
-      "description": "",
-      "is_default": false
+      "meal_type": "Zwischenmahlzeit",
+      "name": "Action food",
+      "id": 4
     },
     {
       "meal_type": "Mittagessen",
-      "name": "Gemischtes Mittagessen",
-      "id": 5,
-      "description": "Das gemischte Mittagessen beinhaltet 1/3 Kartoffeln, 1/3 Pasta und 1/3 Reis und ist geeignet für wenn nur sehr grob kalkuliert werden soll und für großere Mengen oder Zeiträume.",
-      "is_default": false
+      "name": "Mittag gemischt",
+      "id": 5
+    },
+    {
+      "meal_type": "Frühstück",
+      "name": "Frühstück 2",
+      "id": 6
+    },
+    {
+      "meal_type": "Zwischenmahlzeit",
+      "name": "Actionfood 2",
+      "id": 9
     },
     {
       "id": 10,
       "meal_type": "Mittagessen",
-      "name": "Mittag mit Kartoffeln",
-      "description": "",
-      "is_default": false
+      "name": "Mittag mit Kartoffeln"
     },
     {
       "id": 11,
@@ -7146,13 +6183,6 @@
       "id": 15,
       "meal_type": "Abendessen",
       "name": "Abend mit Reis"
-    },
-    {
-      "meal_type": "Allergieessen",
-      "name": "Gemischtes Allergieessen",
-      "description": "",
-      "is_default": true,
-      "id": 16
     }
   ],
   "meal_components": [
@@ -7197,10 +6227,9 @@
       "ingredient_id": 0,
       "quantity_per_100": 6,
       "unit": "kg",
-      "subcategory": "Hülsenfrüchte und Trockenwaren",
+      "subcategory": "Hülsenfrüchte und Trockenwaren ",
       "id": 5,
-      "price_per_unit": 3,
-      "optional": false
+      "price_per_unit": 3
     },
     {
       "standard_meal_id": 3,
@@ -7223,7 +6252,7 @@
     {
       "standard_meal_id": 3,
       "ingredient_id": 0,
-      "quantity_per_100": 0.4,
+      "quantity_per_100": 0.5,
       "unit": "kg",
       "subcategory": "Salz",
       "id": 8,
@@ -7259,7 +6288,7 @@
     {
       "standard_meal_id": 5,
       "ingredient_id": 0,
-      "quantity_per_100": 25,
+      "quantity_per_100": 30,
       "unit": "kg",
       "subcategory": "Gemüse",
       "id": 15,
@@ -7270,10 +6299,9 @@
       "ingredient_id": 0,
       "quantity_per_100": 5,
       "unit": "kg",
-      "subcategory": "Hülsenfrüchte und Trockenwaren",
+      "subcategory": "Hülsenfrüchte und Trockenwaren ",
       "id": 16,
-      "price_per_unit": 3,
-      "optional": false
+      "price_per_unit": 3
     },
     {
       "standard_meal_id": 5,
@@ -7296,7 +6324,7 @@
     {
       "standard_meal_id": 5,
       "ingredient_id": 0,
-      "quantity_per_100": 0.4,
+      "quantity_per_100": 0.5,
       "unit": "kg",
       "subcategory": "Salz",
       "id": 19,
@@ -7314,52 +6342,56 @@
     {
       "standard_meal_id": 1,
       "ingredient_id": 0,
-      "quantity_per_100": 5,
+      "quantity_per_100": 3,
       "unit": "kg",
       "subcategory": "Brot und Teigwaren",
       "id": 21,
-      "price_per_unit": 3.5,
-      "optional": false
+      "price_per_unit": 3.5
     },
     {
       "standard_meal_id": 1,
       "ingredient_id": 0,
-      "quantity_per_100": 5,
-      "unit": "L",
-      "subcategory": "Pflanzendrink",
-      "id": 23,
-      "price_per_unit": 2,
-      "optional": false
+      "quantity_per_100": 2,
+      "unit": "kg",
+      "subcategory": "Milchreis",
+      "id": 22,
+      "price_per_unit": 2
     },
     {
       "standard_meal_id": 1,
       "ingredient_id": 0,
       "quantity_per_100": 8,
+      "unit": "L",
+      "subcategory": "Pflanzendrink",
+      "id": 23,
+      "price_per_unit": 2
+    },
+    {
+      "standard_meal_id": 1,
+      "ingredient_id": 0,
+      "quantity_per_100": 12,
       "unit": "kg",
       "subcategory": "Obst",
       "id": 24,
-      "price_per_unit": 3.5,
-      "optional": false
+      "price_per_unit": 3.5
     },
     {
       "standard_meal_id": 1,
       "ingredient_id": 0,
       "quantity_per_100": 1.5,
       "unit": "kg",
-      "subcategory": "Hülsenfrüchte und Trockenwaren",
+      "subcategory": "Hülsenfrüchte und Trockenwaren ",
       "id": 25,
-      "price_per_unit": 3,
-      "optional": false
+      "price_per_unit": 3
     },
     {
       "standard_meal_id": 1,
       "ingredient_id": 0,
-      "quantity_per_100": 5,
+      "quantity_per_100": 3,
       "unit": "kg",
       "subcategory": "Gemüse",
       "id": 26,
-      "price_per_unit": 3,
-      "optional": false
+      "price_per_unit": 3
     },
     {
       "standard_meal_id": 1,
@@ -7373,12 +6405,11 @@
     {
       "standard_meal_id": 1,
       "ingredient_id": 0,
-      "quantity_per_100": 1,
+      "quantity_per_100": 1.5,
       "unit": "kg",
       "subcategory": "Zucker",
       "id": 28,
-      "price_per_unit": 1,
-      "optional": false
+      "price_per_unit": 1
     },
     {
       "standard_meal_id": 4,
@@ -7412,10 +6443,9 @@
       "ingredient_id": 0,
       "quantity_per_100": 1.5,
       "unit": "kg",
-      "subcategory": "Hülsenfrüchte und Trockenwaren",
+      "subcategory": "Hülsenfrüchte und Trockenwaren ",
       "id": 33,
-      "price_per_unit": 3,
-      "optional": false
+      "price_per_unit": 3
     },
     {
       "standard_meal_id": 10,
@@ -7429,10 +6459,19 @@
     {
       "standard_meal_id": 10,
       "ingredient_id": 0,
-      "quantity_per_100": 15,
+      "quantity_per_100": 30,
       "unit": "kg",
       "subcategory": "Gemüse",
       "id": 35,
+      "price_per_unit": 3
+    },
+    {
+      "standard_meal_id": 10,
+      "ingredient_id": 0,
+      "quantity_per_100": 5,
+      "unit": "kg",
+      "subcategory": "Hülsenfrüchte und Trockenwaren ",
+      "id": 36,
       "price_per_unit": 3
     },
     {
@@ -7456,7 +6495,7 @@
     {
       "standard_meal_id": 10,
       "ingredient_id": 0,
-      "quantity_per_100": 0.4,
+      "quantity_per_100": 0.5,
       "unit": "kg",
       "subcategory": "Salz",
       "id": 39,
@@ -7465,7 +6504,7 @@
     {
       "standard_meal_id": 11,
       "ingredient_id": 0,
-      "quantity_per_100": 10,
+      "quantity_per_100": 10.5,
       "unit": "kg",
       "subcategory": "Pasta und Nudeln",
       "id": 40,
@@ -7474,27 +6513,25 @@
     {
       "standard_meal_id": 11,
       "ingredient_id": 0,
-      "quantity_per_100": 20,
+      "quantity_per_100": 30,
       "unit": "kg",
       "subcategory": "Gemüse",
       "id": 41,
-      "price_per_unit": 3,
-      "optional": false
+      "price_per_unit": 3
     },
     {
       "standard_meal_id": 11,
       "ingredient_id": 0,
       "quantity_per_100": 5,
       "unit": "kg",
-      "subcategory": "Hülsenfrüchte und Trockenwaren",
+      "subcategory": "Hülsenfrüchte und Trockenwaren ",
       "id": 42,
-      "price_per_unit": 3,
-      "optional": false
+      "price_per_unit": 3
     },
     {
       "standard_meal_id": 11,
       "ingredient_id": 0,
-      "quantity_per_100": 3,
+      "quantity_per_100": 2,
       "unit": "L",
       "subcategory": "Öle & Fette",
       "id": 43,
@@ -7512,7 +6549,7 @@
     {
       "standard_meal_id": 11,
       "ingredient_id": 0,
-      "quantity_per_100": 0.4,
+      "quantity_per_100": 0.5,
       "unit": "kg",
       "subcategory": "Salz",
       "id": 45,
@@ -7539,12 +6576,11 @@
     {
       "standard_meal_id": 12,
       "ingredient_id": 0,
-      "quantity_per_100": 6,
+      "quantity_per_100": 5,
       "unit": "kg",
-      "subcategory": "Hülsenfrüchte und Trockenwaren",
+      "subcategory": "Hülsenfrüchte und Trockenwaren ",
       "id": 48,
-      "price_per_unit": 3,
-      "optional": false
+      "price_per_unit": 3
     },
     {
       "standard_meal_id": 12,
@@ -7567,7 +6603,7 @@
     {
       "standard_meal_id": 12,
       "ingredient_id": 0,
-      "quantity_per_100": 0.4,
+      "quantity_per_100": 0.5,
       "unit": "kg",
       "subcategory": "Salz",
       "id": 51,
@@ -7576,7 +6612,7 @@
     {
       "standard_meal_id": 13,
       "ingredient_id": 0,
-      "quantity_per_100": 30,
+      "quantity_per_100": 27,
       "unit": "kg",
       "subcategory": "Kartoffeln",
       "id": 52,
@@ -7585,7 +6621,7 @@
     {
       "standard_meal_id": 13,
       "ingredient_id": 0,
-      "quantity_per_100": 20,
+      "quantity_per_100": 30,
       "unit": "kg",
       "subcategory": "Gemüse",
       "id": 53,
@@ -7594,12 +6630,11 @@
     {
       "standard_meal_id": 13,
       "ingredient_id": 0,
-      "quantity_per_100": 5,
+      "quantity_per_100": 6,
       "unit": "kg",
-      "subcategory": "Hülsenfrüchte und Trockenwaren",
+      "subcategory": "Hülsenfrüchte und Trockenwaren ",
       "id": 54,
-      "price_per_unit": 3,
-      "optional": false
+      "price_per_unit": 3
     },
     {
       "standard_meal_id": 13,
@@ -7622,7 +6657,7 @@
     {
       "standard_meal_id": 13,
       "ingredient_id": 0,
-      "quantity_per_100": 0.4,
+      "quantity_per_100": 0.5,
       "unit": "kg",
       "subcategory": "Salz",
       "id": 57,
@@ -7631,7 +6666,7 @@
     {
       "standard_meal_id": 14,
       "ingredient_id": 0,
-      "quantity_per_100": 10,
+      "quantity_per_100": 10.5,
       "unit": "kg",
       "subcategory": "Pasta und Nudeln",
       "id": 58,
@@ -7640,27 +6675,25 @@
     {
       "standard_meal_id": 14,
       "ingredient_id": 0,
-      "quantity_per_100": 20,
+      "quantity_per_100": 30,
       "unit": "kg",
       "subcategory": "Gemüse",
       "id": 59,
-      "price_per_unit": 3,
-      "optional": false
+      "price_per_unit": 3
     },
     {
       "standard_meal_id": 14,
       "ingredient_id": 0,
       "quantity_per_100": 6,
       "unit": "kg",
-      "subcategory": "Hülsenfrüchte und Trockenwaren",
+      "subcategory": "Hülsenfrüchte und Trockenwaren ",
       "id": 60,
-      "price_per_unit": 3,
-      "optional": false
+      "price_per_unit": 3
     },
     {
       "standard_meal_id": 14,
       "ingredient_id": 0,
-      "quantity_per_100": 3,
+      "quantity_per_100": 2,
       "unit": "L",
       "subcategory": "Öle & Fette",
       "id": 61,
@@ -7678,7 +6711,7 @@
     {
       "standard_meal_id": 14,
       "ingredient_id": 0,
-      "quantity_per_100": 0.4,
+      "quantity_per_100": 0.5,
       "unit": "kg",
       "subcategory": "Salz",
       "id": 63,
@@ -7700,18 +6733,16 @@
       "unit": "kg",
       "subcategory": "Gemüse",
       "id": 65,
-      "price_per_unit": 3,
-      "optional": false
+      "price_per_unit": 3
     },
     {
       "standard_meal_id": 15,
       "ingredient_id": 0,
       "quantity_per_100": 6,
       "unit": "kg",
-      "subcategory": "Hülsenfrüchte und Trockenwaren",
+      "subcategory": "Hülsenfrüchte und Trockenwaren ",
       "id": 66,
-      "price_per_unit": 3,
-      "optional": false
+      "price_per_unit": 3
     },
     {
       "standard_meal_id": 15,
@@ -7734,478 +6765,11 @@
     {
       "standard_meal_id": 15,
       "ingredient_id": 0,
-      "quantity_per_100": 0.4,
+      "quantity_per_100": 0.5,
       "unit": "kg",
       "subcategory": "Salz",
       "id": 69,
       "price_per_unit": 0.5
-    },
-    {
-      "standard_meal_id": 1,
-      "ingredient_id": 615,
-      "quantity_per_100": 2,
-      "unit": "kg",
-      "subcategory": "Reis",
-      "price_per_unit": 5,
-      "id": 74
-    },
-    {
-      "standard_meal_id": 1,
-      "ingredient_id": 571,
-      "quantity_per_100": 0.7,
-      "unit": "kg",
-      "subcategory": "Getränke",
-      "price_per_unit": 20,
-      "id": 77,
-      "optional": false
-    },
-    {
-      "standard_meal_id": 1,
-      "ingredient_id": 0,
-      "quantity_per_100": 1,
-      "unit": "kg",
-      "subcategory": "Mehl",
-      "price_per_unit": 1,
-      "id": 78,
-      "optional": false
-    },
-    {
-      "standard_meal_id": 1,
-      "ingredient_id": 586,
-      "quantity_per_100": 4,
-      "unit": "L",
-      "subcategory": "Pflanzendrink",
-      "price_per_unit": 2,
-      "id": 79,
-      "optional": false
-    },
-    {
-      "standard_meal_id": 10,
-      "ingredient_id": 556,
-      "quantity_per_100": 0.1,
-      "unit": "kg",
-      "subcategory": "Gewürze und Kräuter",
-      "price_per_unit": 20,
-      "id": 80,
-      "optional": true
-    },
-    {
-      "standard_meal_id": 12,
-      "ingredient_id": 556,
-      "quantity_per_100": 0.1,
-      "unit": "kg",
-      "subcategory": "Gewürze und Kräuter",
-      "price_per_unit": 20,
-      "id": 81,
-      "optional": true
-    },
-    {
-      "standard_meal_id": 5,
-      "ingredient_id": 556,
-      "quantity_per_100": 0.1,
-      "unit": "kg",
-      "subcategory": "Gewürze und Kräuter",
-      "price_per_unit": 20,
-      "id": 82,
-      "optional": true
-    },
-    {
-      "standard_meal_id": 3,
-      "ingredient_id": 556,
-      "quantity_per_100": 0.1,
-      "unit": "kg",
-      "subcategory": "Gewürze und Kräuter",
-      "price_per_unit": 20,
-      "id": 83,
-      "optional": true
-    },
-    {
-      "standard_meal_id": 13,
-      "ingredient_id": 556,
-      "quantity_per_100": 0.1,
-      "unit": "kg",
-      "subcategory": "Gewürze und Kräuter",
-      "price_per_unit": 20,
-      "id": 84,
-      "optional": true
-    },
-    {
-      "standard_meal_id": 14,
-      "ingredient_id": 556,
-      "quantity_per_100": 0.1,
-      "unit": "kg",
-      "subcategory": "Gewürze und Kräuter",
-      "price_per_unit": 20,
-      "id": 85,
-      "optional": true
-    },
-    {
-      "standard_meal_id": 15,
-      "ingredient_id": 556,
-      "quantity_per_100": 0.1,
-      "unit": "kg",
-      "subcategory": "Gewürze und Kräuter",
-      "price_per_unit": 20,
-      "id": 86,
-      "optional": true
-    },
-    {
-      "standard_meal_id": 11,
-      "ingredient_id": 556,
-      "quantity_per_100": 0.1,
-      "unit": "kg",
-      "subcategory": "Gewürze und Kräuter",
-      "price_per_unit": 20,
-      "id": 87,
-      "optional": true
-    },
-    {
-      "standard_meal_id": 11,
-      "ingredient_id": 705,
-      "quantity_per_100": 10,
-      "unit": "kg",
-      "subcategory": "Konserven oder Schläuche",
-      "price_per_unit": 3,
-      "id": 88
-    },
-    {
-      "standard_meal_id": 14,
-      "ingredient_id": 705,
-      "quantity_per_100": 10,
-      "unit": "kg",
-      "subcategory": "Konserven oder Schläuche",
-      "price_per_unit": 3,
-      "id": 89
-    },
-    {
-      "standard_meal_id": 15,
-      "ingredient_id": 682,
-      "quantity_per_100": 0.5,
-      "unit": "L",
-      "subcategory": "Saucen & Pasten",
-      "price_per_unit": 3,
-      "optional": true,
-      "id": 90
-    },
-    {
-      "standard_meal_id": 12,
-      "ingredient_id": 682,
-      "quantity_per_100": 0.5,
-      "unit": "L",
-      "subcategory": "Saucen & Pasten",
-      "price_per_unit": 3,
-      "optional": true,
-      "id": 91
-    },
-    {
-      "standard_meal_id": 15,
-      "ingredient_id": 586,
-      "quantity_per_100": 1,
-      "unit": "L",
-      "subcategory": "Pflanzendrink",
-      "price_per_unit": 2,
-      "optional": true,
-      "id": 92
-    },
-    {
-      "standard_meal_id": 1,
-      "ingredient_id": 741,
-      "quantity_per_100": 0.5,
-      "unit": "kg",
-      "subcategory": "Öle & Fette",
-      "price_per_unit": 10,
-      "optional": true,
-      "id": 93
-    },
-    {
-      "standard_meal_id": 1,
-      "ingredient_id": 614,
-      "quantity_per_100": 0.5,
-      "unit": "kg",
-      "subcategory": "Saucen & Pasten",
-      "price_per_unit": 6,
-      "optional": true,
-      "id": 94
-    },
-    {
-      "standard_meal_id": 5,
-      "ingredient_id": 0,
-      "quantity_per_100": 0.2,
-      "unit": "L",
-      "subcategory": "Essig",
-      "price_per_unit": 0,
-      "optional": true,
-      "id": 95
-    },
-    {
-      "standard_meal_id": 10,
-      "ingredient_id": 0,
-      "quantity_per_100": 0.2,
-      "unit": "L",
-      "subcategory": "Essig",
-      "price_per_unit": 0,
-      "optional": true,
-      "id": 96
-    },
-    {
-      "standard_meal_id": 11,
-      "ingredient_id": 0,
-      "quantity_per_100": 0.2,
-      "unit": "L",
-      "subcategory": "Essig",
-      "price_per_unit": 0,
-      "optional": true,
-      "id": 97
-    },
-    {
-      "standard_meal_id": 12,
-      "ingredient_id": 0,
-      "quantity_per_100": 0.2,
-      "unit": "L",
-      "subcategory": "Essig",
-      "price_per_unit": 0,
-      "optional": true,
-      "id": 98
-    },
-    {
-      "standard_meal_id": 3,
-      "ingredient_id": 0,
-      "quantity_per_100": 0.2,
-      "unit": "L",
-      "subcategory": "Essig",
-      "price_per_unit": 0,
-      "optional": true,
-      "id": 99
-    },
-    {
-      "standard_meal_id": 13,
-      "ingredient_id": 0,
-      "quantity_per_100": 0.2,
-      "unit": "L",
-      "subcategory": "Essig",
-      "price_per_unit": 0,
-      "optional": true,
-      "id": 100
-    },
-    {
-      "standard_meal_id": 14,
-      "ingredient_id": 0,
-      "quantity_per_100": 0.2,
-      "unit": "L",
-      "subcategory": "Essig",
-      "price_per_unit": 0,
-      "optional": true,
-      "id": 101
-    },
-    {
-      "standard_meal_id": 15,
-      "ingredient_id": 0,
-      "quantity_per_100": 0.2,
-      "unit": "L",
-      "subcategory": "Essig",
-      "price_per_unit": 0,
-      "optional": true,
-      "id": 102
-    },
-    {
-      "standard_meal_id": 16,
-      "ingredient_id": 0,
-      "quantity_per_100": 9,
-      "unit": "kg",
-      "subcategory": "Reis",
-      "price_per_unit": 2,
-      "optional": false,
-      "id": 103
-    },
-    {
-      "standard_meal_id": 16,
-      "ingredient_id": 0,
-      "quantity_per_100": 10,
-      "unit": "kg",
-      "subcategory": "Kartoffeln",
-      "price_per_unit": 3,
-      "optional": false,
-      "id": 104
-    },
-    {
-      "standard_meal_id": 16,
-      "ingredient_id": 0,
-      "quantity_per_100": 25,
-      "unit": "kg",
-      "subcategory": "Gemüse",
-      "price_per_unit": 3,
-      "optional": false,
-      "id": 105
-    },
-    {
-      "standard_meal_id": 16,
-      "ingredient_id": 0,
-      "quantity_per_100": 4,
-      "unit": "kg",
-      "subcategory": "Hülsenfrüchte und Trockenwaren",
-      "price_per_unit": 3,
-      "optional": false,
-      "id": 106
-    },
-    {
-      "standard_meal_id": 16,
-      "ingredient_id": 0,
-      "quantity_per_100": 3,
-      "unit": "L",
-      "subcategory": "Öle & Fette",
-      "price_per_unit": 2.5,
-      "optional": false,
-      "id": 107
-    },
-    {
-      "standard_meal_id": 16,
-      "ingredient_id": 604,
-      "quantity_per_100": 1,
-      "unit": "kg",
-      "subcategory": "Mehl",
-      "price_per_unit": 2,
-      "optional": true,
-      "id": 108
-    },
-    {
-      "standard_meal_id": 16,
-      "ingredient_id": 817,
-      "quantity_per_100": 1,
-      "unit": "kg",
-      "subcategory": "Mehl",
-      "price_per_unit": 3,
-      "optional": false,
-      "id": 109
-    },
-    {
-      "standard_meal_id": 16,
-      "ingredient_id": 818,
-      "quantity_per_100": 0.3,
-      "unit": "kg",
-      "subcategory": "",
-      "price_per_unit": 10,
-      "optional": true,
-      "id": 110
-    },
-    {
-      "standard_meal_id": 16,
-      "ingredient_id": 665,
-      "quantity_per_100": 0.3,
-      "unit": "kg",
-      "subcategory": "Salz",
-      "price_per_unit": 0.7,
-      "optional": false,
-      "id": 111
-    },
-    {
-      "standard_meal_id": 10,
-      "ingredient_id": 0,
-      "quantity_per_100": 5,
-      "unit": "kg",
-      "subcategory": "Hülsenfrüchte und Trockenwaren",
-      "price_per_unit": 3,
-      "optional": false,
-      "id": 112
-    },
-    {
-      "standard_meal_id": 5,
-      "ingredient_id": 583,
-      "quantity_per_100": 0.5,
-      "unit": "kg",
-      "subcategory": "Gemüse",
-      "price_per_unit": 7,
-      "optional": true,
-      "id": 113
-    },
-    {
-      "standard_meal_id": 10,
-      "ingredient_id": 583,
-      "quantity_per_100": 0.5,
-      "unit": "kg",
-      "subcategory": "Gemüse",
-      "price_per_unit": 7,
-      "optional": true,
-      "id": 114
-    },
-    {
-      "standard_meal_id": 11,
-      "ingredient_id": 583,
-      "quantity_per_100": 0.5,
-      "unit": "kg",
-      "subcategory": "Gemüse",
-      "price_per_unit": 7,
-      "optional": true,
-      "id": 115
-    },
-    {
-      "standard_meal_id": 12,
-      "ingredient_id": 583,
-      "quantity_per_100": 0.5,
-      "unit": "kg",
-      "subcategory": "Gemüse",
-      "price_per_unit": 7,
-      "optional": true,
-      "id": 116
-    },
-    {
-      "standard_meal_id": 13,
-      "ingredient_id": 583,
-      "quantity_per_100": 0.5,
-      "unit": "kg",
-      "subcategory": "Gemüse",
-      "price_per_unit": 7,
-      "optional": true,
-      "id": 117
-    },
-    {
-      "standard_meal_id": 14,
-      "ingredient_id": 583,
-      "quantity_per_100": 0.5,
-      "unit": "kg",
-      "subcategory": "Gemüse",
-      "price_per_unit": 7,
-      "optional": true,
-      "id": 118
-    },
-    {
-      "standard_meal_id": 15,
-      "ingredient_id": 583,
-      "quantity_per_100": 0.5,
-      "unit": "kg",
-      "subcategory": "Gemüse",
-      "price_per_unit": 7,
-      "optional": true,
-      "id": 119
-    },
-    {
-      "standard_meal_id": 3,
-      "ingredient_id": 583,
-      "quantity_per_100": 0.5,
-      "unit": "kg",
-      "subcategory": "Gemüse",
-      "price_per_unit": 7,
-      "optional": true,
-      "id": 120
-    },
-    {
-      "standard_meal_id": 1,
-      "ingredient_id": 697,
-      "quantity_per_100": 0.1,
-      "unit": "kg",
-      "subcategory": "Getränke",
-      "price_per_unit": 15,
-      "optional": true,
-      "id": 121
-    },
-    {
-      "standard_meal_id": 16,
-      "ingredient_id": 820,
-      "quantity_per_100": 3.5,
-      "unit": "kg",
-      "subcategory": "Pasta und Nudeln",
-      "price_per_unit": 6,
-      "optional": false,
-      "id": 122
     }
   ],
   "categories": [
@@ -8242,8 +6806,12 @@
       "allergen_hinweis": "",
       "allergen_hinweis_en": "",
       "is_allergy_friendly": false,
+      "volumen_liter": null,
+      "volumen_portionen": null,
+      "is_intermediate": true,
+      "intermediates": [],
       "created_at": "2026-04-09T15:18:19.407Z",
-      "updated_at": "2026-04-17T13:01:33.503Z"
+      "updated_at": "2026-12-09T12:15:38.369Z"
     },
     {
       "id": 91,
@@ -8278,8 +6846,10 @@
       "allergen_hinweis": "",
       "allergen_hinweis_en": "",
       "is_allergy_friendly": false,
+      "volumen_liter": null,
+      "volumen_portionen": null,
       "created_at": "2026-04-09T15:18:21.171Z",
-      "updated_at": "2026-04-17T13:02:34.560Z"
+      "updated_at": "2026-12-03T18:26:11.068Z"
     },
     {
       "id": 93,
@@ -8476,8 +7046,12 @@
       "allergen_hinweis": "",
       "allergen_hinweis_en": "",
       "is_allergy_friendly": false,
+      "volumen_liter": null,
+      "volumen_portionen": null,
+      "is_intermediate": true,
+      "intermediates": [],
       "created_at": "2026-04-09T15:18:52.097Z",
-      "updated_at": "2026-04-17T13:01:33.679Z"
+      "updated_at": "2026-12-09T12:15:03.601Z"
     },
     {
       "id": 104,
@@ -8728,8 +7302,12 @@
       "allergen_hinweis": "",
       "allergen_hinweis_en": "",
       "is_allergy_friendly": false,
+      "volumen_liter": null,
+      "volumen_portionen": null,
+      "is_intermediate": true,
+      "intermediates": [],
       "created_at": "2026-04-13T17:03:23.519Z",
-      "updated_at": "2026-04-17T13:01:33.574Z"
+      "updated_at": "2026-12-09T12:15:48.507Z"
     },
     {
       "id": 118,
@@ -9180,14 +7758,111 @@
       "is_allergy_friendly": true,
       "created_at": "2026-04-29T10:00:00.000Z",
       "updated_at": "2026-04-29T10:00:00.000Z"
+    },
+    {
+      "id": 143,
+      "name": "Zwiebelgulasch",
+      "description": "",
+      "name_en": "Onion Gulasch",
+      "description_en": "",
+      "zubereitung_zeit": "",
+      "garzeit": "",
+      "zubereitung": "",
+      "zubereitung_en": "",
+      "hinweis": "",
+      "hinweis_en": "",
+      "allergen_hinweis": "",
+      "allergen_hinweis_en": "",
+      "is_allergy_friendly": false,
+      "volumen_liter": null,
+      "volumen_portionen": null,
+      "is_intermediate": false,
+      "intermediates": [
+        {
+          "key": "zmxg3e6o0rjub",
+          "label": "",
+          "options": [
+            103,
+            117
+          ],
+          "optional": true,
+          "factor": 1
+        }
+      ],
+      "created_at": "2026-11-26T20:47:46.606Z",
+      "updated_at": "2026-12-09T12:16:29.613Z"
+    },
+    {
+      "name": "Pizzateig",
+      "description": "",
+      "name_en": "Pizza dough",
+      "description_en": "",
+      "zubereitung_zeit": "",
+      "garzeit": "",
+      "zubereitung": "",
+      "zubereitung_en": "",
+      "hinweis": "",
+      "hinweis_en": "",
+      "allergen_hinweis": "",
+      "allergen_hinweis_en": "",
+      "is_allergy_friendly": false,
+      "volumen_liter": null,
+      "volumen_portionen": null,
+      "is_intermediate": true,
+      "intermediates": [],
+      "created_at": "2026-12-09T11:50:26.893Z",
+      "id": 144
+    },
+    {
+      "name": "Béchamel",
+      "description": "Helle sauce auf Milchbasis.",
+      "name_en": "Béchamel",
+      "description_en": "",
+      "zubereitung_zeit": "",
+      "garzeit": "",
+      "zubereitung": "",
+      "zubereitung_en": "",
+      "hinweis": "",
+      "hinweis_en": "",
+      "allergen_hinweis": "",
+      "allergen_hinweis_en": "",
+      "is_allergy_friendly": false,
+      "volumen_liter": null,
+      "volumen_portionen": null,
+      "is_intermediate": true,
+      "intermediates": [],
+      "yield_mode": "amount",
+      "yield_qty": 1,
+      "yield_unit": "kg",
+      "created_at": "2026-12-11T14:46:57.439Z",
+      "id": 145
+    },
+    {
+      "name": "Velouté",
+      "description": "Fond basierte sauce",
+      "name_en": "",
+      "description_en": "",
+      "zubereitung_zeit": "",
+      "garzeit": "",
+      "zubereitung": "",
+      "zubereitung_en": "",
+      "hinweis": "",
+      "hinweis_en": "",
+      "allergen_hinweis": "",
+      "allergen_hinweis_en": "",
+      "is_allergy_friendly": false,
+      "volumen_liter": null,
+      "volumen_portionen": null,
+      "is_intermediate": true,
+      "intermediates": [],
+      "yield_mode": "amount",
+      "yield_qty": 1,
+      "yield_unit": "kg",
+      "created_at": "2026-12-11T14:52:30.527Z",
+      "id": 146
     }
   ],
   "recipe_categories": [
-    {
-      "recipe_id": 90,
-      "category_id": 10,
-      "id": 337
-    },
     {
       "recipe_id": 94,
       "category_id": 10,
@@ -9202,11 +7877,6 @@
       "recipe_id": 95,
       "category_id": 10,
       "id": 350
-    },
-    {
-      "recipe_id": 117,
-      "category_id": 10,
-      "id": 351
     },
     {
       "recipe_id": 99,
@@ -9227,11 +7897,6 @@
       "recipe_id": 114,
       "category_id": 3,
       "id": 368
-    },
-    {
-      "recipe_id": 103,
-      "category_id": 10,
-      "id": 371
     },
     {
       "recipe_id": 128,
@@ -9302,16 +7967,6 @@
       "recipe_id": 91,
       "category_id": 3,
       "id": 398
-    },
-    {
-      "recipe_id": 92,
-      "category_id": 2,
-      "id": 399
-    },
-    {
-      "recipe_id": 92,
-      "category_id": 3,
-      "id": 400
     },
     {
       "recipe_id": 93,
@@ -9572,27 +8227,44 @@
       "recipe_id": 142,
       "category_id": 10,
       "id": 452
+    },
+    {
+      "recipe_id": 92,
+      "category_id": 2,
+      "id": 459
+    },
+    {
+      "recipe_id": 92,
+      "category_id": 3,
+      "id": 460
+    },
+    {
+      "recipe_id": 103,
+      "category_id": 10,
+      "id": 461
+    },
+    {
+      "recipe_id": 90,
+      "category_id": 10,
+      "id": 462
+    },
+    {
+      "recipe_id": 117,
+      "category_id": 10,
+      "id": 463
+    },
+    {
+      "recipe_id": 143,
+      "category_id": 2,
+      "id": 464
+    },
+    {
+      "recipe_id": 143,
+      "category_id": 3,
+      "id": 465
     }
   ],
   "recipe_ingredients": [
-    {
-      "recipe_id": 90,
-      "ingredient_id": 524,
-      "quantity_per_person": 0.06,
-      "unit": "kg",
-      "preparation": "",
-      "optional": false,
-      "id": 1784
-    },
-    {
-      "recipe_id": 90,
-      "ingredient_id": 712,
-      "quantity_per_person": 0.12,
-      "unit": "L",
-      "preparation": "",
-      "optional": false,
-      "id": 1785
-    },
     {
       "recipe_id": 94,
       "ingredient_id": 535,
@@ -9673,33 +8345,6 @@
       "preparation": "",
       "optional": false,
       "id": 1894
-    },
-    {
-      "recipe_id": 103,
-      "ingredient_id": 624,
-      "quantity_per_person": 0.1,
-      "unit": "kg",
-      "preparation": "",
-      "optional": false,
-      "id": 1932
-    },
-    {
-      "recipe_id": 103,
-      "ingredient_id": 665,
-      "quantity_per_person": 0.01,
-      "unit": "kg",
-      "preparation": "",
-      "optional": false,
-      "id": 1933
-    },
-    {
-      "recipe_id": 103,
-      "ingredient_id": 712,
-      "quantity_per_person": 0.1,
-      "unit": "L",
-      "preparation": "",
-      "optional": false,
-      "id": 1934
     },
     {
       "recipe_id": 105,
@@ -10186,123 +8831,6 @@
       "preparation": "",
       "optional": false,
       "id": 2070
-    },
-    {
-      "recipe_id": 92,
-      "ingredient_id": 580,
-      "quantity_per_person": 0.05,
-      "unit": "kg",
-      "preparation": "einweichen",
-      "optional": false,
-      "id": 2071
-    },
-    {
-      "recipe_id": 92,
-      "ingredient_id": 712,
-      "quantity_per_person": 0.1,
-      "unit": "kg",
-      "preparation": "",
-      "optional": false,
-      "id": 2072
-    },
-    {
-      "recipe_id": 92,
-      "ingredient_id": 705,
-      "quantity_per_person": 0.1,
-      "unit": "kg",
-      "preparation": "",
-      "optional": false,
-      "id": 2073
-    },
-    {
-      "recipe_id": 92,
-      "ingredient_id": 728,
-      "quantity_per_person": 0.1,
-      "unit": "kg",
-      "preparation": "",
-      "optional": false,
-      "id": 2074
-    },
-    {
-      "recipe_id": 92,
-      "ingredient_id": 583,
-      "quantity_per_person": 0.005,
-      "unit": "kg",
-      "preparation": "",
-      "optional": false,
-      "id": 2075
-    },
-    {
-      "recipe_id": 92,
-      "ingredient_id": 574,
-      "quantity_per_person": 0.05,
-      "unit": "kg",
-      "preparation": "",
-      "optional": false,
-      "id": 2076
-    },
-    {
-      "recipe_id": 92,
-      "ingredient_id": 650,
-      "quantity_per_person": 0.005,
-      "unit": "L",
-      "preparation": "",
-      "optional": false,
-      "id": 2077
-    },
-    {
-      "recipe_id": 92,
-      "ingredient_id": 665,
-      "quantity_per_person": 0.005,
-      "unit": "kg",
-      "preparation": "",
-      "optional": false,
-      "id": 2078
-    },
-    {
-      "recipe_id": 92,
-      "ingredient_id": 640,
-      "quantity_per_person": 0.001,
-      "unit": "kg",
-      "preparation": "",
-      "optional": false,
-      "id": 2079
-    },
-    {
-      "recipe_id": 92,
-      "ingredient_id": 590,
-      "quantity_per_person": 0.002,
-      "unit": "kg",
-      "preparation": "",
-      "optional": false,
-      "id": 2080
-    },
-    {
-      "recipe_id": 92,
-      "ingredient_id": 635,
-      "quantity_per_person": 0.001,
-      "unit": "kg",
-      "preparation": "",
-      "optional": false,
-      "id": 2081
-    },
-    {
-      "recipe_id": 92,
-      "ingredient_id": 634,
-      "quantity_per_person": 0.002,
-      "unit": "kg",
-      "preparation": "",
-      "optional": false,
-      "id": 2082
-    },
-    {
-      "recipe_id": 92,
-      "ingredient_id": 531,
-      "quantity_per_person": 0.002,
-      "unit": "kg",
-      "preparation": "",
-      "optional": false,
-      "id": 2083
     },
     {
       "recipe_id": 93,
@@ -12733,6 +11261,456 @@
       "preparation": "",
       "optional": false,
       "id": 2353
+    },
+    {
+      "recipe_id": 92,
+      "ingredient_id": 580,
+      "quantity_per_person": 0.05,
+      "unit": "kg",
+      "preparation": "einweichen",
+      "optional": false,
+      "id": 2386
+    },
+    {
+      "recipe_id": 92,
+      "ingredient_id": 712,
+      "quantity_per_person": 0.1,
+      "unit": "L",
+      "preparation": "",
+      "optional": false,
+      "id": 2387
+    },
+    {
+      "recipe_id": 92,
+      "ingredient_id": 705,
+      "quantity_per_person": 0.1,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2388
+    },
+    {
+      "recipe_id": 92,
+      "ingredient_id": 728,
+      "quantity_per_person": 0.1,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2389
+    },
+    {
+      "recipe_id": 92,
+      "ingredient_id": 583,
+      "quantity_per_person": 0.005,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2390
+    },
+    {
+      "recipe_id": 92,
+      "ingredient_id": 574,
+      "quantity_per_person": 0.05,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2391
+    },
+    {
+      "recipe_id": 92,
+      "ingredient_id": 650,
+      "quantity_per_person": 0.005,
+      "unit": "L",
+      "preparation": "",
+      "optional": false,
+      "id": 2392
+    },
+    {
+      "recipe_id": 92,
+      "ingredient_id": 665,
+      "quantity_per_person": 0.005,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2393
+    },
+    {
+      "recipe_id": 92,
+      "ingredient_id": 640,
+      "quantity_per_person": 0.001,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2394
+    },
+    {
+      "recipe_id": 92,
+      "ingredient_id": 590,
+      "quantity_per_person": 0.002,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2395
+    },
+    {
+      "recipe_id": 92,
+      "ingredient_id": 635,
+      "quantity_per_person": 0.001,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2396
+    },
+    {
+      "recipe_id": 92,
+      "ingredient_id": 634,
+      "quantity_per_person": 0.002,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2397
+    },
+    {
+      "recipe_id": 92,
+      "ingredient_id": 531,
+      "quantity_per_person": 0.002,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2398
+    },
+    {
+      "recipe_id": 144,
+      "ingredient_id": 717,
+      "quantity_per_person": 0.125,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2399
+    },
+    {
+      "recipe_id": 144,
+      "ingredient_id": 712,
+      "quantity_per_person": 0.075,
+      "unit": "L",
+      "preparation": "",
+      "optional": false,
+      "id": 2400
+    },
+    {
+      "recipe_id": 144,
+      "ingredient_id": 780,
+      "quantity_per_person": 0.0025,
+      "unit": "Stück",
+      "preparation": "",
+      "optional": false,
+      "id": 2401
+    },
+    {
+      "recipe_id": 144,
+      "ingredient_id": 665,
+      "quantity_per_person": 0.0025,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2402
+    },
+    {
+      "recipe_id": 103,
+      "ingredient_id": 624,
+      "quantity_per_person": 0.1,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2403
+    },
+    {
+      "recipe_id": 103,
+      "ingredient_id": 665,
+      "quantity_per_person": 0.01,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2404
+    },
+    {
+      "recipe_id": 103,
+      "ingredient_id": 712,
+      "quantity_per_person": 0.1,
+      "unit": "L",
+      "preparation": "",
+      "optional": false,
+      "id": 2405
+    },
+    {
+      "recipe_id": 90,
+      "ingredient_id": 524,
+      "quantity_per_person": 0.06,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2406
+    },
+    {
+      "recipe_id": 90,
+      "ingredient_id": 712,
+      "quantity_per_person": 0.12,
+      "unit": "L",
+      "preparation": "",
+      "optional": false,
+      "id": 2407
+    },
+    {
+      "recipe_id": 143,
+      "ingredient_id": 678,
+      "quantity_per_person": 0.05,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2408
+    },
+    {
+      "recipe_id": 143,
+      "ingredient_id": 728,
+      "quantity_per_person": 0.15,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2409
+    },
+    {
+      "recipe_id": 143,
+      "ingredient_id": 583,
+      "quantity_per_person": 0.003,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2410
+    },
+    {
+      "recipe_id": 143,
+      "ingredient_id": 706,
+      "quantity_per_person": 0.01,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2411
+    },
+    {
+      "recipe_id": 143,
+      "ingredient_id": 650,
+      "quantity_per_person": 0.02,
+      "unit": "L",
+      "preparation": "",
+      "optional": false,
+      "id": 2412
+    },
+    {
+      "recipe_id": 143,
+      "ingredient_id": 555,
+      "quantity_per_person": 0.175,
+      "unit": "L",
+      "preparation": "",
+      "optional": false,
+      "id": 2413
+    },
+    {
+      "recipe_id": 143,
+      "ingredient_id": 682,
+      "quantity_per_person": 0.0075,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2414
+    },
+    {
+      "recipe_id": 143,
+      "ingredient_id": 672,
+      "quantity_per_person": 0.0025,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2415
+    },
+    {
+      "recipe_id": 143,
+      "ingredient_id": 504,
+      "quantity_per_person": 0.0025,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2416
+    },
+    {
+      "recipe_id": 143,
+      "ingredient_id": 634,
+      "quantity_per_person": 0.002,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2417
+    },
+    {
+      "recipe_id": 143,
+      "ingredient_id": 633,
+      "quantity_per_person": 0.0005,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2418
+    },
+    {
+      "recipe_id": 143,
+      "ingredient_id": 732,
+      "quantity_per_person": 0.0008,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2419
+    },
+    {
+      "recipe_id": 143,
+      "ingredient_id": 605,
+      "quantity_per_person": 0.0008,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2420
+    },
+    {
+      "recipe_id": 143,
+      "ingredient_id": 640,
+      "quantity_per_person": 0.0005,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2421
+    },
+    {
+      "recipe_id": 143,
+      "ingredient_id": 601,
+      "quantity_per_person": 0.0001,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2422
+    },
+    {
+      "recipe_id": 143,
+      "ingredient_id": 665,
+      "quantity_per_person": 0.0025,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2423
+    },
+    {
+      "recipe_id": 145,
+      "ingredient_id": 681,
+      "quantity_per_person": 0.9,
+      "unit": "L",
+      "preparation": "",
+      "optional": false,
+      "id": 2424
+    },
+    {
+      "recipe_id": 145,
+      "ingredient_id": 741,
+      "quantity_per_person": 0.05,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2425
+    },
+    {
+      "recipe_id": 145,
+      "ingredient_id": 717,
+      "quantity_per_person": 0.05,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2426
+    },
+    {
+      "recipe_id": 145,
+      "ingredient_id": 665,
+      "quantity_per_person": 0.006,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2427
+    },
+    {
+      "recipe_id": 145,
+      "ingredient_id": 641,
+      "quantity_per_person": 0.002,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2428
+    },
+    {
+      "recipe_id": 145,
+      "ingredient_id": 620,
+      "quantity_per_person": 0.002,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2429
+    },
+    {
+      "recipe_id": 146,
+      "ingredient_id": 555,
+      "quantity_per_person": 0.95,
+      "unit": "L",
+      "preparation": "",
+      "optional": false,
+      "id": 2430
+    },
+    {
+      "recipe_id": 146,
+      "ingredient_id": 741,
+      "quantity_per_person": 0.05,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2431
+    },
+    {
+      "recipe_id": 146,
+      "ingredient_id": 717,
+      "quantity_per_person": 0.05,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2432
+    },
+    {
+      "recipe_id": 146,
+      "ingredient_id": 665,
+      "quantity_per_person": 0.006,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2433
+    },
+    {
+      "recipe_id": 146,
+      "ingredient_id": 641,
+      "quantity_per_person": 0.002,
+      "unit": "kg",
+      "preparation": "",
+      "optional": false,
+      "id": 2434
+    },
+    {
+      "recipe_id": 146,
+      "ingredient_id": 725,
+      "quantity_per_person": 0.005,
+      "unit": "L",
+      "preparation": "",
+      "optional": false,
+      "id": 2435
     }
   ],
   "preparation_methods": [
@@ -12892,16 +11870,22 @@
       "name_en": "Dinner"
     },
     {
-      "name": "Zwischenmahlzeit/Aktionsessen",
+      "name": "Zwischenmahlzeit",
       "sort_order": 7,
       "id": 5,
-      "name_en": "Snack/Actionfood"
+      "name_en": "Snack"
     },
     {
-      "name": "Allergieessen",
+      "name": "Nachspeise",
       "sort_order": 8,
-      "id": 11,
-      "name_en": "Allergyfood"
+      "id": 9,
+      "name_en": "Dessert"
+    },
+    {
+      "name": "Beilage",
+      "sort_order": 9,
+      "id": 10,
+      "name_en": "Side Dish"
     }
   ],
   "allergens": [
@@ -13054,14 +12038,29 @@
       "name": "raffinierter Zucker",
       "id": 69,
       "name_en": "refined sugar"
-    },
-    {
-      "name": "Dinkel",
-      "id": 70,
-      "name_en": "Spelt"
     }
   ],
   "ingredient_allergens": [
+    {
+      "ingredient_id": 505,
+      "allergen_id": 18,
+      "id": 523
+    },
+    {
+      "ingredient_id": 505,
+      "allergen_id": 16,
+      "id": 524
+    },
+    {
+      "ingredient_id": 505,
+      "allergen_id": 13,
+      "id": 525
+    },
+    {
+      "ingredient_id": 505,
+      "allergen_id": 21,
+      "id": 526
+    },
     {
       "ingredient_id": 507,
       "allergen_id": 16,
@@ -13563,6 +12562,21 @@
       "id": 645
     },
     {
+      "ingredient_id": 655,
+      "allergen_id": 18,
+      "id": 647
+    },
+    {
+      "ingredient_id": 655,
+      "allergen_id": 16,
+      "id": 648
+    },
+    {
+      "ingredient_id": 655,
+      "allergen_id": 13,
+      "id": 649
+    },
+    {
       "ingredient_id": 656,
       "allergen_id": 22,
       "id": 650
@@ -13943,6 +12957,16 @@
       "id": 759
     },
     {
+      "ingredient_id": 702,
+      "allergen_id": 16,
+      "id": 760
+    },
+    {
+      "ingredient_id": 702,
+      "allergen_id": 22,
+      "id": 761
+    },
+    {
       "ingredient_id": 527,
       "allergen_id": 16,
       "id": 762
@@ -14316,91 +13340,6 @@
       "ingredient_id": 808,
       "allergen_id": 20,
       "id": 848
-    },
-    {
-      "ingredient_id": 819,
-      "allergen_id": 1,
-      "id": 849
-    },
-    {
-      "ingredient_id": 823,
-      "allergen_id": 9,
-      "id": 850
-    },
-    {
-      "ingredient_id": 824,
-      "allergen_id": 18,
-      "id": 851
-    },
-    {
-      "ingredient_id": 702,
-      "allergen_id": 16,
-      "id": 852
-    },
-    {
-      "ingredient_id": 702,
-      "allergen_id": 22,
-      "id": 853
-    },
-    {
-      "ingredient_id": 834,
-      "allergen_id": 1,
-      "id": 857
-    },
-    {
-      "ingredient_id": 834,
-      "allergen_id": 70,
-      "id": 858
-    },
-    {
-      "ingredient_id": 833,
-      "allergen_id": 1,
-      "id": 859
-    },
-    {
-      "ingredient_id": 833,
-      "allergen_id": 70,
-      "id": 860
-    },
-    {
-      "ingredient_id": 835,
-      "allergen_id": 13,
-      "id": 861
-    },
-    {
-      "ingredient_id": 655,
-      "allergen_id": 13,
-      "id": 862
-    },
-    {
-      "ingredient_id": 655,
-      "allergen_id": 16,
-      "id": 863
-    },
-    {
-      "ingredient_id": 655,
-      "allergen_id": 18,
-      "id": 864
-    },
-    {
-      "ingredient_id": 505,
-      "allergen_id": 13,
-      "id": 865
-    },
-    {
-      "ingredient_id": 505,
-      "allergen_id": 16,
-      "id": 866
-    },
-    {
-      "ingredient_id": 505,
-      "allergen_id": 18,
-      "id": 867
-    },
-    {
-      "ingredient_id": 505,
-      "allergen_id": 21,
-      "id": 868
     }
   ],
   "recipe_allergens": [
@@ -14567,22 +13506,10 @@
       "id": 43
     },
     {
-      "ingredient_id": 103,
-      "recipe_id": 103,
-      "allergen_id": 1,
-      "id": 44
-    },
-    {
       "ingredient_id": 91,
       "recipe_id": 91,
       "allergen_id": 23,
       "id": 46
-    },
-    {
-      "ingredient_id": 92,
-      "recipe_id": 92,
-      "allergen_id": 23,
-      "id": 47
     },
     {
       "ingredient_id": 97,
@@ -14787,6 +13714,18 @@
       "recipe_id": 141,
       "allergen_id": 22,
       "id": 81
+    },
+    {
+      "ingredient_id": 92,
+      "recipe_id": 92,
+      "allergen_id": 23,
+      "id": 82
+    },
+    {
+      "ingredient_id": 103,
+      "recipe_id": 103,
+      "allergen_id": 1,
+      "id": 83
     }
   ],
   "tags": [
@@ -14834,10 +13773,6 @@
       "name": "glutenfrei",
       "id": 10,
       "name_en": "gluten-free"
-    },
-    {
-      "name": "tomate",
-      "id": 12
     }
   ],
   "recipe_tags": [
@@ -14882,16 +13817,6 @@
       "id": 34
     },
     {
-      "recipe_id": 92,
-      "tag_id": 4,
-      "id": 35
-    },
-    {
-      "recipe_id": 92,
-      "tag_id": 5,
-      "id": 36
-    },
-    {
       "recipe_id": 122,
       "tag_id": 7,
       "id": 37
@@ -14925,6 +13850,16 @@
       "recipe_id": 139,
       "tag_id": 1,
       "id": 43
+    },
+    {
+      "recipe_id": 92,
+      "tag_id": 4,
+      "id": 44
+    },
+    {
+      "recipe_id": 92,
+      "tag_id": 5,
+      "id": 45
     }
   ],
   "ingredient_tags": [
@@ -14932,31 +13867,6 @@
       "ingredient_id": 774,
       "tag_id": 10,
       "id": 1
-    },
-    {
-      "ingredient_id": 830,
-      "tag_id": 12,
-      "id": 3
-    },
-    {
-      "ingredient_id": 828,
-      "tag_id": 12,
-      "id": 4
-    },
-    {
-      "ingredient_id": 831,
-      "tag_id": 12,
-      "id": 5
-    },
-    {
-      "ingredient_id": 829,
-      "tag_id": 12,
-      "id": 6
-    },
-    {
-      "ingredient_id": 702,
-      "tag_id": 12,
-      "id": 7
     }
   ],
   "recipe_ingredient_substitutes": [],
@@ -14973,39 +13883,9 @@
           "unit": "Liter",
           "primary": true,
           "in_name": true
-        },
-        {
-          "name": "Durchmesser",
-          "value": null,
-          "unit": "cm",
-          "primary": true,
-          "in_name": false
         }
       ],
-      "id": 6
-    },
-    {
-      "name": "Frischwasserschlauch",
-      "category": "Frischwasser",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Länge",
-          "value": null,
-          "unit": "Meter",
-          "primary": true,
-          "in_name": true
-        },
-        {
-          "name": "Trinkwasser",
-          "value": null,
-          "unit": "",
-          "primary": false,
-          "in_name": false
-        }
-      ],
-      "id": 7
+      "id": 1
     },
     {
       "name": "Abwasserschlauch",
@@ -15015,98 +13895,36 @@
       "attributes": [
         {
           "name": "Länge",
-          "type": "text",
-          "value": "M",
-          "unit": "",
-          "in_name": "pre"
-        }
-      ],
-      "id": 8
-    },
-    {
-      "name": "Kabeltrommel",
-      "category": "Strom",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Länge",
-          "value": null,
-          "unit": "Meter",
-          "primary": true,
-          "in_name": true
-        },
-        {
-          "name": "Drehstrom",
-          "value": null,
-          "unit": "",
-          "primary": false,
-          "in_name": false
-        }
-      ],
-      "id": 10
-    },
-    {
-      "name": "Kabel",
-      "category": "Strom",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Länge",
-          "value": null,
-          "unit": "Meter",
-          "primary": true,
-          "in_name": true
-        },
-        {
-          "name": "Drehstrom",
-          "value": null,
-          "unit": "Amper",
-          "primary": true,
-          "in_name": true
-        }
-      ],
-      "id": 11
-    },
-    {
-      "name": "Schöpfkelle",
-      "category": "Vorlegebesteck und Küchenwerkzeuge",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Volumen",
           "type": "value",
           "value": null,
-          "unit": "Liter",
+          "unit": "Meter",
           "in_name": "pre"
-        },
-        {
-          "name": "Art",
-          "type": "text",
-          "value": null,
-          "unit": "",
-          "in_name": "post"
         }
       ],
-      "id": 12
+      "id": 2
     },
     {
-      "name": "Zelt",
+      "name": "Bodenplane",
       "category": "Zelte und Boden",
       "unit": "Stück",
       "note": "",
       "attributes": [
         {
-          "name": "Größe",
+          "name": "Abmaße",
+          "type": "value",
+          "unit": "qm",
           "value": null,
+          "in_name": "pre"
+        },
+        {
+          "name": "Material",
+          "type": "text",
           "unit": "",
-          "primary": true,
-          "in_name": true
+          "value": null,
+          "in_name": ""
         }
       ],
-      "id": 13
+      "id": 3
     },
     {
       "name": "Bodenplatten",
@@ -15122,254 +13940,7 @@
           "in_name": "pre"
         }
       ],
-      "id": 14
-    },
-    {
-      "name": "Bodenplane",
-      "category": "Zelte und Boden",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Abmaße",
-          "value": null,
-          "unit": "qm",
-          "primary": true,
-          "in_name": true
-        },
-        {
-          "name": "Material",
-          "value": null,
-          "unit": "",
-          "primary": true,
-          "in_name": false
-        }
-      ],
-      "id": 15
-    },
-    {
-      "name": "Topfdeckel",
-      "category": "Töpfe",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Durchmesser",
-          "value": null,
-          "unit": "cm",
-          "primary": true,
-          "in_name": true
-        }
-      ],
-      "id": 16
-    },
-    {
-      "name": "GN-Behälter",
-      "category": "GN-Behälter",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Art",
-          "value": null,
-          "unit": "",
-          "primary": true,
-          "in_name": true
-        },
-        {
-          "name": "Höhe",
-          "value": null,
-          "unit": "",
-          "primary": true,
-          "in_name": true
-        }
-      ],
-      "id": 17
-    },
-    {
-      "name": "GN Deckel",
-      "category": "GN-Behälter",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Art",
-          "value": null,
-          "unit": "",
-          "primary": true,
-          "in_name": true
-        },
-        {
-          "name": "Gumilippe",
-          "value": null,
-          "unit": "",
-          "primary": false,
-          "in_name": false
-        },
-        {
-          "name": "Öffnung",
-          "value": null,
-          "unit": "",
-          "primary": false,
-          "in_name": false
-        }
-      ],
-      "id": 18
-    },
-    {
-      "name": "Pürierstab",
-      "category": "Elektrogeräte",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Art",
-          "value": null,
-          "unit": "",
-          "primary": true,
-          "in_name": true
-        }
-      ],
-      "id": 19
-    },
-    {
-      "name": "Gewürzmühle",
-      "category": "Elektrogeräte",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Art",
-          "value": null,
-          "unit": "",
-          "primary": true,
-          "in_name": true
-        }
-      ],
-      "id": 20
-    },
-    {
-      "name": "Teller",
-      "category": "Besteck",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Art",
-          "value": null,
-          "unit": "",
-          "primary": true,
-          "in_name": true
-        }
-      ],
-      "id": 21
-    },
-    {
-      "name": "Löffel",
-      "category": "Besteck",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [],
-      "id": 22
-    },
-    {
-      "name": "Gabel",
-      "category": "Besteck",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [],
-      "id": 23
-    },
-    {
-      "name": "Messer",
-      "category": "Besteck",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [],
-      "id": 24
-    },
-    {
-      "name": "Mehrfachsteckdose",
-      "category": "Strom",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Steckplätze",
-          "value": null,
-          "unit": "",
-          "primary": true,
-          "in_name": true
-        },
-        {
-          "name": "Art",
-          "value": null,
-          "unit": "",
-          "primary": true,
-          "in_name": true
-        },
-        {
-          "name": "Drehstrom",
-          "value": null,
-          "unit": "",
-          "primary": true,
-          "in_name": true
-        }
-      ],
-      "id": 25
-    },
-    {
-      "name": "Gasbrenner",
-      "category": "Gas",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Leistung",
-          "value": null,
-          "unit": "kw",
-          "primary": true,
-          "in_name": true
-        },
-        {
-          "name": "Art",
-          "value": null,
-          "unit": "",
-          "primary": true,
-          "in_name": true
-        }
-      ],
-      "id": 26
-    },
-    {
-      "name": "Paellaringbrenner",
-      "category": "Gas",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Leistung",
-          "value": null,
-          "unit": "kw",
-          "primary": true,
-          "in_name": true
-        },
-        {
-          "name": "Art",
-          "value": null,
-          "unit": "",
-          "primary": true,
-          "in_name": true
-        },
-        {
-          "name": "Anzahl Ringe",
-          "value": null,
-          "unit": "",
-          "primary": true,
-          "in_name": true
-        }
-      ],
-      "id": 27
+      "id": 4
     },
     {
       "name": "Bräter",
@@ -15379,554 +13950,20 @@
       "attributes": [
         {
           "name": "Leistung",
-          "value": null,
+          "type": "value",
           "unit": "kw",
-          "primary": true,
-          "in_name": true
+          "value": null,
+          "in_name": "pre"
         },
         {
           "name": "Art",
-          "value": null,
-          "unit": "",
-          "primary": true,
-          "in_name": true
-        }
-      ],
-      "id": 28
-    },
-    {
-      "name": "Schmutzwasserpumpe",
-      "category": "Abwasser",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Art",
-          "value": null,
-          "unit": "",
-          "primary": true,
-          "in_name": true
-        }
-      ],
-      "id": 29
-    },
-    {
-      "name": "Verteiler",
-      "category": "Frischwasser",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Art",
-          "value": null,
-          "unit": "",
-          "primary": true,
-          "in_name": true
-        }
-      ],
-      "id": 30
-    },
-    {
-      "name": "Hahn",
-      "category": "Frischwasser",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Art",
-          "value": null,
-          "unit": "",
-          "primary": true,
-          "in_name": true
-        }
-      ],
-      "id": 31
-    },
-    {
-      "name": "Verteiler",
-      "category": "Abwasser",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Art",
-          "value": null,
-          "unit": "",
-          "primary": true,
-          "in_name": true
-        }
-      ],
-      "id": 32
-    },
-    {
-      "name": "Hahn",
-      "category": "Abwasser",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Art",
-          "value": null,
-          "unit": "",
-          "primary": true,
-          "in_name": true
-        }
-      ],
-      "id": 33
-    },
-    {
-      "name": "Schaumkelle",
-      "category": "Vorlegebesteck und Küchenwerkzeuge",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Art",
           "type": "text",
-          "value": null,
           "unit": "",
+          "value": null,
           "in_name": "post"
         }
       ],
-      "id": 34
-    },
-    {
-      "name": "Schneidebrett",
-      "category": "Schnippeln",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Art",
-          "value": null,
-          "unit": "",
-          "primary": true,
-          "in_name": true
-        },
-        {
-          "name": "Größe",
-          "value": null,
-          "unit": "",
-          "primary": true,
-          "in_name": false
-        }
-      ],
-      "id": 36
-    },
-    {
-      "name": "Schneidemaschine",
-      "category": "Elektrogeräte",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Art",
-          "value": null,
-          "unit": "",
-          "primary": true,
-          "in_name": true
-        }
-      ],
-      "id": 37
-    },
-    {
-      "name": "Spühltücher",
-      "category": "Spühlen",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Art",
-          "value": null,
-          "unit": "",
-          "primary": true,
-          "in_name": false
-        }
-      ],
-      "id": 38
-    },
-    {
-      "name": "Handtücher",
-      "category": "Spühlen",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Art",
-          "value": null,
-          "unit": "",
-          "primary": true,
-          "in_name": false
-        }
-      ],
-      "id": 39
-    },
-    {
-      "name": "Spühllappen",
-      "category": "Spühlen",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [],
-      "id": 40
-    },
-    {
-      "name": "Schwämme",
-      "category": "Spühlen",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [],
-      "id": 41
-    },
-    {
-      "name": "Termobehälter",
-      "category": "Termobehälter",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Art",
-          "value": null,
-          "unit": "",
-          "primary": true,
-          "in_name": true
-        },
-        {
-          "name": "Volumen",
-          "value": null,
-          "unit": "Liter",
-          "primary": true,
-          "in_name": false
-        }
-      ],
-      "id": 42
-    },
-    {
-      "name": "Thermophore",
-      "category": "Termobehälter",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Art",
-          "value": null,
-          "unit": "",
-          "primary": true,
-          "in_name": true
-        },
-        {
-          "name": "Volumen",
-          "value": null,
-          "unit": "Liter",
-          "primary": true,
-          "in_name": false
-        }
-      ],
-      "id": 43
-    },
-    {
-      "name": "Termobox",
-      "category": "Termobehälter",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Art",
-          "value": null,
-          "unit": "",
-          "primary": true,
-          "in_name": true
-        },
-        {
-          "name": "Geeignete GN",
-          "value": null,
-          "unit": "",
-          "primary": true,
-          "in_name": false
-        }
-      ],
-      "id": 44
-    },
-    {
-      "name": "Kaffeemaschine",
-      "category": "Elektrogeräte",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Art",
-          "value": null,
-          "unit": "",
-          "primary": true,
-          "in_name": true
-        },
-        {
-          "name": "Volumen",
-          "value": null,
-          "unit": "Liter",
-          "primary": true,
-          "in_name": true
-        }
-      ],
-      "id": 45
-    },
-    {
-      "name": "Rührpaddel",
-      "category": "Vorlegebesteck und Küchenwerkzeuge",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Länge",
-          "type": "value",
-          "value": null,
-          "unit": "cm",
-          "in_name": ""
-        },
-        {
-          "name": "Art",
-          "type": "text",
-          "value": null,
-          "unit": "",
-          "in_name": "pre"
-        }
-      ],
-      "id": 46
-    },
-    {
-      "name": "Dosenöffner",
-      "category": "Vorlegebesteck und Küchenwerkzeuge",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Art",
-          "type": "text",
-          "value": null,
-          "unit": "",
-          "in_name": ""
-        }
-      ],
-      "id": 47
-    },
-    {
-      "name": "Kartoffelstampfer",
-      "category": "Vorlegebesteck und Küchenwerkzeuge",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Länge",
-          "type": "value",
-          "value": null,
-          "unit": "cm",
-          "in_name": ""
-        },
-        {
-          "name": "Art",
-          "type": "text",
-          "value": null,
-          "unit": "",
-          "in_name": ""
-        }
-      ],
-      "id": 48
-    },
-    {
-      "name": "Zange",
-      "category": "Vorlegebesteck und Küchenwerkzeuge",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Art",
-          "type": "text",
-          "value": null,
-          "unit": "",
-          "in_name": ""
-        }
-      ],
-      "id": 49
-    },
-    {
-      "name": "Wetzstahl",
-      "category": "Messer",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Art",
-          "type": "text",
-          "value": null,
-          "unit": "",
-          "in_name": ""
-        }
-      ],
-      "id": 50
-    },
-    {
-      "name": "Küchenpinzette",
-      "category": "Vorlegebesteck und Küchenwerkzeuge",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Art",
-          "type": "text",
-          "value": null,
-          "unit": "",
-          "in_name": ""
-        }
-      ],
-      "id": 51
-    },
-    {
-      "name": "Küchenpinsel",
-      "category": "Vorlegebesteck und Küchenwerkzeuge",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Art",
-          "type": "text",
-          "value": null,
-          "unit": "",
-          "in_name": ""
-        }
-      ],
-      "id": 52
-    },
-    {
-      "name": "Pfannenwender",
-      "category": "Vorlegebesteck und Küchenwerkzeuge",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Art",
-          "type": "text",
-          "value": null,
-          "unit": "",
-          "in_name": ""
-        },
-        {
-          "name": "Länge",
-          "type": "value",
-          "value": null,
-          "unit": "cm",
-          "in_name": ""
-        }
-      ],
-      "id": 53
-    },
-    {
-      "name": "Schneebesen",
-      "category": "Vorlegebesteck und Küchenwerkzeuge",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Art",
-          "type": "text",
-          "value": null,
-          "unit": "",
-          "in_name": ""
-        },
-        {
-          "name": "Länge",
-          "type": "value",
-          "value": null,
-          "unit": "cm",
-          "in_name": "pre"
-        }
-      ],
-      "id": 54
-    },
-    {
-      "name": "Shamoji",
-      "category": "Vorlegebesteck und Küchenwerkzeuge",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Art",
-          "type": "text",
-          "value": null,
-          "unit": "",
-          "in_name": ""
-        }
-      ],
-      "id": 55
-    },
-    {
-      "name": "Sparschäler",
-      "category": "Schnippeln",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Art",
-          "type": "text",
-          "value": null,
-          "unit": "",
-          "in_name": ""
-        }
-      ],
-      "id": 56
-    },
-    {
-      "name": "Silikonspatel",
-      "category": "Vorlegebesteck und Küchenwerkzeuge",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Art",
-          "type": "text",
-          "value": null,
-          "unit": "",
-          "in_name": ""
-        },
-        {
-          "name": "Länge",
-          "type": "value",
-          "value": null,
-          "unit": "cm",
-          "in_name": "pre"
-        }
-      ],
-      "id": 57
-    },
-    {
-      "name": "Schaber",
-      "category": "Vorlegebesteck und Küchenwerkzeuge",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Art",
-          "type": "text",
-          "value": null,
-          "unit": "",
-          "in_name": ""
-        }
-      ],
-      "id": 58
-    },
-    {
-      "name": "Zestenreißer",
-      "category": "Vorlegebesteck und Küchenwerkzeuge",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
-        {
-          "name": "Art",
-          "type": "text",
-          "value": null,
-          "unit": "",
-          "in_name": ""
-        }
-      ],
-      "id": 59
+      "id": 5
     },
     {
       "name": "Brotmesser",
@@ -15949,11 +13986,11 @@
           "in_name": "pre"
         }
       ],
-      "id": 60
+      "id": 6
     },
     {
-      "name": "Santoku",
-      "category": "Messer",
+      "name": "Dosenöffner",
+      "category": "Vorlegebesteck und Küchenwerkzeuge",
       "unit": "Stück",
       "note": "",
       "attributes": [
@@ -15963,23 +14000,263 @@
           "value": null,
           "unit": "",
           "in_name": ""
+        }
+      ],
+      "id": 7
+    },
+    {
+      "name": "Frischwasserschlauch",
+      "category": "Frischwasser",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Länge",
+          "type": "value",
+          "unit": "Meter",
+          "value": null,
+          "in_name": "pre"
         },
+        {
+          "name": "Trinkwasser",
+          "type": "flag",
+          "unit": "",
+          "value": null,
+          "in_name": ""
+        }
+      ],
+      "id": 8
+    },
+    {
+      "name": "Gabel",
+      "category": "Besteck",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [],
+      "id": 9
+    },
+    {
+      "name": "Gasbrenner",
+      "category": "Gas",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Leistung",
+          "type": "value",
+          "unit": "kw",
+          "value": null,
+          "in_name": "pre"
+        },
+        {
+          "name": "Art",
+          "type": "text",
+          "unit": "",
+          "value": null,
+          "in_name": "post"
+        }
+      ],
+      "id": 10
+    },
+    {
+      "name": "Gewürzmühle",
+      "category": "Elektrogeräte",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Art",
+          "type": "text",
+          "unit": "",
+          "value": null,
+          "in_name": "post"
+        }
+      ],
+      "id": 11
+    },
+    {
+      "name": "GN Deckel",
+      "category": "GN-Behälter",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Art",
+          "type": "text",
+          "unit": "",
+          "value": null,
+          "in_name": "post"
+        },
+        {
+          "name": "Gumilippe",
+          "type": "flag",
+          "unit": "",
+          "value": null,
+          "in_name": ""
+        },
+        {
+          "name": "Öffnung",
+          "type": "flag",
+          "unit": "",
+          "value": null,
+          "in_name": ""
+        }
+      ],
+      "id": 12
+    },
+    {
+      "name": "GN-Behälter",
+      "category": "GN-Behälter",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Art",
+          "type": "text",
+          "unit": "",
+          "value": null,
+          "in_name": "post"
+        },
+        {
+          "name": "Höhe",
+          "type": "text",
+          "unit": "",
+          "value": null,
+          "in_name": "post"
+        }
+      ],
+      "id": 13
+    },
+    {
+      "name": "Hahn",
+      "category": "Frischwasser",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Art",
+          "type": "text",
+          "unit": "",
+          "value": null,
+          "in_name": "post"
+        }
+      ],
+      "id": 14
+    },
+    {
+      "name": "Hahn",
+      "category": "Abwasser",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Art",
+          "type": "text",
+          "unit": "",
+          "value": null,
+          "in_name": "post"
+        }
+      ],
+      "id": 15
+    },
+    {
+      "name": "Handtücher",
+      "category": "Spühlen",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Art",
+          "type": "text",
+          "unit": "",
+          "value": null,
+          "in_name": ""
+        }
+      ],
+      "id": 16
+    },
+    {
+      "name": "Kabel",
+      "category": "Strom",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Länge",
+          "type": "value",
+          "unit": "Meter",
+          "value": null,
+          "in_name": "pre"
+        },
+        {
+          "name": "Drehstrom",
+          "type": "value",
+          "unit": "Amper",
+          "value": null,
+          "in_name": "pre"
+        }
+      ],
+      "id": 17
+    },
+    {
+      "name": "Kabeltrommel",
+      "category": "Strom",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Länge",
+          "type": "value",
+          "unit": "Meter",
+          "value": null,
+          "in_name": "pre"
+        },
+        {
+          "name": "Drehstrom",
+          "type": "flag",
+          "unit": "",
+          "value": null,
+          "in_name": ""
+        }
+      ],
+      "id": 18
+    },
+    {
+      "name": "Kaffeemaschine",
+      "category": "Elektrogeräte",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Art",
+          "type": "text",
+          "unit": "",
+          "value": null,
+          "in_name": "post"
+        },
+        {
+          "name": "Volumen",
+          "type": "value",
+          "unit": "Liter",
+          "value": null,
+          "in_name": "pre"
+        }
+      ],
+      "id": 19
+    },
+    {
+      "name": "Kartoffelstampfer",
+      "category": "Vorlegebesteck und Küchenwerkzeuge",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
         {
           "name": "Länge",
           "type": "value",
           "value": null,
           "unit": "cm",
           "in_name": ""
-        }
-      ],
-      "id": 61
-    },
-    {
-      "name": "Schälmesser",
-      "category": "Messer",
-      "unit": "Stück",
-      "note": "",
-      "attributes": [
+        },
         {
           "name": "Art",
           "type": "text",
@@ -15988,7 +14265,7 @@
           "in_name": ""
         }
       ],
-      "id": 62
+      "id": 20
     },
     {
       "name": "Kochmesser",
@@ -16011,10 +14288,290 @@
           "in_name": "post"
         }
       ],
-      "id": 63
+      "id": 21
+    },
+    {
+      "name": "Küchenpinsel",
+      "category": "Vorlegebesteck und Küchenwerkzeuge",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Art",
+          "type": "text",
+          "value": null,
+          "unit": "",
+          "in_name": ""
+        }
+      ],
+      "id": 22
+    },
+    {
+      "name": "Küchenpinzette",
+      "category": "Vorlegebesteck und Küchenwerkzeuge",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Art",
+          "type": "text",
+          "value": null,
+          "unit": "",
+          "in_name": ""
+        }
+      ],
+      "id": 23
+    },
+    {
+      "name": "Löffel",
+      "category": "Besteck",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [],
+      "id": 24
+    },
+    {
+      "name": "Mehrfachsteckdose",
+      "category": "Strom",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Steckplätze",
+          "type": "text",
+          "unit": "",
+          "value": null,
+          "in_name": "post"
+        },
+        {
+          "name": "Art",
+          "type": "text",
+          "unit": "",
+          "value": null,
+          "in_name": "post"
+        },
+        {
+          "name": "Drehstrom",
+          "type": "text",
+          "unit": "",
+          "value": null,
+          "in_name": "post"
+        }
+      ],
+      "id": 25
     },
     {
       "name": "Messer",
+      "category": "Besteck",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [],
+      "id": 26
+    },
+    {
+      "name": "Paellaringbrenner",
+      "category": "Gas",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Leistung",
+          "type": "value",
+          "unit": "kw",
+          "value": null,
+          "in_name": "pre"
+        },
+        {
+          "name": "Art",
+          "type": "text",
+          "unit": "",
+          "value": null,
+          "in_name": "post"
+        },
+        {
+          "name": "Anzahl Ringe",
+          "type": "text",
+          "unit": "",
+          "value": null,
+          "in_name": "post"
+        }
+      ],
+      "id": 27
+    },
+    {
+      "name": "Pfannenwender",
+      "category": "Vorlegebesteck und Küchenwerkzeuge",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Art",
+          "type": "text",
+          "value": null,
+          "unit": "",
+          "in_name": ""
+        },
+        {
+          "name": "Länge",
+          "type": "value",
+          "value": null,
+          "unit": "cm",
+          "in_name": ""
+        }
+      ],
+      "id": 28
+    },
+    {
+      "name": "Pürierstab",
+      "category": "Elektrogeräte",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Art",
+          "type": "text",
+          "unit": "",
+          "value": null,
+          "in_name": "post"
+        }
+      ],
+      "id": 29
+    },
+    {
+      "name": "Rührpaddel",
+      "category": "Vorlegebesteck und Küchenwerkzeuge",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Länge",
+          "type": "value",
+          "value": null,
+          "unit": "cm",
+          "in_name": ""
+        },
+        {
+          "name": "Art",
+          "type": "text",
+          "value": null,
+          "unit": "",
+          "in_name": "pre"
+        }
+      ],
+      "id": 30
+    },
+    {
+      "name": "Santoku",
+      "category": "Messer",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Art",
+          "type": "text",
+          "value": null,
+          "unit": "",
+          "in_name": ""
+        },
+        {
+          "name": "Länge",
+          "type": "value",
+          "value": null,
+          "unit": "cm",
+          "in_name": ""
+        }
+      ],
+      "id": 31
+    },
+    {
+      "name": "Schaber",
+      "category": "Vorlegebesteck und Küchenwerkzeuge",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Art",
+          "type": "text",
+          "value": null,
+          "unit": "",
+          "in_name": ""
+        }
+      ],
+      "id": 32
+    },
+    {
+      "name": "Schälmesser",
+      "category": "Messer",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Art",
+          "type": "text",
+          "value": null,
+          "unit": "",
+          "in_name": ""
+        }
+      ],
+      "id": 33
+    },
+    {
+      "name": "Schaumkelle",
+      "category": "Vorlegebesteck und Küchenwerkzeuge",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Art",
+          "type": "text",
+          "value": null,
+          "unit": "",
+          "in_name": "post"
+        }
+      ],
+      "id": 34
+    },
+    {
+      "name": "Schmutzwasserpumpe",
+      "category": "Abwasser",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Art",
+          "type": "text",
+          "unit": "",
+          "value": null,
+          "in_name": "post"
+        }
+      ],
+      "id": 35
+    },
+    {
+      "name": "Schneebesen",
+      "category": "Vorlegebesteck und Küchenwerkzeuge",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Art",
+          "type": "text",
+          "value": null,
+          "unit": "",
+          "in_name": ""
+        },
+        {
+          "name": "Länge",
+          "type": "value",
+          "value": null,
+          "unit": "cm",
+          "in_name": "pre"
+        }
+      ],
+      "id": 36
+    },
+    {
+      "name": "Schneidebrett",
       "category": "Schnippeln",
       "unit": "Stück",
       "note": "",
@@ -16025,13 +14582,20 @@
           "unit": "",
           "value": null,
           "in_name": "post"
+        },
+        {
+          "name": "Größe",
+          "type": "text",
+          "unit": "",
+          "value": null,
+          "in_name": ""
         }
       ],
-      "id": 64
+      "id": 37
     },
     {
-      "name": "Schaumkelle",
-      "category": "Ausgabe- und Kochgeschirr",
+      "name": "Schneidemaschine",
+      "category": "Elektrogeräte",
       "unit": "Stück",
       "note": "",
       "attributes": [
@@ -16043,21 +14607,124 @@
           "in_name": "post"
         }
       ],
-      "id": 65
+      "id": 38
     },
     {
       "name": "Schöpfkelle",
-      "category": "Ausgabe- und Kochgeschirr",
+      "category": "Vorlegebesteck und Küchenwerkzeuge",
       "unit": "Stück",
       "note": "",
       "attributes": [
         {
           "name": "Volumen",
           "type": "value",
-          "unit": "Liter",
           "value": null,
+          "unit": "Liter",
           "in_name": "pre"
         },
+        {
+          "name": "Art",
+          "type": "text",
+          "value": null,
+          "unit": "",
+          "in_name": "post"
+        }
+      ],
+      "id": 39
+    },
+    {
+      "name": "Schwämme",
+      "category": "Spühlen",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [],
+      "id": 40
+    },
+    {
+      "name": "Shamoji",
+      "category": "Vorlegebesteck und Küchenwerkzeuge",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Art",
+          "type": "text",
+          "value": null,
+          "unit": "",
+          "in_name": ""
+        }
+      ],
+      "id": 41
+    },
+    {
+      "name": "Silikonspatel",
+      "category": "Vorlegebesteck und Küchenwerkzeuge",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Art",
+          "type": "text",
+          "value": null,
+          "unit": "",
+          "in_name": ""
+        },
+        {
+          "name": "Länge",
+          "type": "value",
+          "value": null,
+          "unit": "cm",
+          "in_name": "pre"
+        }
+      ],
+      "id": 42
+    },
+    {
+      "name": "Sparschäler",
+      "category": "Schnippeln",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Art",
+          "type": "text",
+          "value": null,
+          "unit": "",
+          "in_name": ""
+        }
+      ],
+      "id": 43
+    },
+    {
+      "name": "Spühllappen",
+      "category": "Spühlen",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [],
+      "id": 44
+    },
+    {
+      "name": "Spühltücher",
+      "category": "Spühlen",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Art",
+          "type": "text",
+          "unit": "",
+          "value": null,
+          "in_name": ""
+        }
+      ],
+      "id": 45
+    },
+    {
+      "name": "Teller",
+      "category": "Besteck",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
         {
           "name": "Art",
           "type": "text",
@@ -16066,7 +14733,188 @@
           "in_name": "post"
         }
       ],
-      "id": 66
+      "id": 46
+    },
+    {
+      "name": "Termobehälter",
+      "category": "Termobehälter",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Art",
+          "type": "text",
+          "unit": "",
+          "value": null,
+          "in_name": "post"
+        },
+        {
+          "name": "Volumen",
+          "type": "value",
+          "unit": "Liter",
+          "value": null,
+          "in_name": ""
+        }
+      ],
+      "id": 47
+    },
+    {
+      "name": "Termobox",
+      "category": "Termobehälter",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Art",
+          "type": "text",
+          "unit": "",
+          "value": null,
+          "in_name": "post"
+        },
+        {
+          "name": "Geeignete GN",
+          "type": "text",
+          "unit": "",
+          "value": null,
+          "in_name": ""
+        }
+      ],
+      "id": 48
+    },
+    {
+      "name": "Thermophore",
+      "category": "Termobehälter",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Art",
+          "type": "text",
+          "unit": "",
+          "value": null,
+          "in_name": "post"
+        },
+        {
+          "name": "Volumen",
+          "type": "value",
+          "unit": "Liter",
+          "value": null,
+          "in_name": ""
+        }
+      ],
+      "id": 49
+    },
+    {
+      "name": "Topfdeckel",
+      "category": "Töpfe",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Durchmesser",
+          "type": "value",
+          "unit": "cm",
+          "value": null,
+          "in_name": "pre"
+        }
+      ],
+      "id": 50
+    },
+    {
+      "name": "Verteiler",
+      "category": "Frischwasser",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Art",
+          "type": "text",
+          "unit": "",
+          "value": null,
+          "in_name": "post"
+        }
+      ],
+      "id": 51
+    },
+    {
+      "name": "Verteiler",
+      "category": "Abwasser",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Art",
+          "type": "text",
+          "unit": "",
+          "value": null,
+          "in_name": "post"
+        }
+      ],
+      "id": 52
+    },
+    {
+      "name": "Wetzstahl",
+      "category": "Messer",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Art",
+          "type": "text",
+          "value": null,
+          "unit": "",
+          "in_name": ""
+        }
+      ],
+      "id": 53
+    },
+    {
+      "name": "Zange",
+      "category": "Vorlegebesteck und Küchenwerkzeuge",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Art",
+          "type": "text",
+          "value": null,
+          "unit": "",
+          "in_name": ""
+        }
+      ],
+      "id": 54
+    },
+    {
+      "name": "Zelt",
+      "category": "Zelte und Boden",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Größe",
+          "type": "text",
+          "unit": "",
+          "value": null,
+          "in_name": "post"
+        }
+      ],
+      "id": 55
+    },
+    {
+      "name": "Zestenreißer",
+      "category": "Vorlegebesteck und Küchenwerkzeuge",
+      "unit": "Stück",
+      "note": "",
+      "attributes": [
+        {
+          "name": "Art",
+          "type": "text",
+          "value": null,
+          "unit": "",
+          "in_name": ""
+        }
+      ],
+      "id": 56
     }
   ],
   "material_categories": [
@@ -16075,27 +14923,27 @@
       "id": 1
     },
     {
-      "name": "Frischwasser",
+      "name": "Abwasser",
       "id": 2
     },
     {
-      "name": "Abwasser",
+      "name": "Ausgabe- und Kochgeschirr",
       "id": 3
     },
     {
-      "name": "Kabelbrücken",
+      "name": "Besteck",
       "id": 4
     },
     {
-      "name": "Strom",
+      "name": "Elektrogeräte",
       "id": 5
     },
     {
-      "name": "Ausgabe- und Kochgeschirr",
+      "name": "Frischwasser",
       "id": 6
     },
     {
-      "name": "Zelte und Boden",
+      "name": "Gas",
       "id": 7
     },
     {
@@ -16103,23 +14951,23 @@
       "id": 8
     },
     {
-      "name": "Elektrogeräte",
+      "name": "Kabelbrücken",
       "id": 9
     },
     {
-      "name": "Besteck",
+      "name": "Messer",
       "id": 10
     },
     {
-      "name": "Gas",
+      "name": "Schnippeln",
       "id": 11
     },
     {
-      "name": "Schnippeln",
+      "name": "Spühlen",
       "id": 12
     },
     {
-      "name": "Spühlen",
+      "name": "Strom",
       "id": 13
     },
     {
@@ -16127,29 +14975,13 @@
       "id": 14
     },
     {
-      "name": "Küchenwerkzeug",
+      "name": "Vorlegebesteck und Küchenwerkzeuge",
       "id": 15
     },
     {
-      "name": "Küchenwerkzeuge",
+      "name": "Zelte und Boden",
       "id": 16
-    },
-    {
-      "name": "Vorlegebesteck und Küchenwerkzeuge",
-      "id": 17
-    },
-    {
-      "name": "Messer",
-      "id": 18
     }
   ],
-  "recipe_materials": [
-    {
-      "recipe_id": 91,
-      "material_id": 6,
-      "quantity": 1,
-      "note": "",
-      "id": 1
-    }
-  ]
+  "recipe_materials": []
 }
